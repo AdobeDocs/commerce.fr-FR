@@ -2,7 +2,6 @@
 title: 'Agentic Commerce en 2027 : cinq priorités pour les dirigeants de Commerce'
 description: Conseils prospectifs pour les marques qui se préparent au shopping assisté par IA, couvrant la préparation des données, la découvrabilité, l'infrastructure, la mesure et l'expérimentation.
 role: Leader
-recommendations: noCatalog
 autotag-review: '2026-11-13T23:51:37.941Z'
 TQID: 'https://experienceleague.adobe.com/CpeVDHdshsRznMyA0kj851-vvNbrPGbgdW2ZFMc8KlA'
 product_v2:
@@ -30,7 +29,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: fce1883288916620e0574412e01d67bad84309f5
+source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
 workflow-type: tm+mt
 source-wordcount: '1165'
 ht-degree: 0%
@@ -168,7 +167,7 @@ L&#39;avenir du commerce ne dépend pas seulement de l&#39;endroit où les clien
 
 **Prêt à préparer votre entreprise au commerce optimisé par l&#39;IA ?**
 
-[Explorez Adobe Commerce as a Cloud Service](https://business.adobe.com/fr/products/commerce.html) et découvrez comment Adobe peut vous aider à créer des expériences d’achat plus connectées et plus intelligentes.
+[Explorez Adobe Commerce as a Cloud Service](https://business.adobe.com/products/commerce.html) et découvrez comment Adobe peut vous aider à créer des expériences d’achat plus connectées et plus intelligentes.
 
 >[!ENDSHADEBOX]
 

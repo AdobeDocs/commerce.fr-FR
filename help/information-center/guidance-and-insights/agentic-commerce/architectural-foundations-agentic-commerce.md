@@ -2,7 +2,6 @@
 title: Concevoir une plateforme Commerce pour les acheteurs et les agents d’IA
 description: Découvrez comment créer une plateforme commerciale qui sert les clients humains et les agents d’IA à partir d’une seule source de vérité, de la conception de catalogues à la gestion multisite, en passant par la télémétrie.
 role: Developer, Leader
-recommendations: noCatalog
 autotag-review: '2026-10-20T20:32:40.424Z'
 TQID: 'https://experienceleague.adobe.com/ub4oTxr4IfLGgqqz0S1npY-sn0FZb3mKq-GdjD9eDjI'
 product_v2:
@@ -49,7 +48,7 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 885ac15bc30ac9d9fe9ab416db7fdbfcad0ff026
+source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
 workflow-type: tm+mt
 source-wordcount: '1323'
 ht-degree: 0%
@@ -134,4 +133,4 @@ Le commerce électronique ne se limite plus aux vitrines et aux résultats de re
 * [Politiques](/help/optimizer/setup/policies.md)
 * [Outils de développement du codage de l’IA pour Adobe Commerce App Builder](/help/cloud-service/migration/coding-tools.md)
 * [API COMMERCE](../../apis/commerce-apis.md)
-* [Liste de lecture de l’agent de développement Commerce](https://experienceleague.adobe.com/fr/playlists/commerce-developer-agent) : regardez des vidéos techniques sur la configuration et l’utilisation de l’agent de développement Commerce.
+* [Liste de lecture de l’agent de développement Commerce](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent) : regardez des vidéos techniques sur la configuration et l’utilisation de l’agent de développement Commerce.
