@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 885ac15bc30ac9d9fe9ab416db7fdbfcad0ff026
+source-git-commit: 36290545f5b405f0ab8d0e75da8758a16047348d
 workflow-type: tm+mt
-source-wordcount: '265'
+source-wordcount: '288'
 ht-degree: 0%
 ---
 
@@ -59,6 +59,7 @@ Développeurs, architectes, responsables techniques, stratèges du commerce et �
 
 - [Concevoir une plateforme commerciale pour les acheteurs et les agents d&#39;IA](agentic-commerce/architectural-foundations-agentic-commerce.md)—Découvrez comment servir les personnes et les agents d&#39;IA à partir d&#39;une seule source de vérité. L’article couvre un catalogue créé pour le raisonnement machine, le protocole MCP (Model Context Protocol) et les protocoles de commerce agentique ouverts, ainsi que la télémétrie qui montre comment les agents représentent votre marque.
 - [Le commerce agentique en 2027 : cinq priorités pour les chefs de file du commerce](agentic-commerce/five-priorities-commerce-leaders-2027.md)—Préparer les achats assistés par l&#39;IA avec des priorités pour les données sur les produits, la découvrabilité, l&#39;infrastructure, la mesure et l&#39;expérimentation.
+- [Découverte de produits sur des surfaces d’IA](agentic-commerce/product-discovery-ai-surfaces.md) : découvrez comment les faits relatifs aux produits accessibles et le contenu de catalogue axé sur les acheteurs aident les systèmes d’IA à découvrir, comprendre et recommander des produits.
 - [Améliorez la découverte de produits avec Adobe Commerce Live Search](catalog-management/improve-product-discovery-live-search.md)—Découvrez comment utiliser les informations sur les performances de recherche et la recherche sémantique pour aider les acheteurs à trouver des produits pertinents.
 
 Des articles sont ajoutés à cette section au fur et à mesure de leur publication. Revenez pour découvrir les points de vue d’experts, les stratégies d’implémentation et les recommandations que vous pouvez mettre en œuvre immédiatement.
