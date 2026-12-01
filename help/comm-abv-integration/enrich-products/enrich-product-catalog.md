@@ -28,7 +28,7 @@ L’opportunité d’enrichissement du catalogue de produits permet de trouver d
 
 <!-- TBD (SME): The previous draft said "Catalog Agent uses product data available through Adobe Commerce Optimizer." Confirm whether "Catalog Agent" is a user-facing name worth introducing, and whether the data source is Adobe Commerce Optimizer for all catalog sources. -->
 
-Pour consulter et déployer des suggestions, voir [Enrichissement du catalogue de produits](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog) dans la documentation [!DNL Adobe Brand Visibility]. Cette page explique ce qui se passe dans votre catalogue après le déploiement.
+Pour consulter et déployer des suggestions, voir [Enrichissement du catalogue de produits](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog) dans la documentation [!DNL Adobe Brand Visibility]. Cette page explique ce qui se passe dans votre catalogue après le déploiement.
 
 ## Emplacement de l’enrichissement déployé {#where-enrichment-goes}
 

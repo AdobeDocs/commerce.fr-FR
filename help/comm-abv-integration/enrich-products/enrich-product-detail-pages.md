@@ -28,11 +28,11 @@ ht-degree: 0%
 
 L’opportunité d’enrichissement de la page des détails du produit (PDP) recherche les pages de produit sur lesquelles les agents d’IA ne peuvent pas accéder à tous les détails de produit disponibles dans votre catalogue connecté. Il compare le contenu du storefront que les agents d’IA peuvent lire avec les données de votre catalogue et fait apparaître les attributs, les variantes et les caractéristiques de produit manquants.
 
-Lorsque vous déployez une optimisation de PDP, elle est diffusée via [Optimiser sur Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview) à la périphérie du réseau CDN et diffusée uniquement aux agents d’IA. Les acheteurs voient vos pages inchangées et votre catalogue, le code de storefront et le serveur principal de Commerce ne sont pas modifiés.
+Lorsque vous déployez une optimisation de PDP, elle est diffusée via [Optimiser sur Edge](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/resources/optimize-at-edge/overview) à la périphérie du réseau CDN et diffusée uniquement aux agents d’IA. Les acheteurs voient vos pages inchangées et votre catalogue, le code de storefront et le serveur principal de Commerce ne sont pas modifiés.
 
 L’enrichissement PDP fonctionne de la même manière pour chaque [source de catalogue](../overview.md#supported-sources).
 
-Pour consulter et déployer des suggestions, voir [Enrichir les pages de détails du produit](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages) dans la documentation [!DNL Adobe Brand Visibility].
+Pour consulter et déployer des suggestions, voir [Enrichir les pages de détails du produit](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages) dans la documentation [!DNL Adobe Brand Visibility].
 
 ## Vérifier une optimisation déployée {#verify}
 
