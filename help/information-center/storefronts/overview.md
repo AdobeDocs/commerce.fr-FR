@@ -30,9 +30,9 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: ca6bb3543583c865c42b8f4d84f01e27a04f9223
+source-git-commit: ce5dee21a44fa9ef4c40256b3b60f0bbbfe24743
 workflow-type: tm+mt
-source-wordcount: '349'
+source-wordcount: '354'
 ht-degree: 0%
 ---
 
@@ -42,7 +42,7 @@ Le storefront est distinct du serveur principal Commerce et des couches d’API.
 
 ## Commerce Storefront optimisé par Edge Delivery Services
 
-Le storefront Commerce optimisé par [!DNL Edge Delivery Services] est une option de storefront destinée aux clients qui repose sur la norme Adobe Commerce, utilisant des composants de dépôt et des blocs de contenu. Il est compatible avec tous les [présentation de l’architecture](../architecture-options/overview.md), la connexion à Commerce Foundation, les services Storefront ou les services de marchandisage [!DNL Adobe Commerce Optimizer], selon le serveur principal. Consultez la [présentation du storefront &#x200B;](https://experienceleague.adobe.com/en/tools/commerce-storefront/).
+Le storefront Commerce optimisé par [!DNL Edge Delivery Services] est une option de storefront destinée aux clients qui repose sur la norme Adobe Commerce, utilisant des composants de dépôt et des blocs de contenu. Il est compatible avec l’un des [services de présentation de l’architecture](../architecture-options/overview.md), la connexion à Commerce Foundation, les services Storefront ou les services de marchandisage [!DNL Adobe Commerce Optimizer], selon le serveur principal. Voir la [présentation du storefront Adobe Commerce](https://experienceleague.adobe.com/en/tools/commerce-storefront/).
 
 ## Services Storefront
 
@@ -52,20 +52,21 @@ Le storefront Commerce optimisé par [!DNL Edge Delivery Services] est une optio
 - [!DNL Live Search]
 - [!DNL Product Recommendations]
 
-Les deux [!DNL Adobe Commerce] sur le cloud ou sur site (lorsqu’ils sont configurés) et [!DNL Adobe Commerce as a Cloud Service] utiliser les services Storefront. Ils ne sont pas exclusifs à [!DNL Adobe Commerce as a Cloud Service] et ne doivent pas être utilisés comme libellé distinctif entre les deux options de plateforme [!DNL Adobe Commerce]. Reportez-vous au schéma [Storefront Services GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/storefront-services/).
+[!DNL Adobe Commerce] sur le cloud ou sur site (lorsqu&#39;ils sont configurés) et [!DNL Adobe Commerce as a Cloud Service] utilisent les services Storefront. Ils ne sont pas exclusifs à [!DNL Adobe Commerce as a Cloud Service] et ne doivent pas être utilisés comme libellé distinctif entre les deux options de plateforme [!DNL Adobe Commerce]. Voir le [schéma GraphQL de Storefront Services](https://developer.adobe.com/commerce/webapi/graphql/schema/storefront-services/).
 
 ## Storefronts découplés personnalisés
 
-Au-delà de la vitrine Commerce optimisée par [!DNL Edge Delivery Services], les options de vitrine incluent la [!DNL Luma], la [!DNL PWA Studio] ou une vitrine découplée personnalisée, en fonction de la prise en charge de la plateforme et des exigences d’implémentation. Un storefront découplé personnalisé se connecte aux mêmes familles d’API que toute autre option de storefront (Commerce Foundation, Storefront Services ou Commerce Optimizer Merchandising Services), en fonction de l’option [architecture](../architecture-options/overview.md) sélectionnée.
+Les options de storefront autres que le storefront Commerce optimisé par [!DNL Edge Delivery Services] comprennent [!DNL Luma], [!DNL PWA Studio] ou un storefront découplé personnalisé, en fonction de la prise en charge de la plateforme et des exigences d’implémentation. Un storefront découplé personnalisé se connecte aux mêmes familles d’API que toute autre option de storefront (Commerce Foundation, Storefront Services ou Commerce Optimizer Merchandising Services), en fonction de l’option [architecture sélectionnée](../architecture-options/overview.md).
 
 ## Intégration du panier et du passage en caisse
 
 L’emplacement où les transactions de panier et de passage en caisse sont gérées dépend du serveur principal de Commerce, et non de la technologie storefront :
 
-- Lorsqu’[!DNL Adobe Commerce] Commerce Foundation est le serveur principal, le storefront utilise les API Commerce Foundation pour les opérations de panier, de passage en caisse, de client et de commande, ainsi que pour les intégrations de paiement, de taxe, d’expédition et d’exécution configurées.
-- Lorsqu’une plateforme commerciale tierce constitue le serveur principal (comme avec les [!DNL Adobe Commerce Optimizer] autonomes), le storefront se connecte au panier, au passage en caisse, au client, à la commande, au paiement, aux taxes, à l’expédition et aux services de réalisation de cette plateforme via un maillage API, App Builder ou une intégration directe.
+- Lorsque [!DNL Adobe Commerce] Commerce Foundation est le serveur principal, le storefront utilise les API Commerce Foundation pour les opérations de panier, de passage en caisse, de client et de commande, ainsi que des intégrations de paiement, de taxe, d’expédition et d’exécution configurées.
+- Lorsqu’une plateforme commerciale tierce est le serveur principal (comme avec [!DNL Adobe Commerce Optimizer] autonome), le storefront se connecte au panier, au passage en caisse, au client, à la commande, au paiement, à la taxe, à l’expédition et aux services d’exécution de cette plateforme via le maillage API, App Builder ou une intégration directe.
 
 ## Conseils connexes
 
 - [Aperçu de l’architecture](../architecture-options/overview.md)
 - [API](../apis/commerce-apis.md)
+- [Se connecter au serveur MCP Shopper](/help/shopper-mcp/connect.md)
