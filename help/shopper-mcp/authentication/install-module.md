@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # Installation du module d’activation de l’authentification MCP Shopper
 
-[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
+[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
 
 Le module d’activation de l’authentification Shopper MCP ajoute le serveur OAuth 2.0 [!DNL Adobe Commerce] qui permet aux acheteurs de se connecter à partir d’un agent d’IA et d’enregistrer votre boutique auprès du serveur Shopper MCP. Il s’agit de la première étape de la [configuration de l’authentification de l’acheteur](../authentication.md).
 
@@ -33,7 +33,7 @@ Le module ne fournit pas de données de catalogue. Voir les [conditions préalab
 ## Avant de commencer {#before-you-begin}
 
 - Remplissez les [conditions préalables](../prerequisites.md).
-- Configurez les clés de l’API Commerce Services Connector pour l’environnement de production ou de sandbox auquel vous souhaitez vous connecter. Voir [Commerce Services Connector](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas).
+- Configurez les clés de l’API Commerce Services Connector pour l’environnement de production ou de sandbox auquel vous souhaitez vous connecter. Voir [Commerce Services Connector](https://experienceleague.adobe.com/fr/docs/commerce/user-guides/integration-services/saas).
 
 ## Installation du module {#install}
 

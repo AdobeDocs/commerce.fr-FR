@@ -32,7 +32,7 @@ Le flux utilise le code d’autorisation OAuth 2.0 accordé avec PKCE (Proof Key
 
 - Vérifiez que votre déploiement remplit les [conditions préalables](prerequisites.md).
 - Assurez-vous que votre storefront et votre instance [!DNL Adobe Commerce] sont diffusés via HTTPS.
-- [!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} [Installez le module d’activation de l’authentification Shopper MCP](authentication/install-module.md).
+- [!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} [Installez le module d’activation de l’authentification Shopper MCP](authentication/install-module.md).
 
 ## Étape 1 : enregistrer un client OAuth 2.0 {#register-client}
 
@@ -94,7 +94,7 @@ Le serveur MCP Shopper reçoit l’URL du storefront et les URL des politiques p
    | Champ | Description |
    | --- | --- |
    | **[!UICONTROL Storefront URL]** | Page d’accueil du storefront sur laquelle les acheteurs continuent leur panier. |
-   | **[!UICONTROL Sign-in URL]** | Page de storefront sur laquelle les acheteurs se connectent pour lier leur compte à un agent d’IA. Voir [Étape 3](#sign-in-page). [!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} La valeur suggérée est la page de connexion native (`customer/account/login`) ou `customer/login` lorsque le module de réseau CDN [!DNL Fastly] est configuré avec un ID de service et un jeton API et que le service [!DNL Fastly] achemine vers [!DNL Edge Delivery Services]. |
+   | **[!UICONTROL Sign-in URL]** | Page de storefront sur laquelle les acheteurs se connectent pour lier leur compte à un agent d’IA. Voir [Étape 3](#sign-in-page). [!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} La valeur suggérée est la page de connexion native (`customer/account/login`) ou `customer/login` lorsque le module de réseau CDN [!DNL Fastly] est configuré avec un ID de service et un jeton API et que le service [!DNL Fastly] achemine vers [!DNL Edge Delivery Services]. |
    | **[!UICONTROL Privacy Policy URL]** | Page de politique de confidentialité du storefront. |
    | **[!UICONTROL Terms of Service URL]** | Page des conditions d’utilisation du storefront. |
 
@@ -116,11 +116,11 @@ Suivez le guide correspondant à votre storefront :
 | --- | --- |
 | Commerce Storefront optimisé par [!DNL Edge Delivery Services] | [Préparer la page de connexion à Commerce Storefront](authentication/eds-storefront.md) |
 | Autre vitrine découplée | [Préparer une page de connexion à un storefront découplé](authentication/headless-storefront.md) |
-| [!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} du storefront Luma | [Préparer la page de connexion au storefront Luma](authentication/luma-storefront.md) |
+| [!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} du storefront Luma | [Préparer la page de connexion au storefront Luma](authentication/luma-storefront.md) |
 
 ### Acheminer les chemins OAuth 2.0 dans [!DNL Fastly] {#fastly}
 
-[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
+[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
 
 Vous pouvez définir l’émetteur du serveur d’autorisation dans **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**. Si vous laissez le champ vide, le serveur utilise l’URL de base sécurisée de la vue du magasin.
 
@@ -159,8 +159,8 @@ L’environnement Commerce Services Connector détermine le registre : les clés
 
    | Déploiement | URL des métadonnées |
    | --- | --- |
-   | [!DNL Adobe Commerce] sur l’infrastructure cloud ou [!BADGE PaaS sur site uniquement]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} | `https://<store-domain>/.well-known/oauth-authorization-server` |
-   | [!DNL Adobe Commerce as a Cloud Service] [!BADGE SaaS uniquement]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce as a Cloud Service (infrastructure SaaS gérée par Adobe)."} | `https://<tenant-base-url>/public/oauth2ac/metadata` |
+   | [!DNL Adobe Commerce] sur l’infrastructure cloud ou [!BADGE PaaS sur site uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} | `https://<store-domain>/.well-known/oauth-authorization-server` |
+   | [!DNL Adobe Commerce as a Cloud Service] [!BADGE SaaS uniquement]{type=Positive url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce as a Cloud Service (infrastructure SaaS gérée par Adobe)."} | `https://<tenant-base-url>/public/oauth2ac/metadata` |
 
    <!-- TBD (SME): Confirm the production public endpoint pattern for Adobe Commerce as a Cloud Service. -->
 

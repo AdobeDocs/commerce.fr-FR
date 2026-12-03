@@ -155,7 +155,7 @@ Le service de catalogue garantit la précision des mises à jour et des calculs 
 
 Le processus de mise en œuvre implique :
 
-1. [!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} **[Installer et configurer le service de catalogue](installation.md)**—Installer et configurer l’extension du service de catalogue et configurer la connexion SaaS à l’aide de [!DNL Commerce Services Connector].
+1. [!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} **[Installer et configurer le service de catalogue](installation.md)**—Installer et configurer l’extension du service de catalogue et configurer la connexion SaaS à l’aide de [!DNL Commerce Services Connector].
 1. **Mettre à jour le code storefront** : intégrez les requêtes GraphQL du service de catalogue à votre serveur frontal.
 1. **Itinéraire des requêtes** : toutes les requêtes du service de catalogue passent par la passerelle GraphQL (URL fournie lors de l’intégration)
 1. **Surveiller et résoudre les problèmes de synchronisation des données** : vérifier les performances améliorées et surveiller les résultats

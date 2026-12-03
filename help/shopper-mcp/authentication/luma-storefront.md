@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # Configuration de la connexion à un storefront Luma
 
-[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
+[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
 
 Sur un storefront Luma, l’acheteur se connecte sur une page [!DNL Adobe Commerce]. La connexion utilise donc la session client [!DNL Adobe Commerce] :
 
