@@ -1,6 +1,6 @@
 ---
 title: Prise en charge des types de produits personnalisés dans l’exportation de données de catalogue SaaS
-description: Découvrez comment le module d’activation du catalogue MCP de Commerce Storefront permet à l’exportation de données SaaS de représenter des types de produits tiers personnalisés et non reconnus en tant que produits simples dans les données de catalogue envoyées à Live Search et Catalog Service.
+description: Découvrez comment le module d’activation du catalogue de serveur MCP Commerce Shopper permet à l’exportation de données SaaS de représenter des types de produits tiers personnalisés et non reconnus en tant que produits simples dans les données de catalogue envoyées à Live Search and Catalog Service.
 role: Admin, Developer
 hide: true
 product_v2:
@@ -25,32 +25,34 @@ role_v2:
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: fd87417a494987f33009d386019d870b306dcf73
+source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
 workflow-type: tm+mt
-source-wordcount: '336'
+source-wordcount: '334'
 ht-degree: 0%
 ---
 # Prise en charge des types de produits personnalisés dans l’exportation de données de catalogue SaaS
 
 >[!IMPORTANT]
 >
->La prise en charge des types de produits personnalisés est actuellement en **accès anticipé** dans le cadre du [!DNL Commerce Storefront MCP]. Ce module est pris en charge dans Adobe Commerce versions 2.4.4 et ultérieures. Les exigences en matière de disponibilité, d’emballage et d’installation peuvent changer avant la disponibilité générale. Pour demander une invitation à ce **accès anticipé**, envoyez un e-mail à [commerceeap@adobe.com](mailto:commerceeap@adobe.com). L’équipe d’Adobe répondra avec les étapes suivantes et les conditions d’éligibilité.
+>La prise en charge des types de produits personnalisés est disponible dans le cadre du programme d’accès anticipé [!DNL Commerce Shopper MCP Server] pour Adobe Commerce 2.4.4 et versions ultérieures. Les exigences de disponibilité, de conditionnement et d’installation peuvent changer avant la disponibilité générale.
+>
+>Pour demander une invitation à ce programme d’accès anticipé, envoyez un e-mail à l’adresse [commerceeap@adobe.com](mailto:commerceeap@adobe.com). Adobe répondra avec les conditions d’éligibilité et les étapes suivantes.
 
 ## Vue d’ensemble
 
-[!DNL SaaS Data Export] reconnaît les types de produits Adobe Commerce standard (simples, configurables, groupés, etc.) lorsqu’il prépare les données de catalogue pour les services Commerce connectés tels que [Recherche en direct](../live-search/overview.md) et [Service de catalogue](../catalog-service/overview.md). Les extensions tierces peuvent introduire des **types de produits personnalisés** que [!DNL SaaS Data Export] ne reconnaît pas nativement.
+[!DNL SaaS Data Export] reconnaît les types de produits Adobe Commerce standard (simples, configurables, groupés, etc.) lorsqu’il prépare les données de catalogue pour les services Commerce connectés tels que [Live Search](../live-search/overview.md) et [Catalog Service](../catalog-service/overview.md). Les extensions tierces peuvent introduire **des types de produits personnalisés** que [!DNL SaaS Data Export] ne reconnaît pas nativement.
 
-Le module d’activation du catalogue MCP de Commerce Storefront [!DNL SaaS Data Export] permet de représenter ces types de produits personnalisés et non reconnus en tant que **produits simples** dans la payload du catalogue sortant, de sorte que les acheteurs qui utilisent le [!DNL Commerce Storefront MCP] puissent les découvrir via des services de catalogue.
+Le module d’activation du catalogue du serveur MCP Commerce Shopper permet à [!DNL SaaS Data Export] de représenter ces types de produits personnalisés et non reconnus en tant que **produits simples** dans la payload du catalogue sortant, de sorte que les acheteurs qui utilisent [!DNL Commerce Shopper MCP Server] puissent les découvrir via des services de catalogue.
 
 ## Portée du comportement
 
-- Le module d’activation du catalogue MCP de Commerce Storefront ne modifie pas le type de produit stocké dans Adobe Commerce. La représentation d’un type de produit personnalisé en tant que produit simple s’applique uniquement aux données de catalogue envoyées à [!DNL Live Search] et [!DNL Catalog Service].
+- Le module d’activation du catalogue du serveur MCP Commerce Shopper ne modifie pas le type de produit stocké dans Adobe Commerce. La représentation d’un type de produit personnalisé à partir d’une extension tierce en tant que produit simple s’applique uniquement aux données de catalogue envoyées à [!DNL Live Search] et [!DNL Catalog Service].
 - Aucun paramètre d’administration ou configuration d’exécution n’est requis. Les types de produits standard continuent à être exportés normalement.
 - Le module cible les types de produits personnalisés introduits par des extensions tierces, et non les types de produits Commerce standard.
 
 ## Installation du module
 
-Pour activer le module d’activation du catalogue MCP de Commerce Storefront, exécutez la ligne de commande suivante :
+Pour activer le module d’activation du catalogue de serveur MCP Commerce Shopper, exécutez la ligne de commande suivante :
 
 ```bash
 composer require magento/module-storefront-mcp-enablement --no-update
@@ -60,4 +62,4 @@ bin/magento setup:upgrade
 
 ## Resynchroniser les données du catalogue
 
-L’installation du module ne modifie pas les données de produit sous-jacentes dans Adobe Commerce. Par conséquent, les éléments existants de type produit personnalisé ne sont pas automatiquement réexportés. Pour appliquer la nouvelle représentation simple du produit aux données de catalogue déjà synchronisées avant l’installation du module, resynchronisez manuellement les données de votre catalogue. Voir [resynchronisation manuelle des données](data-sync-manage.md#manually-resync-data).
+L’installation du module ne modifie pas les données de produit sous-jacentes dans Adobe Commerce. Par conséquent, les éléments existants de type produit personnalisé ne sont pas automatiquement réexportés. Pour appliquer la nouvelle représentation simple du produit aux données de catalogue déjà synchronisées avant l’installation du module, resynchronisez manuellement les données de votre catalogue. Voir [Resynchroniser manuellement les données](data-sync-manage.md#manually-resync-data).

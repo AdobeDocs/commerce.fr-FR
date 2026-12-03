@@ -48,9 +48,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
+source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
 workflow-type: tm+mt
-source-wordcount: '1323'
+source-wordcount: '1330'
 ht-degree: 0%
 ---
 
@@ -133,4 +133,6 @@ Le commerce électronique ne se limite plus aux vitrines et aux résultats de re
 * [Politiques](/help/optimizer/setup/policies.md)
 * [Outils de développement du codage de l’IA pour Adobe Commerce App Builder](/help/cloud-service/migration/coding-tools.md)
 * [API COMMERCE](../../apis/commerce-apis.md)
-* [Liste de lecture de l’agent de développement Commerce](https://experienceleague.adobe.com/fr/playlists/commerce-developer-agent) : regardez des vidéos techniques sur la configuration et l’utilisation de l’agent de développement Commerce.
+* [Se connecter au serveur MCP Shopper](/help/shopper-mcp/connect.md)
+* [Présentation de l’intégration [!DNL Adobe Brand Concierge]](/help/comm-bc-integration/overview.md)
+* [Liste de lecture de l’agent de développement Commerce](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent) : regardez des vidéos techniques sur la configuration et l’utilisation de l’agent de développement Commerce.
