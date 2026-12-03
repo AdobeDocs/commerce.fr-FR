@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c1bd52e33427ed9222ef72aadf791d424fff20bb
+source-git-commit: 986d8fdf946b57e2dddef3d11cde569e7c57beb2
 workflow-type: tm+mt
-source-wordcount: '10913'
+source-wordcount: '10925'
 ht-degree: 0%
 ---
 # Notes de mise à jour
@@ -84,11 +84,11 @@ En savoir plus sur [Commerce Admin dans l’expérience unifiée Adobe](https://
 
 ## Décembre 2026 - #1 de mise à jour {#latest}
 
-[!BADGE Sandbox]{type=Caution tooltip="Les éléments répertoriés ne sont actuellement disponibles que dans les environnements Sandbox. Adobe commence par rendre les nouvelles versions disponibles dans les environnements Sandbox afin de donner le temps de tester les modifications à venir avant que la version ne soit disponible dans les environnements de production."}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE Production]{type=Neutral tooltip="Les éléments répertoriés sont actuellement disponibles dans les environnements de production."}
 
-Les éléments suivants seront publiés dans les environnements de production le 2 décembre 2026.
+Les éléments suivants ont été publiés dans les environnements de production le 2 décembre 2026.
 
 >[!BEGINSHADEBOX]
 
@@ -98,7 +98,7 @@ Le point d’entrée REST [`POST /V1/custom-email/send`](https://developer.adobe
 
 ### Nomination des sources d’inventaire via REST
 
-Les nouveaux points d’entrée REST d’administration suivants fournissent des fonctionnalités de nomination et de disponibilité de source : <!-- ACCS-1884 -->
+Les nouveaux points d’entrée REST d’administration suivants fournissent des fonctionnalités de [nomination de la source](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/inventory-source-nomination) et de disponibilité : <!-- ACCS-1884 -->
 
 * `GET /V1/carts/:cartId/nominated-sources` et `PUT /V1/carts/:cartId/nominated-sources` lisent et définissent la source d’inventaire désignée pour chaque article de panier.
 * `GET /V1/inventory/source-availability` renvoie la disponibilité par source pour un magasin.
@@ -126,7 +126,7 @@ Vous pouvez désormais exclure des articles de panier individuels des remises de
 
 ### Récupérer les listes de souhaits des clients
 
-Les nouveaux points d’entrée REST suivants vous permettent de récupérer les listes de souhaits des clients : <!-- ACCS-2330 -->
+Les nouveaux points d’entrée REST suivants vous permettent de récupérer les [listes de souhaits des clients](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-wishlists) : <!-- ACCS-2330 -->
 
 * `GET /V1/customers/:customerId/wishlists` renvoie les listes de souhaits du client.
 * `GET /V1/customers/:customerId/wishlists/:wishlistId/items` renvoie les éléments d&#39;une liste de souhaits avec leurs options de produit enregistrées.
@@ -139,9 +139,9 @@ Les frais de douane renvoyés par le webhook `plugin.magento.out_of_process_tota
 
 La disposition des pages **[!UICONTROL Events List]** ([!UICONTROL System] > [!UICONTROL Events] > [!UICONTROL Events List]) et **[!UICONTROL Webhooks List]** ([!UICONTROL System] > [!UICONTROL Webhooks] > [!UICONTROL Webhooks List]) de [!DNL Commerce Admin] a été repensée et peut faire l’objet d’une recherche. Vous pouvez effectuer une recherche par nom de module, d’événement ou webhook, sélectionner un élément pour afficher son schéma de payload (noms et types de champs) dans un volet en regard de la liste, puis copier le schéma au format JSON. <!-- CEXT-6999 -->
 
-### Appliquer les paramètres de l&#39;entreprise lors de l&#39;enregistrement du storefront
+### Appliquer les paramètres du carnet d&#39;adresses de l&#39;entreprise lors de l&#39;enregistrement du storefront
 
-La mutation GraphQL `createCompany` accepte désormais une entrée facultative `config` qui applique les paramètres du carnet d’adresses de la société (`address_book_enabled` et `custom_shipping_address_enabled`) lors de la création de la société. <!-- USF-4527 -->
+La mutation GraphQL [`createCompany`](https://developer.adobe.com/commerce/webapi/graphql/schema/b2b/company/mutations/create#create-a-company-with-address-book-settings) accepte désormais une entrée facultative `config` qui applique les paramètres du carnet d’adresses de la société (`address_book_enabled` et `custom_shipping_address_enabled`) lors de la création de la société. <!-- USF-4527 -->
 
 Par défaut, cette option est désactivée. Pour l’activer, accédez à [!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Company Configuration] > [!UICONTROL General] et définissez **[!UICONTROL Allow Company Configuration on Storefront Registration]** sur **Oui**. Ce champ s&#39;affiche uniquement lorsque **[!UICONTROL Allow Company Registration from the Storefront]** est défini sur **Oui**.
 
