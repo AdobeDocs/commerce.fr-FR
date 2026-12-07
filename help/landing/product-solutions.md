@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 0361b1e5a37dc34cedd49d78c3efe196d6b0d3ca
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 0%
 ---
 # Solutions de produits Adobe Commerce
@@ -37,15 +37,15 @@ Adobe propose plusieurs solutions pour répondre aux exigences de votre activit�
 
 >[!NOTE]
 >
->Pour plus d’informations sur les fonctionnalités disponibles dans [!DNL Adobe Commerce as a Cloud Service] (SaaS) et sur la manière dont ces fonctionnalités s’alignent sur d’autres versions d’Adobe Commerce, telles que [!DNL Adobe Commerce on Cloud] et [!DNL Adobe Commerce on Premises] (PaaS), consultez la section [Comparaison des fonctionnalités](../cloud-service/feature-comparison.md).
+>Pour plus d’informations sur les fonctionnalités disponibles dans [!DNL Adobe Commerce as a Cloud Service] (SaaS) et sur la manière dont ces fonctionnalités s’alignent sur d’autres versions d’Adobe Commerce, telles que [!DNL Adobe Commerce on Cloud] et [!DNL Adobe Commerce on Premises] (PaaS), consultez la [comparaison des fonctionnalités](../cloud-service/feature-comparison.md).
 
 ## Badges
 
-Les badges vous permettent d’identifier rapidement si la documentation de Commerce que vous trouvez par le biais de la navigation conventionnelle sur le site ou de la recherche sur Internet est pertinente pour les solutions de produits Commerce que vous utilisez. Cela est particulièrement important lorsque le contenu ne s’applique qu’à une seule solution.
+Les badges vous aident à identifier rapidement la pertinence de la documentation Commerce pour votre solution de produit spécifique. Ce système de badge s’avère particulièrement utile lorsque le contenu ne s’applique qu’à une seule solution.
 
 Si un badge s’affiche, cela signifie que le contenu s’applique uniquement à la solution spécifiée. Si aucun badge n&#39;est affiché, cela signifie que le contenu s&#39;applique à toutes les solutions Adobe Commerce.
 
-Par exemple, si vous utilisez Adobe Commerce as a Cloud Service, vous devez ignorer le contenu concernant [l’installation](../product-recommendations/install-configure.md#install-product-recommendations) l’extension Product Recommendations et [la configuration](../product-recommendations/install-configure.md#configure-product-recommendations) le connecteur Commerce Services. Adobe effectue automatiquement ces étapes lors de la création d’une instance.
+Par exemple, si vous utilisez Adobe Commerce as a Cloud Service, vous devez ignorer le contenu concernant [l’installation](../product-recommendations/install-configure.md#install-product-recommendations) de l’extension Product Recommendations et [la configuration](../product-recommendations/install-configure.md#configure-product-recommendations) du connecteur Commerce Services. Adobe effectue automatiquement ces étapes lors de la création d’une instance.
 
 ### Définitions
 
@@ -59,25 +59,29 @@ Le tableau suivant définit les badges qui s’affichent dans la documentation d
 
 #### [!BADGE SaaS uniquement]{type=Positive tooltip="S’applique uniquement aux projets Adobe Commerce as a Cloud Service et Adobe Commerce Optimizer (infrastructure SaaS gérée par Adobe)."}
 
-Ce badge identifie uniquement la documentation pour les projets [Adobe Commerce as a Cloud Service](../cloud-service/overview.md) et [Adobe Commerce Optimizer](../optimizer/overview.md). Ces projets sont hébergés sur une solution SaaS (Software-as-a-service) native cloud entièrement gérée, dans laquelle Adobe est responsable de la plupart des aspects opérationnels, tels que les mises à jour continues, la surveillance de la sécurité et l’évolutivité, afin que les clients puissent se concentrer sur le commerce plutôt que sur l’infrastructure.
+Ce badge identifie uniquement la documentation pour les projets [Adobe Commerce as a Cloud Service](../cloud-service/overview.md) et [Adobe Commerce Optimizer](../optimizer/overview.md). Ces projets s’exécutent sur une plateforme SaaS entièrement gérée, avec Adobe qui gère les mises à jour, la sécurité et l’évolutivité afin que les clients puissent se concentrer sur leur activité.
 
 #### [!BADGE PaaS uniquement]{type=Informative tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
 
-Ce badge identifie uniquement la documentation liée aux projets [Adobe Commerce on Cloud](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/overview) et On-premise. Les projets Adobe Commerce on Cloud sont hébergés sur une solution PaaS (platform-as-a-service) native cloud entièrement gérée avec toutes les fonctionnalités principales d’Adobe Commerce dans un environnement préconfiguré. Les projets sur site sont hébergés sur une infrastructure gérée par le client.
+Ce badge identifie uniquement la documentation relative à [Adobe Commerce sur le cloud](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/overview) et aux projets On-premise. Les projets Adobe Commerce on Cloud sont hébergés sur une solution PaaS (platform-as-a-service) native cloud entièrement gérée avec toutes les fonctionnalités principales d’Adobe Commerce dans un environnement préconfiguré. Les projets sur site sont hébergés sur une infrastructure gérée par le client.
 
 >[!NOTE]
 >
->Sauf indication contraire, cela inclut également les projets auto-hébergés basés sur la base de code Magento Open Source.
+>Sauf indication contraire, cette définition inclut également les projets auto-hébergés basés sur la base de code Magento Open Source.
+
+#### [!BADGE Feuille de route]{type=Neutral tooltip="Prochainement"}
+
+Ce badge identifie la documentation des fonctionnalités prévues pour une version ultérieure. Ces fonctionnalités sont actuellement en phase de développement ou de planification et ne sont pas encore disponibles pour une utilisation générale. Le badge de la feuille de route permet aux clients de comprendre les fonctionnalités à venir et de planifier en conséquence les implémentations futures.
 
 ### Règles
 
 Utilisez ces règles pour comprendre le contenu qui s’applique à chaque solution Adobe Commerce :
 
-- **Badges au niveau de la page** : affichés en haut d’une page (au-dessus du titre de la page). Indique que _tout_ le contenu de la page s’applique uniquement à la solution spécifiée.
+- **Badges au niveau de la page** : ces badges sont affichés en haut d’une page (au-dessus du titre de la page). Elles indiquent que le contenu _all_ de la page s’applique uniquement à la solution spécifiée.
 
-- **Badges de niveau section** : affichés immédiatement sous tous les autres en-têtes d’une page (à l’exception du titre de la page). Indique que le contenu de cette section s’applique uniquement à la solution spécifiée.
+- **Badges de niveau section** : ces badges s’affichent immédiatement sous tous les autres en-têtes d’une page (à l’exception du titre de la page). Elles indiquent que le contenu de cette section s’applique uniquement à la solution spécifiée.
 
-- **Badges intégrés** : affichés dans tous les éléments de page autres que les en-têtes, tels que les tableaux, les paragraphes et les listes. Indique que le contenu de cet élément s’applique uniquement à la solution spécifiée.
+- **Badges intégrés** : ces badges s’affichent dans tous les éléments de page qui ne sont pas des en-têtes, tels que les tableaux, les paragraphes et les listes. Elles indiquent que le contenu de cet élément s’applique uniquement à la solution spécifiée.
 
 >[!NOTE]
 >

@@ -1,7 +1,7 @@
 ---
-source-git-commit: e3be9274ca8db80d3559b24a5c8be36f5d61b2ba
+source-git-commit: ff83b664230fa36678279aca122f82b2dbbc7f2d
 workflow-type: tm+mt
-source-wordcount: '1154'
+source-wordcount: '1388'
 ht-degree: 1%
 ---
 <!--
@@ -16,7 +16,7 @@ This includes related images in help/assets/ccdm-shared/.
 
 # Workspace des règles de marchandisage
 
-L’espace de travail *Règles de marchandisage* répertorie la sélection actuelle de règles et leur statut, et donne accès aux outils dont vous avez besoin pour créer et gérer des règles. Vous pouvez étendre les règles à toutes les [vues de catalogue](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/setup/catalog-view) (globales) ou à une seule vue de catalogue. Voir [Sélectionner la vue de catalogue](#select-catalog-view) pour savoir comment filtrer par vue de catalogue et créer des règles par vue de catalogue. Dans l’espace de travail , vous pouvez :
+L’espace de travail *Règles de marchandisage* répertorie la sélection actuelle de règles et leur statut, et donne accès aux outils dont vous avez besoin pour créer et gérer des règles. Vous pouvez étendre les règles à toutes les [vues de catalogue](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/setup/catalog-view) (globales) ou à une seule vue de catalogue. Consultez [Vue du catalogue Select](#select-catalog-view) pour savoir comment filtrer par vue de catalogue et créer des règles par vue de catalogue. Dans l’espace de travail , vous pouvez :
 
 - Rechercher des règles
 - Afficher les détails de la règle
@@ -27,6 +27,18 @@ L’espace de travail *Règles de marchandisage* répertorie la sélection actue
 L’espace de travail inclut également **[des règles de suppression de la recherche](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)**. Utilisez les mêmes contrôles de gestion des règles pour modifier, planifier, activer ou désactiver ces règles. Pour configurer les conditions de requête et publier les modifications, consultez [Créer et gérer des règles de suppression de recherche](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). Un aperçu n’est pas affiché pour les règles de suppression de la recherche.
 
 ![Workspace des règles de marchandisage](/help/assets/ccdm-shared/rules/rules-workspace.png)
+
+## Gérer la règle de catégorie par défaut {#default-category-rule}
+
+La **règle de catégorie par défaut** est un type de règle distinct de la **règle de catégorie** et de la **règle de recherche par défaut**. Il fournit une logique de classement et de marchandisage pour toutes les catégories sans règle de catégorie spécifique. Vous pouvez définir une règle de catégorie par défaut unique ; il n’est pas nécessaire de sélectionner des catégories ou une catégorie racine Adobe Commerce.
+
+Dans l’espace de travail, recherchez **Catégorie par défaut** dans la colonne **Conditions** pour identifier la règle de catégorie par défaut. Les règles spécifiques à une catégorie affichent **Catégorie**, tandis que la règle de recherche par défaut affiche **Par défaut**.
+
+1. Pour créer la règle, cliquez sur **[!UICONTROL Create rule]** et sélectionnez **Règle de catégorie par défaut** sous **[!UICONTROL Rule type & conditions]**. Suivez [Créer et gérer une règle de catégorie par défaut](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#default-category-rule).
+1. Pour mettre à jour la valeur par défaut existante, recherchez la ligne marquée **Catégorie par défaut** et sélectionnez **Plus** (...) > **Modifier**. Vérifiez son classement, ses actions de marchandisage et ses détails, puis cliquez sur **Enregistrer et publier**.
+1. Après la publication, vérifiez les pages de catégorie sans règle spécifique pour vérifier le comportement par défaut. Vérifiez également qu’une catégorie possède sa propre règle pour confirmer que son marchandisage existant reste inchangé.
+
+Une règle spécifique à une catégorie est prioritaire sur la règle de catégorie par défaut. Une seule règle s’applique à chaque catégorie ; les règles ne s’empilent pas. Pour connaître le comportement de secours, voir [Règle de catégorie par défaut](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule).
 
 ## Afficher/masquer les colonnes
 
@@ -76,6 +88,7 @@ Pour une **règle de suppression de recherche**, la désactivation de la règle 
 | Colonne | Description |
 |--- |--- |
 | Nom | Nom de la règle. |
+| Conditions | Identifie le type de règle : **Catégorie par défaut**, **Catégorie**, **Recherche**, **Par défaut** (règle de recherche par défaut) ou **Suppression** (règle de suppression de la recherche). |
 | Dernière mise à jour | Date de la dernière mise à jour de la règle. |
 | Date de début | Date de début d’une règle planifiée. |
 | Date de fin | Date de fin d’une règle planifiée. |
@@ -86,7 +99,7 @@ Pour une **règle de suppression de recherche**, la désactivation de la règle 
 | Contrôle | Description |
 |--- |--- |
 | Ajouter une règle | Ouvre l&#39;éditeur de règles [&#128279;](add.md). |
-| Vue Catalogue | Filtre le tableau en fonction des règles qui s’appliquent à la vue de catalogue sélectionnée. Définit également la portée lorsque vous [créez une règle](add.md). Options : *Toutes les vues* ou une [vue de catalogue](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/setup/catalog-view) spécifique. Voir [Sélectionner la vue du catalogue](#select-catalog-view). |
+| Vue Catalogue | Filtre le tableau en fonction des règles qui s’appliquent à la vue de catalogue sélectionnée. Définit également la portée lorsque vous [créez une règle](add.md). Options : *Toutes les vues* ou une [vue de catalogue](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/setup/catalog-view) spécifique. Voir [Vue catalogue Select](#select-catalog-view). |
 | Statut | Filtre la liste des règles par statut. Options : Tous, Actif, Inactif, Planifié |
 | ![Sélecteur de colonnes](/help/assets/ccdm-shared/rules/btn-show-hide-columns.png) | Spécifie les colonnes visibles dans la grille. Options : Dernière mise à jour, Date de début, Date de fin, Statut |
 | Rechercher | Recherche une règle par nom complet ou correspondance partielle. |
@@ -104,7 +117,7 @@ Pour une **règle de suppression de recherche**, la désactivation de la règle 
 | Dernière mise à jour : | Date et heure de la dernière mise à jour de la règle. |
 | Activé | Contrôle qui modifie le statut de la règle. Options : Activé / Désactivé |
 
-## Sélectionner la vue du catalogue
+## Vue Catalogue Select
 
 Le sélecteur **[!UICONTROL Catalog view]** de la page Règles de marchandisage effectue deux opérations :
 

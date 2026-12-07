@@ -4,9 +4,9 @@ description: Résolvez les problèmes courants de connexion au serveur Shopper M
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: ce5dee21a44fa9ef4c40256b3b60f0bbbfe24743
+source-git-commit: 8327f2d45cd404f4421e66a48fa8b05d74e328d4
 workflow-type: tm+mt
-source-wordcount: '301'
+source-wordcount: '324'
 ht-degree: 0%
 ---
 
@@ -24,6 +24,7 @@ Utilisez ces vérifications pour résoudre les problèmes courants liés aux con
 | Outil Recommendations manquant | Vérifiez que [!DNL Product Recommendations] est activé pour le client. |
 | Produits ou données de magasin incorrects | Vérifiez l’ID d’environnement et les codes d’affichage du site web, du magasin et du magasin . |
 | Échec de l’appel au panier ou au passage en caisse | Vérifiez que votre déploiement prend en charge l’outil, que les valeurs de panier ou d’adresse requises sont présentes et, le cas échéant, que `X-Magento-Admin-Endpoint` est défini. |
+| **[!UICONTROL OAuth 2.0 Clients]** ou **[!UICONTROL Shopper MCP]** manquant dans le menu Admin | Octroyez les ressources **[!UICONTROL Agentic Commerce]** au rôle de l’utilisateur. Les rôles personnalisés ne les reçoivent pas automatiquement. Voir [Autorisations d’administrateur](authentication.md#admin-permissions). |
 | Outils personnalisés manquants dans `tools/list` | Exécutez `php bin/onboard-custom-tools get` pour confirmer l’enregistrement, puis `refresh` après le déploiement des modifications de l’outil. Voir [Enregistrement d’outils personnalisés](custom-tools/register.md). |
 
 Pour obtenir la liste complète des en-têtes, voir [Connexion au serveur MCP Shopper](connect.md#headers).

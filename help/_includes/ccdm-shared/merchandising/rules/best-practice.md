@@ -1,7 +1,7 @@
 ---
-source-git-commit: e3be9274ca8db80d3559b24a5c8be36f5d61b2ba
+source-git-commit: d437ba8855e08e8bb0303b98bfa329b3416b2ca8
 workflow-type: tm+mt
-source-wordcount: '913'
+source-wordcount: '1178'
 ht-degree: 0%
 ---
 <!--
@@ -16,11 +16,11 @@ This includes related images in help/assets/ccdm-shared/.
 
 # Bonnes pratiques relatives aux règles de marchandisage
 
-Pour optimiser la conversion et le chiffre d’affaires, implémentez des **règles de recherche** efficaces, une **règle de liste par défaut** forte et des **[règles de catégorie](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#rule-types)**. Ajustez les classements à l&#39;aide des données de vente, des stocks, des promotions et du [classement intelligent](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking).
+Pour optimiser la conversion et le chiffre d’affaires, implémentez des **règles de recherche** efficaces, une **règle de recherche par défaut** forte, une **règle de catégorie par défaut** et des **[règles de catégorie](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#rule-types) ciblées**. Ajustez les classements à l&#39;aide des données de vente, des stocks, des promotions et du [classement intelligent](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking).
 
 Utilisez les [règles de suppression de la recherche](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules) uniquement lorsque les requêtes d’acheteurs correspondantes doivent renvoyer zéro produit, et non lorsque les produits doivent avoir un classement différent.
 
-Il est essentiel d&#39;établir une **règle par défaut** bien pensée. Votre [règle par défaut](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/overview#default-rule) détermine la manière dont les résultats de recherche sont initialement triés lorsqu’aucune règle de recherche plus spécifique ne s’applique, ce qui améliore la probabilité de découverte et d’achat. Consultez-le régulièrement afin qu’il suive le rythme des besoins et des campagnes des acheteurs.
+Il est essentiel d’établir des valeurs par défaut bien pensées. Votre [règle de recherche par défaut](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/overview#default-rule) détermine la manière dont les résultats de recherche sont initialement triés lorsqu’aucune règle de recherche plus spécifique ne s’applique. Votre [règle de catégorie par défaut](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule) fournit le classement et le marchandisage pour les catégories sans règle spécifique. Passez régulièrement en revue les deux pour suivre le rythme des besoins et des campagnes des acheteurs.
 
 ## Conseils pour optimiser les règles de recherche
 
@@ -36,10 +36,20 @@ Il est essentiel d&#39;établir une **règle par défaut** bien pensée. Votre [
 
 ## Conseils pour les règles de catégorie
 
+- Commencez par une **règle de catégorie par défaut** pour la stratégie partagée, puis créez des règles spécifiques à une catégorie uniquement lorsqu&#39;une catégorie nécessite un marchandisage différent. La règle spécifique remplace la valeur par défaut de cette catégorie ; elle ne s’ajoute pas à celle-ci.
 - Utilisez des [règles de catégorie](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#rule-types) sur les **pages de catégorie** à trafic élevé ou à marge élevée où l’ordre traité compte autant que la recherche (par exemple, les collections saisonnières ou les services présentés).
 - Alignez le **classement intelligent** (par exemple, tendance, les plus consultés) sur la manière dont les acheteurs parcourent cette catégorie ; les pages de catégorie n’utilisent pas le texte de requête de recherche de la même manière que les règles de recherche. Voir [Classement intelligent](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking). Pour les méthodes intelligentes autres que **Aucune**, utilisez **[Amplification intelligente du classement](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)** et l’aperçu des catégories pour ajuster la force comportementale de cette règle de catégorie.
 - Appliquez **épingle**, **boost** et **bury** de manière cohérente avec votre plan de campagne. N’oubliez pas que les positions manuelles s’appliquent généralement uniquement lorsque l’acheteur utilise le **tri par défaut** pour la liste. Voir [Classement manuel](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#manual-ranking).
 - Prévisualisez dans le flux de règles de **catégorie** dans l’éditeur et validez sur le storefront après la publication, la même discipline que celle que vous utilisez pour le panneau « Tester votre règle » dans la recherche.
+
+## Bonnes pratiques relatives aux règles de catégorie par défaut {#default-category-rule-best-practices}
+
+- Utilisez la **[règle de catégorie par défaut](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)** pour les objectifs de marchandisage généraux, tels que l’optimisation des produits promus dans les catégories, au lieu de créer la même règle pour chaque catégorie.
+- Choisissez une stratégie de classement logique pour différents assortiments de catégorie. Par exemple, utilisez **Les plus consultés** comme ligne de base, puis utilisez une règle spécifique à une catégorie pour une collection saisonnière qui nécessite un ordre traité.
+- Incluez toutes les actions requises dans chaque règle spécifique à une catégorie. Les actions par défaut ne sont pas héritées : si la valeur par défaut stimule un produit promu, mais qu’une catégorie possède sa propre règle, l’amplification ne s’applique pas à ce produit, sauf si vous le configurez également dans la règle spécifique à la catégorie.
+- N’utilisez pas de sélection de catégorie racine comme fourre-tout. La règle de catégorie par défaut ne nécessite aucun sélecteur de catégorie et ne dépend pas de l’exportation des catégories racine Adobe Commerce.
+- Donnez un nom explicite à la valeur par défaut, tel que `Default category - Most viewed`, pour la distinguer de la règle de recherche par défaut et des campagnes spécifiques à une catégorie.
+- Après avoir publié les modifications, cochez plusieurs catégories sans règles spécifiques, ainsi qu’une catégorie avec sa propre règle. Vérifiez que la valeur par défaut est appliquée uniquement là où prévu et que le marchandisage spécifique à la catégorie existante reste inchangé.
 
 ## Bonnes pratiques et cas d’utilisation de suppression de recherche {#search-suppression-best-practices}
 
