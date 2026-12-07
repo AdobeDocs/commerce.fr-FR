@@ -1,6 +1,6 @@
 ---
-title: Notes de mise à jour de [!DNL Adobe Commerce Optimizer Connector]
-description: Découvrez les notes de mise à jour d’[!DNL Adobe Commerce Optimizer Connector], notamment les nouvelles fonctionnalités, les correctifs et les problèmes connus pour la synchronisation et l’exportation de catalogues.
+title: Notes De Mise À Jour De [!DNL Adobe Commerce Optimizer Connector]
+description: Découvrez les notes de mise à jour [!DNL Adobe Commerce Optimizer Connector], y compris les nouvelles fonctionnalités, les correctifs et les problèmes connus pour la synchronisation et l’exportation de catalogues.
 autotag-review: '2026-06-17T15:08:59.000Z'
 feature: Release Notes
 TQID: 'https://experienceleague.adobe.com/6NeLAfThvIWIyV4Y6OWtL8V9mC7lPy7UH-Zli8E-WEk'
@@ -38,94 +38,100 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 4f45ba5b177dfb826c49ae3ddc41cb453c6bb93b
+source-git-commit: d5196ad9e89d07f203b04e5a376c57ba7b18ce77
 workflow-type: tm+mt
-source-wordcount: '647'
+source-wordcount: '672'
 ht-degree: 0%
 ---
 # Notes de mise à jour du connecteur Adobe Commerce Optimizer
 
-Ces notes de mise à jour décrivent toutes les versions du [!DNL Adobe Commerce Optimizer Connector] et incluent les éléments suivants :
+Ces notes de mise à jour décrivent toutes les versions de [!DNL Adobe Commerce Optimizer Connector] et incluent :
 
-![Nouveau](../assets/new.svg) Nouvelles fonctionnalités
-![Correction d’un problème](../assets/fix.svg) Correctifs et améliorations
+![Nouvelles](../assets/new.svg) Nouvelles fonctionnalités
+![Correctif](../assets/fix.svg) et améliorations
 ![Problème connu](../assets/bug.svg) Problèmes connus
 
 ## Versions De 2026
 
+### Version 1.2.2
+
+_4 Décembre 2026_
+
+![Correctif](../assets/fix.svg) **Amélioration de la validation de l’URL pour les requêtes API.** Ce correctif réduit le risque d’exposition des informations d’identification à des destinations inattendues. <!--MDEE-1495-->
+
 ### Version 1.2.1
 
-_19 octobre 2026_
+_19 Octobre 2026_
 
-![Correction](../assets/fix.svg) **Conservation du comportement de synchronisation des catégories**-Le connecteur Adobe Commerce Optimizer conserve le chemin d’accès à l’URL et le code de vue du magasin en tant qu’identifiants de flux de catégorie, conservant ainsi une synchronisation correcte. Lorsque des catégories se déplacent dans une arborescence de catégories, les nouveaux chemins sont synchronisés et les chemins précédents sont supprimés.<!--MDEE-1473-->
+![Correction](../assets/fix.svg) **Conservation du comportement de synchronisation des catégories**-Le connecteur Adobe Commerce Optimizer conserve le chemin d’accès à l’URL et le code d’affichage du magasin comme identifiants de flux de catégorie, conservant ainsi une synchronisation correcte. Lorsque des catégories se déplacent dans une arborescence de catégories, les nouveaux chemins sont synchronisés et les chemins précédents sont supprimés.<!--MDEE-1473-->
 
 ### Version 1.2.0
 
-_13 octobre 2026_
+_13 Octobre 2026_
 
-![Corriger](../assets/fix.svg) Activer le flux de magasins pour le service de paiement. <!--MDEE-1459-->
-![Correction](../assets/fix.svg) les vidéos de produits sont désormais synchronisées avec [!DNL Adobe Commerce Optimizer], en conservant l’ordre de tri configuré. <!--DATA-7320-->
+![Correctif](../assets/fix.svg) Activer le flux des magasins pour le service de paiement. <!--MDEE-1459-->
+![Corriger](../assets/fix.svg) les vidéos de produits sont désormais synchronisées avec [!DNL Adobe Commerce Optimizer], en conservant l’ordre de tri configuré. <!--DATA-7320-->
 
 ### Version 1.1.1
 
-_30 septembre 2026_
+_30 Septembre 2026_
 
-![Correctif](../assets/fix.svg) L’ordre des images de produit est conservé dans les expériences commerciales. Le [!DNL Adobe Commerce Optimizer Connector] synchronise désormais l’ordre de tri de chaque image de produit dans Adobe Commerce Optimizer, de sorte que les images de produit s’affichent dans l’ordre prévu<!--MDEE-1468-->
+![Corriger](../assets/fix.svg) l’ordre des images de produit est conservé dans les expériences commerciales. Le [!DNL Adobe Commerce Optimizer Connector] synchronise désormais l’ordre de tri de chaque image de produit avec Adobe Commerce Optimizer, de sorte que les images de produit s’affichent dans l’ordre prévu.<!--MDEE-1468-->
 
 ### Version 1.1.0
 
-_2 septembre 2026_
+_2 Septembre 2026_
 
-![Nouveau](../assets/new.svg) **Attributs de catégorie désormais inclus dans la synchronisation du catalogue**-Le [!DNL Adobe Commerce Optimizer Connector] synchronise désormais les attributs de catégorie et leurs métadonnées sur [!DNL Adobe Commerce Optimizer], de sorte que les attributs de catégorie personnalisés soient disponibles pour le marchandisage. <!--MDEE-1373-->
+![Nouveaux](../assets/new.svg) **Attributs de catégorie désormais inclus dans la synchronisation du catalogue**-Le [!DNL Adobe Commerce Optimizer Connector] synchronise désormais les attributs de catégorie et leurs métadonnées sur [!DNL Adobe Commerce Optimizer], de sorte que les attributs de catégorie personnalisés soient disponibles pour le marchandisage. <!--MDEE-1373-->
 
 ### Version 1.0.17
 
-_1er septembre 2026_
+_1Er Septembre 2026_
 
-![Correctif](../assets/fix.svg) **Synchronisation plus rapide des catalogues pour les magasins avec plusieurs vues de magasin**-Le [!DNL Adobe Commerce Optimizer Connector] filtre désormais les produits et les catégories par vue de magasin avant d’extraire les données de flux, au lieu d’extraire chaque vue de magasin et d’ignorer les résultats non pertinents par la suite. Cette mise à jour réduit considérablement le temps de synchronisation et de resynchronisation des catalogues avec de nombreuses vues de magasin. <!--MDEE-1441-->
+![Correction](../assets/fix.svg) **D’une synchronisation plus rapide des catalogues pour les magasins avec plusieurs vues de magasin**-Le [!DNL Adobe Commerce Optimizer Connector] filtre désormais les produits et les catégories par vue de magasin avant d’extraire les données de flux, au lieu d’extraire chaque vue de magasin et d’ignorer les résultats non pertinents par la suite. Cette mise à jour réduit considérablement le temps de synchronisation et de resynchronisation des catalogues avec de nombreuses vues de magasin. <!--MDEE-1441-->
 
 ### Version 1.0.16
 
-_7 août 2026_
+_7 Août 2026_
 
-![Correctif](../assets/fix.svg) **La synchronisation des catalogues ne se bloque plus sur une configuration non valide**-Correction d’un problème où la synchronisation des catalogues pouvait s’exécuter indéfiniment si la configuration [!DNL Adobe Commerce Optimizer Connector] était manquante ou non valide. La synchronisation se termine maintenant et consigne un avertissement au lieu de continuer à s’exécuter. <!--MDEE-1413-->
+![Correctif](../assets/fix.svg) **La synchronisation du catalogue ne se bloque plus sur une configuration non valide**-Correction d’un problème en raison duquel la synchronisation du catalogue pouvait s’exécuter indéfiniment si la configuration [!DNL Adobe Commerce Optimizer Connector] était manquante ou non valide. La synchronisation se termine maintenant et consigne un avertissement au lieu de continuer à s’exécuter. <!--MDEE-1413-->
 
-![Correctif](../assets/fix.svg) **Requêtes d’administration de [!DNL Adobe Commerce Optimizer] plus fiables**-Correction d’un problème en raison duquel le [!DNL Adobe Commerce Optimizer Connector] pouvait utiliser une URL incorrecte pour les requêtes d’administration de [!DNL Adobe Commerce Optimizer], ce qui pouvait entraîner l’échec de ces requêtes. <!--COMOPT-2288-->
+![Correction](../assets/fix.svg) **De requêtes d’administration [!DNL Adobe Commerce Optimizer] plus fiables**-Correction d’un problème en raison duquel [!DNL Adobe Commerce Optimizer Connector] pouvait utiliser une URL incorrecte pour [!DNL Adobe Commerce Optimizer] requêtes d’administration, ce qui pouvait entraîner l’échec de ces requêtes. <!--COMOPT-2288-->
 
-![Correctif](../assets/fix.svg) **Opérations d’actualisation et de correction plus fiables**-Correctif d’un problème où les opérations d’actualisation et de correction pouvaient cibler un environnement incorrect, ce qui pouvait entraîner l’échec des requêtes. <!--COMOPT-2288-->
+![Correction](../assets/fix.svg) **D’opérations d’actualisation et d’application de correctifs plus fiables**-Correction d’un problème en raison duquel les opérations d’actualisation et d’application de correctifs pouvaient cibler le mauvais environnement, ce qui pouvait entraîner l’échec des requêtes. <!--COMOPT-2288-->
 
 ### Version 1.0.15
 
-_10 juillet 2026_
+_10 Juillet 2026_
 
 ![Correctif](../assets/fix.svg) Ajout de la prise en charge du tri au flux Catégories . <!--MDEE-1409-->
 
 ### Version 1.0.14
 
-_1 juin 2026_
+_11 Juin 2026_
 
-![Correctif](../assets/fix.svg) **Compatibilité PHP 8.5** - Le [!DNL Adobe Commerce Optimizer Connector] prend désormais en charge PHP 8.5, ce qui vous permet de mettre à niveau votre environnement [!DNL Adobe Commerce] sans interrompre les fonctionnalités du connecteur ou la synchronisation des catalogues. <!--MDEE-1388-->
+![Correctif](../assets/fix.svg) **Compatibilité PHP 8.5** - Le [!DNL Adobe Commerce Optimizer Connector] prend désormais en charge PHP 8.5, de sorte que vous puissiez mettre à niveau votre environnement [!DNL Adobe Commerce] sans interrompre les fonctionnalités du connecteur ou la synchronisation du catalogue. <!--MDEE-1388-->
 
-![Correctif](../assets/fix.svg) **Mise à jour des tarifs après les modifications de devise** - Les tarifs mis à jour sont automatiquement répercutés dans Adobe Commerce Optimizer après les modifications de devise. <!--MDEE-1384-->
+![Correction](../assets/fix.svg) **Les tarifs sont mis à jour après les modifications de devise** - Les prix mis à jour sont automatiquement répercutés dans Adobe Commerce Optimizer après les modifications de devise.. <!--MDEE-1384-->
 
-![Correctif](../assets/fix.svg) **La navigation respecte les catégories parentes désactivées ou masquées** - Les produits provenant des hiérarchies de catégories désactivées ou masquées n’apparaissent plus de manière inattendue dans les expériences de navigation.<!--MDEE-1385-->
+![Correctif](../assets/fix.svg) **La navigation respecte les catégories parentes désactivées ou masquées** - Les produits des hiérarchies de catégories désactivées ou masquées n’apparaissent plus de manière inattendue dans les expériences de navigation.<!--MDEE-1385-->
 
-![Correctif](../assets/fix.svg) **URL de catégorie cohérentes après les mises à jour d’évaluation** - Les liens de catégorie et la navigation restent précis après l’application des mises à jour d’évaluation. <!--MDEE-1395-->
+![Correction](../assets/fix.svg) **Les URL de catégorie cohérentes après les mises à jour d’évaluation** - Les liens de catégorie et la navigation restent précis après l’application des mises à jour d’évaluation. <!--MDEE-1395-->
 
 ### Version 1.0.13
 
-_6 mai 2026_
+_6 Mai 2026_
 
-![Correctif](../assets/fix.svg) **Amélioration des instructions de configuration du [!DNL Adobe Commerce Optimizer Connector]** - Mise à jour de la page de configuration du [!DNL Adobe Commerce Optimizer] dans Commerce Admin afin de renvoyer vers le guide d’intégration du _[!DNL Adobe Commerce Optimizer Connector]_.
+![Correctif](../assets/fix.svg) **Amélioration des instructions de configuration de [!DNL Adobe Commerce Optimizer Connector]** - Mise à jour de la page de configuration de [!DNL Adobe Commerce Optimizer] dans Commerce Admin pour créer un lien vers le Guide d’intégration de _[!DNL Adobe Commerce Optimizer Connector]_.
 <!--COMOPT-1922-->
 
-![Correctif](../assets/fix.svg) amélioration **[!DNL Adobe Commerce Optimizer Connector]métadonnées** - La [!DNL Adobe Commerce Optimizer Connector] inclut désormais sa version installée dans l’en-tête des métadonnées. Cette amélioration permet aux équipes d’identifier rapidement la version du connecteur utilisée lors des missions de dépannage ou d’assistance.<!--MDEE-1323-->
+![Correction](../assets/fix.svg) **[!DNL Adobe Commerce Optimizer Connector]d’amélioration des métadonnées** - Le [!DNL Adobe Commerce Optimizer Connector] inclut désormais sa version installée dans l’en-tête des métadonnées. Cette amélioration permet aux équipes d&#39;identifier rapidement la version du connecteur utilisée lors des missions de dépannage ou d&#39;assistance.<!--MDEE-1323-->
 
 ### Version 1.0.12
 
-_2 avril 2026_
+_2 Avril 2026_
 
-![Nouveau](../assets/new.svg) **Ajout de la prise en charge du flux Catégories dans `saas:resync` commande**-Vous pouvez désormais facilement actualiser et afficher vos dernières données de catégorie à l’aide de la commande d’interface de ligne de commande `saas:resync` :
+![Nouveau](../assets/new.svg) **Ajout de la prise en charge du flux Catégories dans la commande `saas:resync`**-Vous pouvez désormais facilement actualiser et afficher vos dernières données de catégorie à l’aide de la commande de l’interface de ligne de commande `saas:resync` :
 
 ```shell
 bin/magento saas:resync --feed=categories
@@ -133,23 +139,23 @@ bin/magento saas:resync --feed=categories
 
 ### Version 1.0.11
 
-_10 mars 2026_
+_10 Mars 2026_
 
-![Correction d’un problème de compatibilité](../assets/fix.svg) correction d’un problème de compatibilité qui bloquait l’accès à la page de configuration de [!DNL Commerce Services Connector] à partir du **[!UICONTROL System]** d’administration de Commerce et des menus **[!UICONTROL Configuration]** lorsque le [!DNL Adobe Commerce Optimizer Connector] est installé sur une instance [!DNL Adobe Commerce].  Vous pouvez désormais accéder à la page de configuration [!DNL Commerce Services Connector] lorsque les deux extensions sont installées. <!--MDEE-1322-->
+![Correction d’un problème de compatibilité](../assets/fix.svg) qui bloquait l’accès à la page de configuration [!DNL Commerce Services Connector] à partir des menus Commerce Admin **[!UICONTROL System]** et **[!UICONTROL Configuration]** lorsque [!DNL Adobe Commerce Optimizer Connector] est installé sur une instance [!DNL Adobe Commerce].  Désormais, vous pouvez accéder à la page de configuration [!DNL Commerce Services Connector] lorsque les deux extensions sont installées. <!--MDEE-1322-->
 
 
 ### Version 1.0.10
 
-_9 mars 2026_
+_9 Mars 2026_
 
-![Correctif](../assets/fix.svg) Si vous accédez à la page de **[!UICONTROL Data Feed Sync Status]** avant d’avoir terminé la configuration du connecteur, vous êtes désormais automatiquement redirigé vers la page de configuration du connecteur. Ce flux guidé garantit que la configuration du connecteur est terminée et permet d’éviter les erreurs dues à des paramètres de configuration manquants qui pourraient entraîner des éléments d’état en échec ou incomplets.<!--MDEE-1296-->
+![Correctif](../assets/fix.svg) Si vous accédez à la page **[!UICONTROL Data Feed Sync Status]** avant d’avoir terminé la configuration du connecteur, vous êtes désormais automatiquement redirigé vers la page de configuration du connecteur. Ce flux guidé garantit que la configuration du connecteur est terminée et permet d&#39;éviter les erreurs causées par des paramètres de configuration manquants qui pourraient entraîner des éléments d&#39;état en échec ou incomplets.<!--MDEE-1296-->
 
 ### Version 1.0.9
 
-_1er mars 2026_
+_01 Mars 2026_
 
-Disponibilité générale de la [!DNL Adobe Commerce Optimizer Connector].
+Version de disponibilité générale de [!DNL Adobe Commerce Optimizer Connector].
 
 >[!NOTE]
 >
->Si vous avez participé au programme Beta pour la [!DNL Adobe Commerce Optimizer Connector] et qu’une version antérieure de l’extension est installée, effectuez une mise à niveau vers la version de disponibilité générale pour recevoir les dernières mises à jour.
+>Si vous avez participé au programme Beta pour [!DNL Adobe Commerce Optimizer Connector] et qu’une version antérieure de l’extension est installée, effectuez une mise à niveau vers la version de disponibilité générale pour recevoir les dernières mises à jour.
