@@ -1,16 +1,16 @@
 ---
-source-git-commit: 3478e3f0162b553d03c4ac4f5b3000b8aabd8c66
+source-git-commit: ff83b664230fa36678279aca122f82b2dbbc7f2d
 workflow-type: tm+mt
-source-wordcount: '4826'
+source-wordcount: '5284'
 ht-degree: 0%
 ---
-Pour créer une règle, vous devez sélectionner la vue de catalogue à laquelle la règle s’applique, configurer la description et le type de la règle (recherche, suppression de la recherche, recherche par défaut ou catégorie), définir ses conditions et son classement, le cas échéant, tester les résultats si un aperçu est disponible et publier la règle. Les règles de suppression de la recherche n’affichent pas d’aperçu.
+La création d’une règle nécessite la sélection de la vue de catalogue à laquelle la règle s’applique, la configuration de la description et du type de la règle (recherche, suppression de la recherche, recherche par défaut, catégorie ou catégorie par défaut), la définition de ses conditions et de son classement, le cas échéant, le test des résultats si un aperçu est disponible et la publication de la règle. Les règles de suppression de la recherche n’affichent pas d’aperçu.
 
 ## Créer une règle {#create-a-rule}
 
 1. Dans le menu, accédez à _Marchandisage_ > **Règles de marchandisage**.
-1. (Facultatif) Sélectionnez la vue du catalogue à laquelle la règle s’applique à l’aide de la liste déroulante **Vue du catalogue**.
-La règle que vous créez est étendue à la vue sélectionnée (ou à toutes les vues de catalogue si **Toutes les vues** est sélectionnée). Voir [Sélectionner la vue du catalogue](workspace.md#select-catalog-view) pour savoir comment fonctionne la portée de la vue du catalogue.
+1. (Facultatif) Select la vue du catalogue à laquelle la règle s’applique à l’aide de la liste déroulante **Vue du catalogue**.
+La règle que vous créez est étendue à la vue sélectionnée (ou à toutes les vues de catalogue si **Toutes les vues** est sélectionnée). Voir [Vue Catalogue Select](workspace.md#select-catalog-view) pour savoir comment fonctionne la portée de la vue Catalogue.
 
 1. Cliquez sur **[!UICONTROL Create rule]** pour lancer l’éditeur de règles.
 
@@ -22,8 +22,9 @@ Chaque type de règle comporte une icône d’information dans l’éditeur, acc
 
 | Type de règle | Objectif |
 | --- | --- |
-| **Règle de recherche par défaut** | Classement et marchandisage par défaut dans les listes de produits lorsqu’aucune règle de recherche ou de catégorie plus spécifique ne s’applique. Vous ne pouvez créer qu’une seule règle de ce type. Elle ne peut pas contenir de conditions. |
-| **Règle de catégorie** | Applique le marchandisage et le classement à une seule catégorie, ce qui contrôle la commande des produits sur cette page de catégorie. |
+| **Règle de recherche par défaut** | Classement et marchandisage par défaut pour la recherche lorsqu’aucune règle de recherche plus spécifique ne s’applique. Vous ne pouvez créer qu’une seule règle de ce type. Elle ne peut pas contenir de conditions. |
+| **Règle de catégorie par défaut** | Applique le classement et le marchandisage par défaut à toutes les catégories sans règle de catégorie spécifique. Vous pouvez définir une règle de catégorie par défaut unique. Aucun sélecteur de catégorie ou condition de requête de recherche n’est requis. |
+| **Règle de catégorie** | Applique le marchandisage et le classement aux catégories sélectionnées, en contrôlant l’ordre des produits sur ces pages de catégorie. Est prioritaire sur la règle de catégorie par défaut sans combiner les deux règles. |
 | **Règle de recherche** | Applique le marchandisage et le classement lorsque les acheteurs exécutent une recherche correspondant aux conditions de requête de la règle. |
 | **Règle de suppression de la recherche** | Empêche les requêtes de recherche correspondantes de renvoyer des produits, de sorte que le storefront affiche une page de résultats de recherche sans produits. La visibilité des produits via la navigation par catégorie, les pages de marchandisage, les recommandations et les URL de produits directes n’est pas affectée. |
 
@@ -32,7 +33,7 @@ Dans la section **Créer votre règle**, définissez le nom, le planning, le typ
 1. Dans le champ **[!UICONTROL Name]**, saisissez un nom pour la règle. Tous les noms de règle doivent être uniques.
 1. Dans le champ **[!UICONTROL Description]**, saisissez une description pour la règle.
 1. Dans le champ **[!UICONTROL Date range]**, spécifiez la date ou la plage de dates à laquelle la règle doit être active.
-1. Dans la section **[!UICONTROL Rule applies to]**, sélectionnez le [type de règle](#rule-types) à utiliser.
+1. Dans la section **[!UICONTROL Rule type & conditions]**, sélectionnez le [type de règle](#rule-types) à utiliser.
 
 >[!BEGINTABS]
 
@@ -42,7 +43,7 @@ Une règle de recherche applique la logique de marchandisage et de classement lo
 
 Les conditions sont les conditions requises pour déclencher un événement. Une règle peut contenir jusqu’à dix conditions et 25 événements. Une règle par défaut ne peut pas contenir de conditions.
 
-![Sélectionner la condition de règle](/help/assets/ccdm-shared/rules/rule-set-condition.png){zoomable="yes"}
+![Condition De Règle Select](/help/assets/ccdm-shared/rules/rule-set-condition.png){zoomable="yes"}
 
 **Condition unique**
 
@@ -65,7 +66,7 @@ Au départ, le volet de test effectue le rendu de la requête à partir de la zo
 1. Pour créer une règle comportant plusieurs conditions, cliquez sur **Ajouter une condition**.
 Une règle peut contenir jusqu’à dix conditions. L’opérateur logique qui joint deux conditions est basé sur le paramètre *Correspondance* actuel. Par défaut, *Correspondance* est `All` et l’opérateur logique est `AND`.
 
-1. Sélectionnez la deuxième condition et saisissez le texte de requête requis.
+1. Select la deuxième condition et saisissez le texte de requête requis.
 
 1. Pour modifier la logique de la règle, modifiez le paramètre **Correspondance** afin de déterminer dans quelle mesure les critères de recherche de l’acheteur doivent correspondre à la condition de requête. Définissez **Correspondance** sur l&#39;une des valeurs suivantes :
 
@@ -87,8 +88,8 @@ Une règle de suppression de la recherche bloque les résultats des requêtes qu
 >
 >Un aperçu n’est pas affiché pour les règles de suppression de la recherche. Passez en revue les conditions de la requête avant la publication, puis vérifiez les recherches correspondantes et non correspondantes sur le storefront une fois que la règle est active.
 
-1. Dans **[!UICONTROL Rule applies to]**, sélectionnez **Règle de suppression de la recherche**.
-1. Sélectionnez une condition de requête et saisissez le texte à faire correspondre :
+1. Dans **[!UICONTROL Rule type & conditions]**, sélectionnez **Règle de suppression de la recherche**.
+1. Select une condition de requête et saisissez le texte correspondant :
 
    | Condition | Lorsque la requête est bloquée | Exemple |
    | --- | --- | --- |
@@ -99,15 +100,15 @@ Une règle de suppression de la recherche bloque les résultats des requêtes qu
 
 1. Suivez les [étapes de planification et de publication](#schedule-publish-search-suppression).
 
-Pour la portée et les interactions avec d’autres règles, consultez [Règles de suppression de la recherche](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules).
+Pour la portée et les interactions avec d’autres règles, consultez [Règles de suppression de la recherche](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules).
 
 >[!TAB Règle de catégorie]
 
 Les règles de catégorie contrôlent la manière dont les produits sont triés sur les **pages de catégorie**. Combinez **les règles de catégorie** avec **le classement intelligent** et **les actions manuelles** pour traiter la découverte, exécuter des promotions et aligner les pages de catégorie sur votre stratégie.
 
-**Sélectionner les catégories**
+**Catégories Select**
 
-Sous **Catégories**, sélectionnez une ou plusieurs catégories pour la règle. Les catégories sélectionnées s’affichent sous le contrôle afin que vous puissiez confirmer la portée. Sélectionnez des catégories de l’une des manières suivantes :
+Sous **Catégories**, sélectionnez une ou plusieurs catégories pour la règle. Les catégories sélectionnées s’affichent sous le contrôle afin que vous puissiez confirmer la portée. Catégories Select de l’une des manières suivantes :
 
 - **Parcourir l&#39;arborescence des catégories** : pour charger des catégories enfants immédiates, développez une catégorie. Pour accéder à un niveau plus profond, développez la catégorie enfant . L’arborescence charge un niveau à la fois.
 - **Rechercher par nom de catégorie**—Saisissez un nom de catégorie dans le champ **Rechercher et sélectionner des catégories**. Les résultats de recherche incluent les noms de catégorie correspondants de l’ensemble du catalogue, y compris les catégories en dehors de la branche actuellement développée. La recherche ne correspond pas au texte du chemin d’accès à la catégorie.
@@ -116,7 +117,7 @@ Lorsque plusieurs catégories portent des noms similaires, utilisez le chemin d�
 
 >[!NOTE]
 >
->Le développement d’une catégorie ne charge que ses catégories enfants pour la navigation. Elle ne sélectionne pas la catégorie et n’applique pas la règle à ses sous-catégories. Sélectionnez une catégorie pour l’ajouter à la règle. Pour appliquer la règle aux sous-catégories d&#39;une catégorie, utilisez **Appliquer aux sous-catégories** à partir du menu d&#39;action de la catégorie, comme décrit ci-dessous.
+>Le développement d’une catégorie ne charge que ses catégories enfants pour la navigation. Elle ne sélectionne pas la catégorie et n’applique pas la règle à ses sous-catégories. Select une catégorie pour l’ajouter à la règle. Pour appliquer la règle aux sous-catégories d&#39;une catégorie, utilisez **Appliquer aux sous-catégories** à partir du menu d&#39;action de la catégorie, comme décrit ci-dessous.
 
 >[!TIP]
 >
@@ -132,17 +133,45 @@ Lorsque plusieurs catégories portent des noms similaires, utilisez le chemin d�
 
    ![Menu D&#39;Actions De Catégorie](/help/assets/ccdm-shared/rules/category-action-menu.png){zoomable="yes"}
 
+>[!TAB Règle de catégorie par défaut]
+
+Une règle de catégorie par défaut fournit une logique de classement et de marchandisage pour toutes les catégories sans règle de catégorie spécifique. Contrairement à une règle spécifique à une catégorie, elle n’affiche pas de sélecteur de catégorie. Il n’est pas nécessaire de sélectionner une catégorie racine ou d’appliquer la règle aux sous-catégories.
+
+Sous **[!UICONTROL Rule type & conditions]**, sélectionnez **Règle de catégorie par défaut**, puis configurez la logique de classement et de marchandisage. Suivez [Créer et gérer une règle de catégorie par défaut](#default-category-rule) pour publier et vérifier la règle.
+
+Une seule règle s’applique par catégorie. Une règle de catégorie explicite remplace la règle de catégorie par défaut pour cette catégorie ; ses actions ne s’empilent pas avec celles de la règle par défaut.
+
 >[!ENDTABS]
+
+### Créer et gérer une règle de catégorie par défaut {#default-category-rule}
+
+Utilisez une **règle de catégorie par défaut** unique pour établir une stratégie de marchandisage partagée sans conserver de règle pour chaque catégorie. L’info-bulle du type de règle indique : « Applique une logique de classement et de marchandisage globale par défaut à toutes les catégories lorsqu’aucune règle de catégorie plus spécifique ne correspond. »
+
+1. Ouvrez **Marchandisage** > **Règles De Marchandisage**.
+1. Select **Toutes les vues** ou la **vue de catalogue** spécifique à laquelle la règle doit s’appliquer.
+1. Cliquez sur **[!UICONTROL Create rule]**.
+1. Saisissez un **Nom** unique et une **Description** qui identifie la règle comme valeur par défaut de la catégorie.
+1. Sous **[!UICONTROL Rule type & conditions]**, sélectionnez **Règle de catégorie par défaut**.
+
+   Aucun sélecteur de catégorie ne s’affiche. La règle couvre automatiquement les catégories sans règle de catégorie spécifique ; aucune sélection ou exportation de catégorie racine n’est requise.
+
+1. Configurez la logique de classement et de marchandisage, par exemple une stratégie de [classement intelligent](#intelligent-ranking) ou des actions de [classement manuel](#manual-ranking) pour améliorer les produits dans toutes les catégories.
+1. Définissez la **période**, vérifiez la configuration, puis cliquez sur **Enregistrer et publier**.
+1. Une fois la règle activée, vérifiez une catégorie sans règle explicite et une catégorie avec sa propre règle sur le storefront. La première utilise la règle de catégorie par défaut, la seconde utilise uniquement sa règle spécifique à la catégorie. Patientez 15 minutes maximum pour que les résultats mis en cache s’actualisent.
+
+Par exemple, utilisez la règle de catégorie par défaut pour classer les produits par **Les plus consultés**, tandis qu’une catégorie saisonnière utilise sa propre règle pour promouvoir les produits de la campagne. La catégorie saisonnière ne reçoit pas non plus les actions de classement ou de marchandisage de la règle par défaut.
+
+Pour mettre à jour la règle de catégorie par défaut, localisez-la dans l&#39;espace de travail et sélectionnez **Plus** (...) > **Modifier**. Modifiez son classement, ses actions de marchandisage ou ses détails, puis cliquez sur **Enregistrer et publier**. Modifiez la valeur par défaut existante plutôt que d’en créer une autre. Les règles existantes spécifiques à une catégorie et leur comportement ne sont pas affectés.
 
 ### Créer et gérer des règles de suppression de recherche {#search-suppression-rules}
 
 Utilisez ce workflow pour bloquer les termes de recherche sans modifier la visibilité des produits ailleurs sur le storefront.
 
 1. Ouvrez **Marchandisage** > **Règles De Marchandisage**.
-1. Sélectionnez **Toutes les vues** ou la **vue de catalogue** spécifique où la restriction est requise.
+1. Select **Toutes les vues** ou la **vue de catalogue** spécifique où la restriction est requise.
 1. Cliquez sur **[!UICONTROL Create rule]**.
 1. Saisissez un **Nom** unique et une **Description** qui explique la restriction.
-1. Sous **[!UICONTROL Rule applies to]**, sélectionnez **Règle de suppression de la recherche**.
+1. Sous **[!UICONTROL Rule type & conditions]**, sélectionnez **Règle de suppression de la recherche**.
 1. Configurez **La requête est**, **La requête contient**, **La requête commence par** ou **La requête se termine par**, comme décrit dans l’onglet **Règle de suppression de la recherche** ci-dessus.
 1. Suivez les [étapes de planification et de publication](#schedule-publish-search-suppression).
 
@@ -167,14 +196,14 @@ L’étendue de la vue du catalogue ne peut pas être modifiée après la créat
 #### Activation ou désactivation d’une règle de suppression de recherche
 
 1. Dans l’espace de travail *Règles de marchandisage*, recherchez la règle et ouvrez le **Plus** (...) menu.
-1. Sélectionnez **Désactiver la règle** pour arrêter l’application de la restriction de recherche ou **Activer la règle** pour l’appliquer en fonction des dates configurées.
+1. Select **Désactivez la règle** pour arrêter l’application de la restriction de recherche ou **Activez la règle** pour l’appliquer en fonction de ses dates configurées.
 1. Confirmez le statut de la règle dans l’espace de travail.
 
-La désactivation d’une règle conserve sa configuration. Pour modifier ses conditions ou son planning, modifiez et publiez la règle. Voir [Workspace des règles de marchandisage](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/workspace) pour plus d’informations.
+La désactivation d’une règle conserve sa configuration. Pour modifier ses conditions ou son planning, modifiez et publiez la règle. Voir [Workspace des règles de marchandisage](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/workspace) pour plus d’informations.
 
 ### Classement intelligent {#intelligent-ranking}
 
-Classement intelligent des produits à l&#39;aide de **signaux comportementaux** et, le cas échéant, de l&#39;IA. Elle s’applique à **les règles de recherche**, **les règles de recherche par défaut** et **les règles de catégorie** (pages de catégorie). Pour les **recherches** de l’acheteur, le classement pèse également **la pertinence textuelle** pour la requête ; les **pages de catégorie** n’utilisent pas le texte de la requête de la même manière ; l’éditeur se concentre sur les stratégies comportementales.
+Classement intelligent des produits à l&#39;aide de **signaux comportementaux** et, le cas échéant, de l&#39;IA. Elle s’applique aux **règles de recherche**, **règles de recherche par défaut**, **règles de catégorie** et à la **règle de catégorie par défaut** (pages de catégorie). Pour les **recherches** de l’acheteur, le classement pèse également **la pertinence textuelle** pour la requête ; les **pages de catégorie** n’utilisent pas le texte de la requête de la même manière ; l’éditeur se concentre sur les stratégies comportementales.
 
 Les propriétaires de magasin peuvent définir des stratégies telles que les suivantes. Les libellés exacts et les fenêtres temporelles correspondent à l’éditeur de règles et diffèrent légèrement en fonction du type de règle.
 
@@ -187,7 +216,7 @@ Les propriétaires de magasin peuvent définir des stratégies telles que les su
 - **Tendance** : souligne la popularité récente (pour la recherche, les pages vues au cours des 72 dernières heures pour les événements d’arrière-plan et des 24 dernières heures pour les événements de premier plan).
 - **Aucun** : pour les listes de recherche et par défaut, les produits sont triés par **Pertinence**. Pour les **règles de catégorie**, utilise l&#39;ordre de marchandisage par défaut de la catégorie lorsque vous ne choisissez pas une autre stratégie intelligente.
 
-Sélectionnez la stratégie de votre règle. Le volet **[!UICONTROL Test your rule]** affiche les résultats attendus pour les règles orientées recherche ; **les règles de catégorie** utilisent l’aperçu de catégorie.
+Select stratégie de votre règle. Le volet **[!UICONTROL Test your rule]** affiche les résultats attendus pour les règles orientées recherche ; **les règles de catégorie** utilisent l’aperçu de catégorie.
 
 #### Signaux comportementaux pour les produits configurables et leurs variantes {#behavioral-signals-variants}
 
@@ -269,7 +298,7 @@ Pour améliorer la recherche de produit à l’aide de règles, consultez [règl
 
 Pour plus d’informations sur la définition des poids de recherche :
 
-- Pour tous les déploiements d’Adobe Commerce, consultez [Résultats de la recherche](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/catalog/search/search-results) dans le _Guide de gestion des catalogues_.
+- Pour tous les déploiements d’Adobe Commerce, consultez [Résultats de la recherche](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/catalog/search/search-results) dans le _Guide de gestion des catalogues_.
 - Pour les déploiements Adobe Commerce Optimizer autonomes, consultez la section [API REST de métadonnées](https://developer.adobe.com/commerce/services/reference/rest/#operation/createProductMetadata) dans le _Guide du développeur des services de marchandisage_.
 
 ### Classement manuel {#manual-ranking}
@@ -307,7 +336,7 @@ Lorsque **[!UICONTROL Hide a product]** est configuré dans la **règle de reche
 
 >[!AVAILABILITY]
 >
->Cette fonctionnalité est disponible dans la version [bêta](https://experienceleague.adobe.com/fr/docs/commerce-operations/release/beta#attribute-ranking-public-beta).
+>Cette fonctionnalité est disponible dans la version [bêta](https://experienceleague.adobe.com/en/docs/commerce-operations/release/beta#attribute-ranking-public-beta).
 
 **Le classement des attributs** applique automatiquement une action **[!UICONTROL Boost]**, **[!UICONTROL Bury]** ou **[!UICONTROL Hide]** à chaque produit qui correspond à une ou plusieurs conditions d’attribut, sans que vous ayez à sélectionner des SKU individuels. Le classement des attributs apparaît dans l’éditeur de règles aux côtés du [classement intelligent](#intelligent-ranking) et du [classement manuel](#manual-ranking), et est disponible pour les **règles de tous les produits**, **règles de recherche** et **règles de catégorie**. Utilisez-le pour adapter le merchandising à de grands catalogues, par exemple pour booster chaque produit d’une marque donnée ou pour enterrer chaque produit dans une couleur inhabituelle.
 
@@ -348,6 +377,8 @@ Une seule règle peut contenir jusqu’à 25 conditions d’attribut, la même l
 
 Pour les règles de suppression de la recherche, suivez [Planifier et publiez une règle de suppression de la recherche](#schedule-publish-search-suppression) à la place. Ces règles n’affichent pas d’aperçu.
 
+Pour la règle de catégorie par défaut, suivez [Créer et gérer une règle de catégorie par défaut](#default-category-rule), y compris la vérification sur les pages de catégorie avec et sans règle spécifique.
+
 1. Examinez les résultats de la règle dans le volet de test.
 1. Si la règle comporte plusieurs requêtes, testez chacune d’elles qui peut être affectée par la règle.
 1. Une fois l’opération terminée, cliquez sur **Enregistrer et publier**.
@@ -362,7 +393,7 @@ Pour les règles de suppression de la recherche, suivez [Planifier et publiez un
 
 ## Modifier, afficher et supprimer des règles {#edit-view-and-delete-rules}
 
-Pour mettre à jour les propriétés des règles existantes, suivez ces instructions. Vous ne pouvez pas modifier la vue de catalogue (portée) d’une règle après sa création ; la portée est définie lorsque vous créez la règle. Voir [Sélectionner la vue du catalogue](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/merchandising/rules/workspace#select-catalog-view).
+Pour mettre à jour les propriétés des règles existantes, suivez ces instructions. Vous ne pouvez pas modifier la vue de catalogue (portée) d’une règle après sa création ; la portée est définie lorsque vous créez la règle. Voir [Vue catalogue Select](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/workspace#select-catalog-view).
 
 ### Modifier la règle
 
@@ -441,7 +472,7 @@ Cette option permet d&#39;afficher rapidement tous les paramètres de règle, to
 | Champ | Description |
 | --- | --- |
 | Nom | Nom de la règle. Les noms des règles doivent être uniques. |
-| Type de règle | **Règle de recherche par défaut**, **Requête** (conditions de recherche spécifiques), **Règle de suppression de la recherche** (blocs correspondant aux requêtes) ou **Catégorie** (pages de catégorie), selon que la règle **s’applique à**. |
+| Type de règle | **Règle de recherche par défaut**, **Règle de catégorie par défaut** (catégories sans règle spécifique), **Règle de recherche** (conditions de recherche spécifiques), **Règle de suppression de la recherche** (blocs correspondant aux requêtes) ou **Règle de catégorie** (pages de catégorie sélectionnées), sélectionnée sous **Type et conditions de règle**. |
 | Date de début | Date de début de la règle, le cas échéant. |
 | Date de fin | Date de fin de la règle, le cas échéant. |
 | Description | Brève description de la règle. |
