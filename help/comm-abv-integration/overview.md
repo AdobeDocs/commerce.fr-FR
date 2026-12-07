@@ -22,7 +22,7 @@ Votre catalogue reste la source de vérité. Vous examinez et approuvez chaque s
 
 >[!NOTE]
 >
->Ce guide couvre le côté Commerce de l’intégration. Pour obtenir des informations générales sur [!DNL Adobe Brand Visibility], consultez la [[!DNL Adobe Brand Visibility] documentation](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home).
+>Ce guide couvre le côté Commerce de l’intégration. Pour obtenir des informations générales sur [!DNL Adobe Brand Visibility], consultez la [[!DNL Adobe Brand Visibility] documentation](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/home).
 
 
 ![Présentation de l’intégration](./assets/data-flow-overview.png)
@@ -41,7 +41,7 @@ L’intégration offre deux types d’optimisation. Pour plus d’informations, 
 | --- | --- | --- |
 | Changements | Noms et descriptions des produits | Version de la page produit orientée IA avec des données de produit structurées |
 | Qui le voit ? | Tout le monde, sur chaque canal qui utilise votre catalogue | Agents d’IA uniquement. Les acheteurs ne voient pas les modifications apportées à vos pages. |
-| Comment est-il délivré ? | Ecrit dans votre catalogue (voir le tableau ci-dessous) | [Optimiser sur Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview), à la périphérie du réseau de diffusion de contenu (CDN) |
+| Comment est-il délivré ? | Ecrit dans votre catalogue (voir le tableau ci-dessous) | [Optimiser sur Edge](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/resources/optimize-at-edge/overview), à la périphérie du réseau de diffusion de contenu (CDN) |
 
 ## Sources de catalogue prises en charge {#supported-sources}
 
