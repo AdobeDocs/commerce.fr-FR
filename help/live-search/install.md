@@ -1,6 +1,6 @@
 ---
-title: Prise en main de [!DNL Live Search]
-description: Découvrez la configuration requise et les étapes d’installation pour [!DNL Live Search] sur Adobe Commerce.
+title: Installer ou mettre à jour [!DNL Live Search]
+description: Découvrez la configuration requise et les étapes pour installer ou mettre à jour [!DNL Live Search] à partir d’Adobe Commerce.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 45b985f1-9afb-4a07-93e8-f2fe231c5400
@@ -41,16 +41,16 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 last-update: 2026-09-16
-source-git-commit: f6d90c3e1f57fbae87c87645c6914c19c4b731b7
+source-git-commit: 70a28237d3c5b35e70f47002b7c1f3066f9c125d
 workflow-type: tm+mt
-source-wordcount: '2978'
+source-wordcount: '2987'
 ht-degree: 0%
 ---
-# Configuration pour la réussite avec [!DNL Live Search]
+# Installer ou mettre à jour [!DNL Live Search]
 
-Adobe Commerce [!DNL Live Search] et [[!DNL Catalog Service]](../catalog-service/guide-overview.md) fonctionnent ensemble pour fournir une solution de recherche performante, pertinente et intuitive. Cette solution permet à vos clients de trouver exactement ce dont ils ont besoin, rapidement. Plus précisément, [!DNL Catalog Service] affiche vos données de catalogue pour les services SaaS, comme les [!DNL Live Search] à utiliser.
+Adobe Commerce [!DNL Live Search] et [[!DNL Catalog Service]](../catalog-service/guide-overview.md) fonctionnent ensemble pour fournir une solution de recherche performante, pertinente et intuitive. Cette solution permet à vos clients de trouver exactement ce dont ils ont besoin, rapidement. Plus précisément, [!DNL Catalog Service] fait apparaître vos données de catalogue pour les services SaaS, tels que [!DNL Live Search], afin de les utiliser.
 
-Cet article fournit des instructions détaillées sur l’implémentation de [!DNL Live Search] avec le [!DNL Catalog Service].
+Cet article fournit des instructions détaillées sur l’implémentation de [!DNL Live Search] avec [!DNL Catalog Service]. Pour mettre à jour une installation existante, consultez [Mise à jour de Live Search](#updating-live-search).
 
 ## Audience
 
@@ -58,18 +58,18 @@ Cet article est destiné au développeur ou à l’intégrateur système de votr
 
 ## Conditions requises
 
-- [&#128279;](https://business.adobe.com/fr/products/magento/magento-commerce.html) 2.4.4+. Pour plus d’informations, voir [Configuration requise](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/system-requirements){target="_blank"}.
+- [Adobe Commerce](https://business.adobe.com/fr/products/magento/magento-commerce.html) 2.4.4+. Pour plus d’informations, voir [Configuration requise](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/system-requirements){target="_blank"}.
 - Exécution des tâches cron et des indexeurs
 
 >[!IMPORTANT]
 >
->Avant d’implémenter [!DNL Live Search], consultez la section [&#x200B; Limites et limites &#x200B;](boundaries-limits.md) pour vous assurer que [!DNL Live Search] correspond aux besoins de votre entreprise.
+>Avant d’implémenter [!DNL Live Search], consultez la section [Limites et limites](boundaries-limits.md) pour vous assurer que [!DNL Live Search] correspond aux besoins de votre entreprise.
 
 ## Mises à jour importantes
 
-- Depuis [!DNL Live Search] 3.0.2, l’extension [!DNL Catalog Service] est fournie avec l’installation .
+- Depuis [!DNL Live Search] 3.0.2, l’extension [!DNL Catalog Service] est fournie avec l’installation.
 
-- Depuis [!DNL Live Search] version 4.0.0, l’adaptateur de recherche est [obsolète](release-notes.md#live-search-400).
+- Depuis [!DNL Live Search] 4.0.0, l’adaptateur de recherche est [obsolète](release-notes.md#live-search-400).
 
 ## Plateformes prises en charge
 
@@ -82,11 +82,11 @@ Cet article est destiné au développeur ou à l’intégrateur système de votr
 >
 >Si vous utilisez Adobe Commerce avec l’extension conforme à la loi HIPAA et le module complémentaire Healthcare, ne traitez aucune information de santé protégée (ISP) par le biais de Live Search. Live Search n’est pas un service conforme à la loi HIPAA.
 >
->Pour plus d’informations, consultez les guides [&#x200B; Préparation à la loi HIPAA sur Adobe Commerce &#x200B;](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/compliance/hipaa-ready-service/overview) et [&#x200B; Opérations &#x200B;](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/compliance/hipaa-ready-service/operations), qui répertorie Live Search parmi les services Commerce non conformes à la loi HIPAA.
+>Pour plus d’informations, consultez la section [Préparation du HIPAA pour Adobe Commerce](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/compliance/hipaa-ready-service/overview) et le guide [Opérations](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/compliance/hipaa-ready-service/operations), qui répertorie Live Search parmi les services Commerce non conformes au HIPAA.
 
 ## Présentation des workflows
 
-Le [!DNL Live Search] d’intégration nécessite que vous :
+L’intégration [!DNL Live Search] nécessite que vous :
 
 1. [Installer](#install) l’extension [!DNL Live Search]
 1. [Configurer](#configure) les clés API
@@ -94,12 +94,12 @@ Le [!DNL Live Search] d’intégration nécessite que vous :
 1. [Vérifier](#verify) que les données du catalogue ont été exportées
 1. [Configurer](#configuredata) les données
 1. [Tester](#test) la connexion
-1. [Valider](#capture) vérifier que les événements capturent des données
+1. [Valider](#capture) que les événements capturent des données
 1. [Personnaliser](#customize) votre storefront
 
-## &#x200B;1. Installation de l’extension [!DNL Live Search] {#install}
+## &#x200B;1. Installer l’extension [!DNL Live Search] {#install}
 
-[!DNL Live Search] est installé en tant qu’extension depuis [Adobe Marketplace](https://commercemarketplace.adobe.com/magento-live-search.html) via [Composer](https://getcomposer.org/). Une fois que vous avez installé et configuré [!DNL Live Search], Adobe [!DNL Commerce] commence à partager des données de recherche et de catalogue avec les services SaaS. À ce stade, les utilisateurs *administrateurs* peuvent configurer, personnaliser et gérer les facettes de recherche, les synonymes et les règles de marchandisage.
+[!DNL Live Search] est installé en tant qu’extension depuis [Adobe Marketplace](https://commercemarketplace.adobe.com/magento-live-search.html) jusqu’au [compositeur](https://getcomposer.org/). Une fois que vous avez installé et configuré [!DNL Live Search], Adobe [!DNL Commerce] commence à partager des données de recherche et de catalogue avec les services SaaS. À ce stade, les utilisateurs *Admin* peuvent configurer, personnaliser et gérer les facettes de recherche, les synonymes et les règles de marchandisage.
 
 >[!BEGINTABS]
 
@@ -107,7 +107,7 @@ Le [!DNL Live Search] d’intégration nécessite que vous :
 
 Suivez ces instructions si vous installez [!DNL Live Search] sur une nouvelle instance Commerce.
 
-1. Vérifiez que les [tâches cron](https://experienceleague.adobe.com/fr/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs) et [indexeurs](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/index-management) sont en cours d’exécution.
+1. Vérifiez que [tâches cron](https://experienceleague.adobe.com/fr/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs) et [indexeurs](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/index-management) sont en cours d’exécution.
 
 1. Utilisez le compositeur pour ajouter le module Live Search à votre projet :
 
@@ -121,7 +121,7 @@ Suivez ces instructions si vous installez [!DNL Live Search] sur une nouvelle in
    composer update magento/live-search --with-dependencies
    ```
 
-1. Désactivez les modules [!DNL OpenSearch] et associés, puis installez-les [!DNL Live Search]. [!DNL OpenSearch] et [!DNL Live Search] ne peuvent pas être activés tous les deux sur la même instance Commerce.
+1. Désactivez [!DNL OpenSearch] et les modules associés, puis installez [!DNL Live Search]. [!DNL OpenSearch] et [!DNL Live Search] ne peuvent pas être activés tous les deux sur la même instance Commerce.
 
    ```bash
    bin/magento module:disable Magento_Elasticsearch Magento_Elasticsearch8 Magento_Elasticsearch7 Magento_OpenSearch Magento_ElasticsearchCatalogPermissions Magento_InventoryElasticsearch Magento_ElasticsearchCatalogPermissionsGraphQl
@@ -146,7 +146,7 @@ Suivez ces instructions si vous installez [!DNL Live Search] sur une nouvelle in
    - Flux de catégories
    - Flux d’autorisations des catégories
 
-Après avoir vérifié les indexeurs, l’étape suivante consiste à [configurer les clés API](#configure).
+Après vérification des indexeurs, l’étape suivante consiste à [configurer les clés API](#configure).
 
 >[!TAB Instance Commerce existante]
 
@@ -154,9 +154,9 @@ Suivez ces instructions si vous installez [!DNL Live Search] sur une instance Co
 
 >[!NOTE]
 >
->Le paramètre *Admin* > _[!UICONTROL Stores]_> [!UICONTROL Settings] >_[!UICONTROL Configuration]_ > **[!UICONTROL Live Search]** > **[!UICONTROL Storefront Features]** > **[!UICONTROL Enable Product Listing Widgets]** contrôle uniquement les widgets de liste de produits. Il n’existe aucun paramètre *Admin* pour désactiver l’expérience de storefront [!DNL Live Search] complète (comme la fenêtre contextuelle de recherche). Utilisez les commandes du module d’interface de ligne de commande de cette procédure pour maintenir votre recherche storefront existante active pendant que vous configurez [!DNL Live Search].
+>Le paramètre *Admin* > _[!UICONTROL Stores]_> [!UICONTROL Settings] >_[!UICONTROL Configuration]_ > **[!UICONTROL Live Search]** > **[!UICONTROL Storefront Features]** > **[!UICONTROL Enable Product Listing Widgets]** contrôle uniquement les widgets de liste de produits. Il n’existe aucun paramètre *Admin* pour désactiver l’expérience complète du storefront [!DNL Live Search] (comme la fenêtre contextuelle de recherche). Utilisez les commandes du module CLI dans cette procédure pour maintenir votre recherche storefront existante active pendant que vous configurez [!DNL Live Search].
 
-1. Vérifiez que les [tâches cron](https://experienceleague.adobe.com/fr/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs) et [indexeurs](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/index-management) sont en cours d’exécution.
+1. Vérifiez que [tâches cron](https://experienceleague.adobe.com/fr/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs) et [indexeurs](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/index-management) sont en cours d’exécution.
 
 1. Utilisez le compositeur pour ajouter le module Live Search à votre projet :
 
@@ -170,7 +170,7 @@ Suivez ces instructions si vous installez [!DNL Live Search] sur une instance Co
    composer update magento/live-search --with-dependencies
    ```
 
-1. Désactivez les modules storefront [!DNL Live Search] tout en gardant les `Magento_LiveSearchAdapter` activés.
+1. Désactivez les modules storefront [!DNL Live Search], tout en gardant `Magento_LiveSearchAdapter` activé.
 
    ```bash
    bin/magento module:disable Magento_LiveSearchStorefrontPopover Magento_LiveSearchProductListing
@@ -180,7 +180,7 @@ Suivez ces instructions si vous installez [!DNL Live Search] sur une instance Co
 
    >[!IMPORTANT]
    >
-   >Gardez `Magento_LiveSearchAdapter` activé pendant cette phase, même s’il était [obsolète](release-notes.md#live-search-400) à partir de la version 4.0.0 d’[!DNL Live Search]. `Magento\Search\Model\EngineResolver` dépend de l’activation de ce module. Par conséquent, sa désactivation interrompt la recherche storefront existante avec une erreur `500`. `Magento_LiveSearchAdapter` ne peut pas non plus être désactivé lorsque `Magento_LiveSearchMetrics` est activé, car le `composer.json` du module `Magento_LiveSearchMetrics` déclare une dépendance sur `Magento_LiveSearchAdapter`. Il n’est pas nécessaire de désactiver `Magento_LiveSearchMetrics` pour ce workflow.
+   >Garder `Magento_LiveSearchAdapter` activé pendant cette phase, même s&#39;il était [obsolète](release-notes.md#live-search-400) à partir de [!DNL Live Search] 4.0.0. `Magento\Search\Model\EngineResolver` dépend de l&#39;activation de ce module. Par conséquent, sa désactivation interrompt la recherche storefront existante avec une erreur `500`. `Magento_LiveSearchAdapter` ne peut pas non plus être désactivé lorsque `Magento_LiveSearchMetrics` est activé, car `composer.json` du module `Magento_LiveSearchMetrics` déclare une dépendance sur `Magento_LiveSearchAdapter`. Il n’est pas nécessaire de désactiver `Magento_LiveSearchMetrics` pour ce workflow.
 
 1. Installez les mises à jour.
 
@@ -219,15 +219,15 @@ Suivez ces instructions si vous installez [!DNL Live Search] sur une instance Co
    bin/magento setup:upgrade
    ```
 
-Après avoir vérifié les indexeurs, l’étape suivante consiste à [configurer les clés API](#configure).
+Après vérification des indexeurs, l’étape suivante consiste à [configurer les clés API](#configure).
 
 >[!ENDTABS]
 
 ## &#x200B;2. Configuration des clés API {#configure}
 
-La clé API Adobe Commerce et sa clé privée associée sont nécessaires pour [!DNL Live Search] connecter à une installation d’Adobe Commerce. La clé API est générée et conservée dans le compte du titulaire de la licence [!DNL Commerce], qui peut la partager avec le développeur ou l’intégrateur système. Le développeur peut ensuite créer et gérer les espaces de données SaaS pour le compte du titulaire de la licence. Si vous disposez déjà d’un ensemble de clés API, vous n’avez pas besoin de les régénérer.
+La clé API Adobe Commerce et sa clé privée associée sont nécessaires pour connecter [!DNL Live Search] à une installation d&#39;Adobe Commerce. La clé API est générée et conservée dans le compte du titulaire de la licence [!DNL Commerce], qui peut la partager avec le développeur ou l&#39;intégrateur de systèmes. Le développeur peut ensuite créer et gérer les espaces de données SaaS pour le compte du titulaire de la licence. Si vous disposez déjà d’un ensemble de clés API, vous n’avez pas besoin de les régénérer.
 
-Découvrez comment configurer vos clés API dans l’article [Connecteur de services &#x200B;](../landing/saas.md).
+Découvrez comment configurer vos clés API dans l’article [Commerce Services Connector](../landing/saas.md).
 
 ## &#x200B;3. Synchroniser les données du catalogue {#sync}
 
@@ -261,11 +261,11 @@ Lorsque vous exécutez ces commandes, la synchronisation initiale des données d
 
 ### Futures mises à jour des produits
 
-Après la synchronisation initiale, il peut s’écouler jusqu’à 15 minutes avant que les mises à jour incrémentielles des produits ne soient disponibles pour la recherche storefront. Pour en savoir plus, consultez [Diffusion de mises à jour de produit](indexing.md) dans la documentation sur l’indexation.
+Après la synchronisation initiale, il peut s’écouler jusqu’à 15 minutes avant que les mises à jour incrémentielles des produits ne soient disponibles pour la recherche storefront. Pour en savoir plus, consultez [Mises à jour de produit en flux continu](indexing.md) dans la documentation sur l’indexation.
 
 ## &#x200B;4. Vérifier que les données ont été exportées {#verify}
 
-Vous pouvez vérifier les données de catalogue exportées depuis Adobe Commerce dans la base de données et confirmer que la synchronisation des données avec [!DNL Live Search] a réussi à l’aide de l’espace de travail [!DNL Live Search] GraphQL.
+Vous pouvez vérifier les données du catalogue exportées depuis Adobe Commerce dans la base de données et confirmer que les données ont bien été synchronisées avec [!DNL Live Search] à l’aide de l’espace de travail GraphQL [!DNL Live Search].
 
 - Dans la base de données, utilisez des requêtes SQL pour rechercher des entrées dans les tables suivantes :
 
@@ -274,14 +274,14 @@ Vous pouvez vérifier les données de catalogue exportées depuis Adobe Commerce
 
   >[!NOTE]
   >
-  >Si vous obtenez une erreur `table does not exist`, recherchez les entrées dans les tableaux `catalog_data_exporter_products` et `catalog_data_exporter_product_attributes`. Ces noms de table sont utilisés dans les versions [!DNL Live Search] antérieures à la version 4.2.1.
+  >Si vous obtenez une erreur `table does not exist`, recherchez les entrées dans les tables `catalog_data_exporter_products` et `catalog_data_exporter_product_attributes`. Ces noms de table sont utilisés dans les versions de [!DNL Live Search] antérieures à la version 4.2.1.
 
-- Utilisez le [terrain de jeu &#x200B;](https://experienceleague.adobe.com/fr/docs/commerce/live-search/live-search-admin/graphql) avec la requête par défaut (voir [Référence de GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/live-search/) pour plus de détails) pour vérifier les éléments suivants :
+- Utilisez le [terrain de jeu GraphQL](https://experienceleague.adobe.com/fr/docs/commerce/live-search/live-search-admin/graphql) avec la requête par défaut (voir [Référence GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/live-search/) pour plus de détails) pour vérifier les éléments suivants :
 
   - Le nombre de produits renvoyés est proche de ce que vous attendiez pour la vue du magasin.
   - Les facettes sont renvoyées.
 
-Pour obtenir de l’aide supplémentaire, consultez [[!DNL Live Search] catalogue non synchronisé](https://experienceleague.adobe.com/fr/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-catalog-data-sync) dans la base de connaissances du support.
+Pour obtenir de l’aide supplémentaire, consultez le [[!DNL Live Search] catalogue non synchronisé](https://experienceleague.adobe.com/fr/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-catalog-data-sync) dans la base de connaissances du support.
 
 ## &#x200B;5. Configurer les données {#configuredata}
 
@@ -289,24 +289,24 @@ La configuration correcte des données de produit garantit de bons résultats de
 
 ### Activer les widgets de liste de produits
 
-Lorsque vous installez [!DNL Live Search] version 4.0.0 ou ultérieure, le système active par défaut les widgets de liste de produits. Lorsque les widgets sont activés, un autre composant d’interface utilisateur est utilisé pour les résultats de la recherche et pour parcourir les catégories dans les pages de liste de produits. Ce composant de l’interface utilisateur effectue des appels directs à l’[API Catalog Service](https://developer.adobe.com/commerce/webapi/graphql/schema/live-search/queries/product-search), ce qui accélère les temps de réponse.
+Lorsque vous installez [!DNL Live Search] 4.0.0+, le système active par défaut les widgets de liste de produits. Lorsque les widgets sont activés, un autre composant d’interface utilisateur est utilisé pour les résultats de la recherche et pour parcourir les catégories dans les pages de liste de produits. Ce composant de l’interface utilisateur effectue des appels directs à l’[API Catalog Service](https://developer.adobe.com/commerce/webapi/graphql/schema/live-search/queries/product-search), ce qui accélère les temps de réponse.
 
-Si vous disposez d’une version de [!DNL Live Search] antérieure à 4.0.0 ou ultérieure, vous devez activer manuellement le widget Liste des produits.
+Si vous disposez d&#39;une version de [!DNL Live Search] antérieure à 4.0.0+, vous devez activer manuellement le widget Liste des produits.
 
-1. Dans *Admin*, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
+1. Depuis l’*administrateur*, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 1. Sous **[!UICONTROL Live Search]**, sélectionnez **[!UICONTROL Storefront Features]**.
-1. Définissez **[!UICONTROL Enable Product Listing Widgets]** sur `Yes`.
+1. Définir **[!UICONTROL Enable Product Listing Widgets]** sur `Yes`.
 
-   ![Activer les widgets de liste de produits](assets/ls-admin-enable-widget.png)
+   ![Activer Les Widgets De Liste De Produits](assets/ls-admin-enable-widget.png)
 
-Lorsque vous modifiez cette configuration, le message `Page cache is invalidated` s’affiche. Vous devez vider le cache du Magento pour enregistrer votre modification.
+Lorsque vous modifiez cette configuration, le message `Page cache is invalidated` s&#39;affiche. Vous devez vider le cache Magento pour enregistrer votre modification.
 
-1. Accédez à la page [Gestion du cache](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/cache-management) en effectuant l’une des opérations suivantes :
+1. Accédez à la page [Gestion du cache](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/cache-management) en effectuant l&#39;une des opérations suivantes :
 
    - Cliquez sur le lien **[!UICONTROL Cache Management]** dans le message au-dessus de l’espace de travail.
    - Dans la barre latérale _Admin_, accédez à **[!UICONTROL System]** > _[!UICONTROL Tools]_>**[!UICONTROL Cache Management]**.
 
-1. Sélectionnez le [!UICONTROL Cache Type] **Configuration** et cliquez sur **[!UICONTROL Flush Magento Cache]**.
+1. Select de la **Configuration** [!UICONTROL Cache Type] et cliquez sur **[!UICONTROL Flush Magento Cache]**.
 
    Les modifications apportées au storefront sont immédiates après avoir vidé le cache.
 
@@ -318,22 +318,22 @@ Les produits renvoyés dans [!DNL Live Search] doivent être affectés à une [c
 
 Maintenant que vos données de catalogue sont en SaaS, testez-les pour vous assurer que les données de produit sont renvoyées dans les scénarios suivants :
 
-- La zone de [!UICONTROL Search] renvoie correctement les résultats
+- La zone [!UICONTROL Search] renvoie correctement les résultats
 - L’exploration des catégories renvoie correctement les résultats
 - Les facettes sont disponibles en tant que filtres dans les pages de résultats de recherche
 
-Si tout fonctionne correctement, [!DNL Live Search] est installé, connecté et prêt à l’emploi.
+Si tout fonctionne correctement, [!DNL Live Search] est installé, connecté et prêt à l&#39;emploi.
 
-Si vous rencontrez des problèmes au niveau du storefront, vérifiez dans le fichier `var/log/system.log` les échecs ou les erreurs de communication de l’API côté services.
+Si vous rencontrez des problèmes dans le storefront, vérifiez le fichier `var/log/system.log` pour détecter les échecs ou les erreurs de communication de l’API côté services.
 
-Pour autoriser le [!DNL Live Search] à travers un pare-feu, ajoutez des `commerce.adobe.io` à la liste autorisée.
+Pour autoriser [!DNL Live Search] à passer par un pare-feu, ajoutez `commerce.adobe.io` à la liste autorisée.
 
 ## &#x200B;7. Vérifier que les événements capturent des données {#capture}
 
 Assurez-vous que les événements storefront déployés sur votre site fonctionnent. Ce contrôle est particulièrement important pour les implémentations découplées.
 
-- Passez en revue les [événements](https://developer.adobe.com/commerce/services/shared-services/storefront-events/#live-search) requis pour la [!DNL Live Search].
-- Assurez-vous que le [tableau de bord de la recherche en direct](performance.md) affiche les données de vos environnements hors production.
+- Examinez les [événements](https://developer.adobe.com/commerce/services/shared-services/storefront-events/#live-search) requis pour [!DNL Live Search].
+- Assurez-vous que le tableau de bord [Live Search](performance.md) affiche les données de vos environnements hors production.
 - [Vérifier la collecte des événements](https://developer.adobe.com/commerce/services/shared-services/storefront-events/collector/verify).
 
 ## &#x200B;8. Personnalisation pour votre storefront {#customize}
@@ -348,7 +348,7 @@ Dans ce scénario, vous pouvez personnaliser le JavaScript selon vos propres bes
 - [Référentiel de widgets PLP](https://github.com/adobe/storefront-product-listing-page)
 - [Référentiel de barre de recherche](https://github.com/adobe/storefront-search-as-you-type)
 
-## Mise à jour des [!DNL Live Search]
+## Mise à jour de [!DNL Live Search] {#updating-live-search}
 
 Avant de mettre à jour [!DNL Live Search], vérifiez la version de [!DNL Live Search] installée à l’aide du compositeur.
 
@@ -356,29 +356,29 @@ Avant de mettre à jour [!DNL Live Search], vérifiez la version de [!DNL Live S
 composer show magento/module-live-search | grep version
 ```
 
-Pour mettre à jour [!DNL Live Search], exécutez la commande suivante à partir de la ligne de commande :
+Pour mettre à jour [!DNL Live Search], exécutez ce qui suit à partir de la ligne de commande :
 
 ```bash
 composer update magento/live-search --with-dependencies
 ```
 
-Pour effectuer une mise à jour vers une version majeure telle que de 3.1.1 à 4.0.0, modifiez le fichier `.json` de [!DNL Composer] racine du projet comme suit :
+Pour mettre à jour vers une version majeure, telle que de 3.1.1 à 4.0.0, modifiez le fichier racine [!DNL Composer] `.json` du projet comme suit :
 
-1. Si la version `magento/live-search` actuellement installée est `3.1.1` ou inférieure et que vous effectuez une mise à niveau vers la version `4.0.0` ou supérieure, exécutez la commande suivante avant la mise à niveau :
+1. Si votre version de `magento/live-search` actuellement installée est `3.1.1` ou inférieure et que vous effectuez une mise à niveau vers la version `4.0.0` ou ultérieure, exécutez la commande suivante avant la mise à niveau :
 
    ```bash
    bin/magento module:enable Magento_AdvancedSearch
    ```
 
-   Pour plus d’informations sur la version `magento/live-search` actuellement installée, exécutez la commande suivante :
+   Pour plus d&#39;informations sur la version `magento/live-search` actuellement installée, exécutez la commande suivante :
 
    ```bash
    composer show magento/live-search
    ```
 
-1. Ouvrez le fichier de `composer.json` racine et recherchez des `magento/live-search`.
+1. Ouvrez le fichier racine `composer.json` et recherchez `magento/live-search`.
 
-1. Dans la section `require` , mettez à jour le numéro de version comme suit :
+1. Dans la section `require`, mettez à jour le numéro de version comme suit :
 
    ```json
    "require": {
@@ -388,7 +388,7 @@ Pour effectuer une mise à jour vers une version majeure telle que de 3.1.1 à 4
     }
    ```
 
-1. Enregistrez `composer.json`. Exécutez ensuite la commande suivante à partir de la ligne de commande :
+1. Enregistrer `composer.json`. Exécutez ensuite la commande suivante à partir de la ligne de commande :
 
    ```bash
    composer update magento/live-search --with-dependencies
@@ -396,18 +396,18 @@ Pour effectuer une mise à jour vers une version majeure telle que de 3.1.1 à 4
 
 ## Désinstallation de [!DNL Live Search]
 
-Pour désinstaller [!DNL Live Search], voir [Désinstaller les modules](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/tutorials/uninstall-modules).
+Pour désinstaller [!DNL Live Search], consultez la section [Désinstaller les modules](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/tutorials/uninstall-modules).
 
-## packages [!DNL Live Search]
+## [!DNL Live Search] packages
 
 L’extension [!DNL Live Search] se compose des packages suivants :
 
 | Package | Description |
 | --- | --- |
-| `module-live-search` | Permet aux commerçants de configurer leurs paramètres de recherche pour les facettes, les synonymes, les règles de requête, etc., et donne accès à un terrain de jeu GraphQL en lecture seule pour tester les requêtes provenant de l’*Administrateur*. |
+| `module-live-search` | Permet aux commerçants de configurer leurs paramètres de recherche pour les facettes, les synonymes, les règles de requête, etc., et donne accès à un terrain de jeu GraphQL en lecture seule pour tester les requêtes de *Admin*. |
 | `module-live-search-storefront-popover` | Une fenêtre contextuelle « rechercher en cours de frappe » remplace la recherche rapide standard et renvoie les données et les miniatures des meilleurs résultats de recherche. |
 | `module-live-search-product-listing` | Couvre les résultats de recherche et de navigation (PLP) et inclut les zones de facettisation, de tri et de fiche produit sur la page. |
-| `module-live-search-adapter` | **(Depuis la version 4.0.0 de [!DNL Live Search], l’adaptateur de recherche est [obsolète](release-notes.md#live-search-400).)** Achemine les requêtes de recherche du storefront vers le service [!DNL Live Search] et effectue le rendu des résultats dans le storefront. <br />- Navigation par catégorie - Achemine les requêtes du storefront [navigation supérieure](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/catalog/navigation/navigation-top) vers le service de recherche.<br />- Recherche globale - Achemine les requêtes du champ [recherche rapide](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/catalog/search/search) vers le service de [!DNL Live Search]. Le champ de recherche rapide se trouve dans le coin supérieur droit de la page du storefront. |
+| `module-live-search-adapter` | **(Depuis [!DNL Live Search] 4.0.0, l’adaptateur de recherche est [obsolète](release-notes.md#live-search-400).)** Achemine les requêtes de recherche du storefront vers le service [!DNL Live Search] et effectue le rendu des résultats dans le storefront. <br />- Navigation dans les catégories - Achemine les requêtes du storefront [navigation supérieure](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/catalog/navigation/navigation-top) vers le service de recherche.<br />- Recherche globale - Achemine les requêtes du champ [recherche rapide](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/catalog/search/search) vers le service [!DNL Live Search]. Le champ de recherche rapide se trouve dans le coin supérieur droit de la page du storefront. |
 
 ## [!DNL Live Search] dépendances
 
@@ -432,25 +432,25 @@ Le métapaquet [!DNL Composer] pour installer l’extension [!DNL Live Search] c
 
 ## Concepts avancés
 
-Les sections suivantes contiennent des rubriques plus détaillées lorsque vous utilisez [!DNL Live Search] et [!DNL Catalog Service].
+Les sections suivantes fournissent des rubriques plus avancées lors de l’utilisation de [!DNL Live Search] et [!DNL Catalog Service].
 
 ### Point d’entrée
 
-[!DNL Live Search] communique via le point d’entrée à l’adresse `https://catalog-service.adobe.io/graphql`.
+[!DNL Live Search] communique via le point d’entrée à `https://catalog-service.adobe.io/graphql`.
 
-Comme [!DNL Live Search] n’a pas accès à la base de données complète des produits, les API [!DNL Live Search] GraphQL et Commerce core GraphQL n’ont pas une parité totale.
+Comme [!DNL Live Search] n’a pas accès à l’ensemble de la base de données de produits, les API GraphQL et Commerce core GraphQL [!DNL Live Search] n’ont pas une parité totale.
 
 Adobe recommande d’appeler directement les API SaaS, en particulier le point d’entrée du service de catalogue.
 
 - Amélioration des performances et réduction de la charge du processeur en contournant le processus Commerce database/Graphql.
-- Pour améliorer les performances et réduire la charge du processeur, appelez [!DNL Live Search], [!DNL Catalog Service] et [!DNL Product Recommendations] à partir d’un point d’entrée unique à l’aide d’une fédération [!DNL Catalog Service].
+- Pour améliorer les performances et réduire la charge du processeur, appelez [!DNL Live Search], [!DNL Catalog Service] et [!DNL Product Recommendations] à partir d’un point d’entrée unique à l’aide de la fédération [!DNL Catalog Service].
 
-Pour certains cas d’utilisation, il peut être préférable d’appeler le [!DNL Catalog Service] pour obtenir des détails sur le produit et des scénarios similaires. Voir la requête [refineProduct](https://developer.adobe.com/commerce/webapi/graphql/schema/catalog-service/queries/refine-product) GraphQL pour plus d’informations.
+Pour certains cas d’utilisation, il peut être préférable d’appeler le [!DNL Catalog Service] pour les détails du produit et des scénarios similaires. Voir la requête GraphQL [refineProduct](https://developer.adobe.com/commerce/webapi/graphql/schema/catalog-service/queries/refine-product) pour plus d’informations.
 
 Si vous disposez d’une implémentation découplée personnalisée, consultez les implémentations de référence [!DNL Live Search] :
 
 - [Widget PLP](https://github.com/adobe/storefront-product-listing-page)
-- [champ [!DNL Live Search]](https://github.com/adobe/storefront-search-as-you-type)
+- [Champ [!DNL Live Search]](https://github.com/adobe/storefront-search-as-you-type)
 
 La collecte automatique des données d’interaction utilisateur ne fonctionne pas par défaut si vous n’utilisez pas les composants standard tels que l’adaptateur de recherche, les widgets Luma ou les widgets AEM CIF. Adobe AI utilise ces données collectées pour le marchandisage intelligent et le suivi des performances. Pour résoudre ce problème, vous devez développer une solution personnalisée pour implémenter cette collecte de données en mode découplé.
 
@@ -499,32 +499,32 @@ Les widgets [!DNL Live Search] prennent en charge les langues suivantes :
 | Chinois | Chine | zh_CN | zh_Hans_CN |
 | Chinois | Taïwan | zh_TW | zh_Hant_TW |
 
-Si le widget détecte que le paramètre Langue d’administration de Commerce correspond à une langue prise en charge, il utilise cette langue par défaut. Dans le cas contraire, le widget est défini par défaut sur Anglais. Dans Admin, le paramètre de langue est configuré en accédant à _[!UICONTROL Stores]_> [!UICONTROL Settings] >_[!UICONTROL Configuration]_ > _[!UICONTROL General]_> [!UICONTROL Country Options].
+Si le widget détecte que le paramètre Langue d’administration de Commerce correspond à une langue prise en charge, il utilise cette langue par défaut. Dans le cas contraire, le widget est défini par défaut sur Anglais. Dans l’administration, le paramètre de langue est configuré en accédant à _[!UICONTROL Stores]_> [!UICONTROL Settings] >_[!UICONTROL Configuration]_ > _[!UICONTROL General]_> [!UICONTROL Country Options].
 
-Les administrateurs peuvent également définir la langue de l’[index de recherche](settings.md#language) pour garantir de meilleurs résultats de recherche.
+Les administrateurs peuvent également définir la langue de l’[index de recherche](settings.md#language), afin d’obtenir de meilleurs résultats de recherche.
 
 ### Référentiel de code de widget
 
-Le code du widget de page de liste de produits et du widget de champ de [!DNL Live Search] peut être téléchargé à partir de GitHub.
+Le code du widget de page de liste de produits et du widget de champ [!DNL Live Search] peut être téléchargé à partir de GitHub.
 
-Les développeurs et développeuses qui ont accès au code peuvent personnaliser son fonctionnement et son aspect. Ils hébergent le code sur leurs propres serveurs, mais utilisent toujours le service [!DNL Live Search].
+Les développeurs et développeuses qui ont accès au code peuvent personnaliser son fonctionnement et son aspect. Ils hébergent le code sur leurs propres serveurs mais utilisent toujours le service [!DNL Live Search].
 
 - [Widget PLP](https://github.com/adobe/storefront-product-listing-page)
 - [Barre de recherche](https://github.com/adobe/storefront-search-as-you-type)
 
 ### Extension Data Export
 
-Une fois [!DNL Live Search] activé, l’extension d’exportation de données synchronise les données Commerce entre l’application Commerce et [!DNL Live Search]. Ce processus garantit que les données Commerce les plus récentes sont disponibles sur le storefront. Dans l’Administration, vous pouvez vérifier l’état de synchronisation à l’aide du tableau de bord Data Management. Vous pouvez gérer et résoudre les problèmes du processus d’exportation des données à l’aide de l’interface de ligne de commande et des journaux Commerce. Pour plus d’informations, consultez le [&#x200B; Guide d’exportation de données &#x200B;](../data-export/overview.md).
+Une fois que [!DNL Live Search] est activé, l’extension d’exportation de données synchronise les données Commerce entre l’application Commerce et [!DNL Live Search]. Ce processus garantit que les données Commerce les plus récentes sont disponibles sur le storefront. Dans l’Administration, vous pouvez vérifier l’état de synchronisation à l’aide du tableau de bord Data Management. Vous pouvez gérer et résoudre les problèmes du processus d’exportation des données à l’aide de l’interface de ligne de commande et des journaux Commerce. Pour plus d&#39;informations, consultez le [Guide d&#39;exportation des données](../data-export/overview.md).
 
 ### Inventory management
 
-[!DNL Live Search] prend en charge les fonctionnalités [Inventory management](https://experienceleague.adobe.com/fr/docs/commerce-admin/inventory/introduction) dans Commerce. Pour activer la prise en charge complète, vous devez [mettre à jour](install.md#updating-live-search) le module de dépendance `commerce-data-export` à la version 102.2.0+.
+[!DNL Live Search] prend en charge les fonctionnalités [Inventory management](https://experienceleague.adobe.com/fr/docs/commerce-admin/inventory/introduction) dans Commerce. Pour activer la prise en charge complète, vous devez [mettre à jour](install.md#updating-live-search) le module de dépendance `commerce-data-export` vers la version 102.2.0+.
 
-[!DNL Live Search] renvoie une valeur de type boolean qui indique si un produit est disponible dans Inventory management, mais ne contient aucune information sur la source qui possède le stock.
+[!DNL Live Search] renvoie une valeur booléenne indiquant si un produit est disponible dans Inventory management, mais ne contient pas d’informations sur la source qui possède le stock.
 
 ### Indexeur de prix
 
-[!DNL Live Search] clients peuvent utiliser l&#39;indexeur de prix [SaaS](../price-index/price-indexing.md), qui offre des mises à jour de changement de prix et une synchronisation plus rapides.
+Les clients [!DNL Live Search] peuvent utiliser l&#39;indexeur de prix [SaaS](../price-index/price-indexing.md), qui fournit des mises à jour de changement de prix et un temps de synchronisation plus rapides.
 
 ### Prise en charge des prix
 
@@ -535,9 +535,9 @@ Actuellement, les prix de base sont soutenus. Les prix avancés non pris en char
 - Coût
 - Prix minimum annoncé
 
-Examinez le [maillage API](../catalog-service/mesh.md) pour des calculs de prix plus complexes.
+Consultez [Maillage API](../catalog-service/mesh.md) pour des calculs de prix plus complexes.
 
-Le format des prix prend en charge le paramètre de configuration des paramètres régionaux dans l’instance Commerce : *Magasins* > Paramètres > *Configuration* > Général > *Général* > Options locales > Paramètres régionaux.
+Le format de prix prend en charge le paramètre de configuration des paramètres régionaux dans l’instance Commerce : *Magasins* > Paramètres > *Configuration* > Général > *Général* > Options locales > Paramètres régionaux.
 
 ### Prise en charge du storefront découplé
 
@@ -561,14 +561,14 @@ Ce module ajoute des contextes supplémentaires aux requêtes GraphQL :
 
 [!DNL Live Search] fonctionne avec PWA Studio, mais les développeurs storefront observent des différences par rapport aux autres implémentations de Commerce, en particulier dans certains scénarios pilotés par GraphQL et certaines caractéristiques de réponse.
 
-- L’implémentation PWA actuelle de [!DNL Live Search] nécessite davantage de temps de traitement pour renvoyer les résultats de la recherche qu’une [!DNL Live Search] avec le storefront Commerce natif.
-- [!DNL Live Search] dans PWA ne prend pas en charge [la gestion des événements](https://developer.adobe.com/commerce/services/shared-services/storefront-events/sdk/). Par conséquent, les rapports de recherche et le marchandisage intelligent ne fonctionnent pas sur les vitrines PWA.
-- Lors de l&#39;utilisation de [&#128279;](https://developer.adobe.com/commerce/pwa-studio/), GraphQL ne prend pas en charge le filtrage directement sur `description`, `name`, `short_description`, mais ces champs peuvent être renvoyés avec un filtre plus général.
+- L’implémentation PWA actuelle de [!DNL Live Search] nécessite plus de temps de traitement pour renvoyer les résultats de recherche que [!DNL Live Search] avec le storefront Commerce natif.
+- [!DNL Live Search] dans PWA ne prend pas en charge la [gestion des événements](https://developer.adobe.com/commerce/services/shared-services/storefront-events/sdk/). Par conséquent, les rapports de recherche et le marchandisage intelligent ne fonctionnent pas sur les vitrines PWA.
+- Lors de l’utilisation de [PWA Studio](https://developer.adobe.com/commerce/pwa-studio/), GraphQL ne prend pas en charge le filtrage directement sur `description`, `name`, `short_description`, mais ces champs peuvent être renvoyés avec un filtre plus général.
 
 Pour utiliser [!DNL Live Search] avec PWA Studio, les intégrateurs doivent également :
 
 1. Installez [livesearch-storefront-utils](https://www.npmjs.com/package/@magento/ds-livesearch-storefront-utils).
-1. Définissez la `environmentId` dans l’objet `storeDetails`.
+1. Définissez `environmentId` dans l’objet `storeDetails`.
 
    ```javascript
    const storeDetails: StoreDetailsProps = {
@@ -587,4 +587,4 @@ Pour utiliser [!DNL Live Search] avec PWA Studio, les intégrateurs doivent éga
 
 ### Cookies
 
-Pour améliorer la fonctionnalité de recherche, [!DNL Live Search] collecte les données d’interaction utilisateur et stocke ces informations dans des cookies de navigateur. Cette collecte de données nécessite le consentement de l’utilisateur lorsque les restrictions de cookie sont activées. [!DNL Live Search] et [!DNL Product Recommendations] partagent le même mécanisme de collecte de données et de gestion des cookies. Pour plus d’informations sur les restrictions relatives aux cookies et la conformité en matière de confidentialité, consultez [Gestion des restrictions sur les cookies](../product-recommendations/setting-cookie.md).
+Pour améliorer les fonctionnalités de recherche, [!DNL Live Search] collecte des données d&#39;interaction utilisateur et stocke ces informations dans des cookies de navigateur. Cette collecte de données nécessite le consentement de l’utilisateur lorsque les restrictions de cookie sont activées. [!DNL Live Search] et [!DNL Product Recommendations] partagent le même mécanisme de collecte de données et de gestion des cookies. Pour plus d’informations sur les restrictions relatives aux cookies et la conformité en matière de confidentialité, consultez [Gérer les restrictions relatives aux cookies](../product-recommendations/setting-cookie.md).

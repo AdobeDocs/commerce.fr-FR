@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 51684cdeb0f1e9f82c3dc5eee935510ddcf169f1
+source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
 workflow-type: tm+mt
-source-wordcount: '11751'
+source-wordcount: '11715'
 ht-degree: 0%
 ---
 # Notes de mise à jour
@@ -84,24 +84,24 @@ En savoir plus sur [Commerce Admin dans l’expérience unifiée Adobe](https://
 
 ## Décembre 2026 - #2 de mise à jour {#latest}
 
-[!BADGE Sandbox]{type=Caution tooltip="Les éléments répertoriés ne sont actuellement disponibles que dans les environnements Sandbox. Adobe commence par rendre les nouvelles versions disponibles dans les environnements Sandbox afin de donner le temps de tester les modifications à venir avant que la version ne soit disponible dans les environnements de production."}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE Production]{type=Neutral tooltip="Les éléments répertoriés sont actuellement disponibles dans les environnements de production."}
 
-Les éléments suivants seront publiés dans les environnements de production le 8 décembre 2026.
+Les éléments suivants ont été publiés dans les environnements de production le 8 décembre 2026.
 
 >[!BEGINSHADEBOX]
 
 ### Joindre des fichiers PDF aux e-mails personnalisés
 
-Le point d’entrée REST [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) accepte désormais un tableau `attachments` facultatif, ce qui vous permet d’envoyer des fichiers, tels qu’une étiquette de retour, avec un e-mail. <!-- ACCS-2224 -->
+Le point d’entrée REST [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email#attach-files-to-an-email) accepte désormais un tableau `attachments` facultatif, ce qui vous permet d’envoyer des fichiers, tels qu’une étiquette de retour, avec un e-mail. <!-- ACCS-2224 -->
 
 1. Chargez le fichier avec les [points d’entrée de chargement prédéfinis](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads), en définissant `mediaResourceType` sur `CUSTOM_EMAIL_ATTACHMENT`.
 1. Envoyez le `key` renvoyé par le chargement dans le tableau `attachments`, avec un `filename` facultatif à afficher au destinataire.
 
 ### Annuler les éléments de commande sélectionnés
 
-Le nouveau point d&#39;entrée REST `POST /V1/orders/:orderId/cancel-items` annule les éléments de commande sélectionnés sans affecter le reste de la commande.<!-- ACCS-2379, ACCS-2380 -->
+Le nouveau point d’entrée REST [`POST /V1/orders/:orderId/cancel-items`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/order-management#cancel-selected-order-items) annule les éléments de commande sélectionnés sans affecter le reste de la commande. <!-- ACCS-2379, ACCS-2380 -->
 
 L&#39;annulation des articles sélectionnés n&#39;annule pas les paiements ou ne déclenche pas de webhooks d&#39;annulation de commande entière.
 
@@ -113,12 +113,6 @@ Les webhooks de collecte des totaux en cours de traitement et de collecte des im
 * Les lignes de produit dans `oopQuote.items` de la payload webhook de collecte de taxes incluent le `line_key` de l’élément de panier correspondant. <!-- CEXT-7102, ACCS-2275 -->
 * Dans les réponses de prix d&#39;article et de remise, faites référence à un article non enregistré par son `line_key`. Utilisez `line_key` au lieu de `item_id` dans une entrée `price_updates` ou répertoriez les clés de ligne dans `discount_item_id_array`.
 * Les éléments du panier dans les payloads webhook du collecteur de totaux en cours de traitement incluent désormais `is_virtual`, qui inclut les éléments qui ne sont pas enregistrés. <!-- ACCS-2383 -->
-
-### Répertorier les chaînes de modification de commande d’un client
-
-Le nouvel objet GraphQL `Customer.order_chains` répertorie les chaînes de modification de commande d’un client, une commande d’origine et chaque commande modifiée à partir de celle-ci, pour la vue de magasin actuelle. Les chaînes dont l&#39;activité est la plus récente sont répertoriées en premier. <!-- ACCS-2226, ACCS-2248 -->
-
-Pour activer cette fonctionnalité, contactez votre responsable du succès client Adobe Commerce ou créez un ticket d’assistance.
 
 ### Marquer les frais d&#39;expédition comme indisponibles
 
@@ -132,7 +126,7 @@ Le nouveau webhook synchrone `plugin.magento.out_of_process_payment_methods.api.
 
 ### Récupérer les produits comparés pour la création de commande d’administration
 
-Les nouveaux points d’entrée REST d’administration renvoient les produits comparés d’un client. Une page Créer une commande personnalisée créée avec [!DNL Admin UI SDK] peut donc les ajouter au panier.
+Les nouveaux [points d’entrée REST d’administration](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-compare-lists) renvoient les produits comparés d’un client, de sorte qu’une page Créer une commande personnalisée créée avec [!DNL Admin UI SDK] peut les ajouter au panier.
 
 * `GET /V1/customers/:customerId/compare-list/items` renvoie les produits de la liste de comparaison du client. <!-- ACCS-2331 -->
 
@@ -147,7 +141,7 @@ Cette fonctionnalité nécessite que vous [activiez les rapports](https://experi
 
 ### Définir des dates d’expiration pour les coupons individuels
 
-Les règles de prix de panier qui utilisent un coupon spécifique peuvent désormais définir une date d’expiration pour chaque code de coupon. <!-- CCSAAS-5883 -->
+Les règles de prix de panier qui utilisent un coupon spécifique peuvent désormais définir une date d’expiration de [pour chaque code de coupon](https://experienceleague.adobe.com/fr/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates). <!-- CCSAAS-5883 -->
 
 Pour utiliser les dates d’expiration des coupons, activez **[!UICONTROL Use individual coupon expiration dates]** dans la règle de prix du panier. Cette option est disponible pour les règles [!UICONTROL Specific Coupon] qui ne génèrent pas automatiquement de codes de coupon.
 

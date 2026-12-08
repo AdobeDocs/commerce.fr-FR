@@ -1,20 +1,18 @@
 ---
 user-guide-title: Guide [!DNL Live Search]
 breadcrumb-title: '[!DNL Live Search]'
-user-guide-description: Ce guide fournit des instructions détaillées sur l’utilisation  [!DNL Live Search]  à partir d’Adobe Commerce.
+user-guide-description: Ce guide fournit des instructions détaillées sur l'utilisation de [!DNL Live Search] d'Adobe Commerce.
 role: Admin
 feature: Services, Search
-source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
+source-git-commit: 70a28237d3c5b35e70f47002b7c1f3066f9c125d
 workflow-type: tm+mt
-source-wordcount: '105'
+source-wordcount: '104'
 ht-degree: 7%
-
 ---
-
 # [!DNL Live Search] pour Commerce {#live-search}
 
 - [Qu&#39;est-ce que  [!DNL Live Search] ?](overview.md)
-- [Installer](install.md)
+- [Installer ou mettre à jour Live Search](install.md)
 - [Configuration de Live Search](workspace.md)
 - [Limites et limites](boundaries-limits.md)
 - [Bonnes pratiques](best-practice.md)
@@ -22,7 +20,7 @@ ht-degree: 7%
 - Storefront {#live-search-storefront}
   - [Widgets de storefront](storefront-widgets.md)
   - [Page de liste de produits](plp-styling.md)
-  - [Storefront  [!DNL Popover]](storefront-popover.md)
+  - [Storefront [!DNL Popover]](storefront-popover.md)
   - [Migration vers le widget PLP](migrate-to-plp.md)
 - Admin {#live-search-admin}
   - [Performances](performance.md)
@@ -49,5 +47,5 @@ ht-degree: 7%
   - [GraphQL](graphql.md)
   - [Paramètres](settings.md)
   - [Recherche sémantique](semantic-search.md)
-- [Guide du développeur](https://developer.adobe.com/commerce/services/shared-services/storefront-events/)
+- [Documentation destinée aux développeurs sur les événements Storefront](developer-documentation.md)
 - [Retour à la page d’accueil des services Commerce](https://experienceleague.adobe.com/fr/docs/commerce/user-guides/home)
