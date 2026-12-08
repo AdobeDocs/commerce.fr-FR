@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: b26c1c90a5d88f2a321d5ada807e8f44a0f64342
+source-git-commit: 27d636e0b82e34475daeddaf79838d2c74312dfd
 workflow-type: tm+mt
-source-wordcount: '3788'
+source-wordcount: '3813'
 ht-degree: 0%
 ---
 # Notes De Mise À Jour De [!DNL SaaS Data Export Extension]
@@ -60,6 +60,12 @@ Les mises à jour incluent :
 >L’extension [!DNL SaaS data export] est une collection de modules installés automatiquement avec [!DNL Live Search], [!DNL Product Recommendations] et [!DNL Catalog Service]. Vous pouvez vérifier la version installée sur votre système à l’aide de [!DNL Composer]. Dans certains cas, vous souhaiterez peut-être mettre à niveau l’extension d’exportation de données sur votre système pour relever les correctifs ou les nouvelles fonctionnalités sans mettre à jour la version du service Commerce.
 
 ## Versions de 2026 {#release-notes-2026}
+
+### Version 103.6.2
+
+_4 Décembre 2026_
+
+![Correctif](../assets/fix.svg) **Amélioration de la validation de l’URL pour les requêtes API.** Ce correctif réduit le risque d’exposition des informations d’identification à des destinations inattendues. <!--MDEE-1495-->
 
 ### Version 103.6.1
 
@@ -213,7 +219,7 @@ _13 Avril 2026_
 - Correction d’un problème en raison duquel les produits supprimés n’étaient pas correctement supprimés des services Commerce connectés si le service d’exportation n’était pas disponible lors de la suppression. Les opérations de reprise et de resynchronisation s’assurent désormais que les produits supprimés sont correctement répercutés dans SaaS. <!--MDEE-1319-->
 - Les entités de catalogue (produits et catégories) peuvent désormais être exportées vers les services Commerce connectés même si les valeurs d’attribut sont manquantes pour la vue de magasin d’administration. Cela améliore la compatibilité avec les extensions tierces et réduit les erreurs d’exportation dues à des valeurs par défaut manquantes. <!--MDEE-1333-->
 
-![Correction](../assets/fix.svg) Correction d&#39;une erreur sur la page État de synchronisation des flux de données qui pouvait se produire lorsque les enregistrements de flux contenaient des données inattendues ou manquantes. Le système gère désormais ces cas avec élégance, améliorant ainsi la stabilité et prévenant les accidents. Si vous utilisez le connecteur Adobe Commerce Optimizer pour synchroniser les données d’Adobe Commerce avec Adobe Commerce Optimizer, mettez à jour vers [Adobe Commerce Optimizer Connector version 1.0.11](https://experienceleague.adobe.com/fr/docs/commerce/aco-optimizer-connector/release-notes) ou ultérieure pour le correctif.<!--MDEE-1327-->
+![Correction](../assets/fix.svg) Correction d&#39;une erreur sur la page État de synchronisation des flux de données qui pouvait se produire lorsque les enregistrements de flux contenaient des données inattendues ou manquantes. Le système gère désormais ces cas avec élégance, améliorant ainsi la stabilité et prévenant les accidents. Si vous utilisez le connecteur Adobe Commerce Optimizer pour synchroniser les données d’Adobe Commerce avec Adobe Commerce Optimizer, mettez à jour vers [Adobe Commerce Optimizer Connector version 1.0.11](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/release-notes) ou ultérieure pour le correctif.<!--MDEE-1327-->
 
 ### Version 103.4.21
 
@@ -239,7 +245,7 @@ _6 Février 2026_
 
 _2 Février 2026_
 
-![Correction](../assets/fix.svg) d’un problème en raison duquel les lots d’éléments pouvaient dépasser la limite autorisée lors des mises à jour, provoquant `items_limit_exceeded` erreurs lors de la synchronisation des données avec [les services Commerce](https://experienceleague.adobe.com/fr/docs/commerce/user-guides/home) ou [Adobe Commerce Optimizer](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/setup/data-sync). <!--MDEE-1264-->
+![Correction](../assets/fix.svg) d’un problème en raison duquel les lots d’éléments pouvaient dépasser la limite autorisée lors des mises à jour, provoquant `items_limit_exceeded` erreurs lors de la synchronisation des données avec [les services Commerce](https://experienceleague.adobe.com/en/docs/commerce/user-guides/home) ou [Adobe Commerce Optimizer](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/data-sync). <!--MDEE-1264-->
 
 ![Correctif](../assets/fix.svg) Amélioration de la fiabilité des exportations de données de produit en ajoutant une logique pour enregistrer les éléments ayant échoué lors de la collecte des options de produit groupées. <!--CCSAAS-4458-->
 
@@ -267,7 +273,7 @@ _24 Novembre 2025_
 
 _22 Octobre 2025_
 
-![Nouveau](../assets/new.svg) Ajout de la prise en charge de l’extension Statut de synchronisation des flux de données pour surveiller et résoudre les problèmes de transfert de données de [!DNL Adobe Commerce] vers les services connectés ([!DNL Catalog Service], [!DNL Live Search] et [!DNL Product Recommendations]). Pour plus d’informations sur l’installation et l’utilisation de cette extension, consultez [Surveillance de l’état de synchronisation des flux de données](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) dans le *Guide d’administration de Commerce*. <!--MDEE-954-->
+![Nouveau](../assets/new.svg) Ajout de la prise en charge de l’extension Statut de synchronisation des flux de données pour surveiller et résoudre les problèmes de transfert de données de [!DNL Adobe Commerce] vers les services connectés ([!DNL Catalog Service], [!DNL Live Search] et [!DNL Product Recommendations]). Pour plus d’informations sur l’installation et l’utilisation de cette extension, consultez [Surveillance de l’état de synchronisation des flux de données](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) dans le *Guide d’administration de Commerce*. <!--MDEE-954-->
 
 ### Version 103.4.14
 
@@ -293,7 +299,7 @@ _18 Septembre 2025_
 
 _29 Août 2025_
 
-![Nouveau](../assets/new.svg) [!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
+![Nouveau](../assets/new.svg) [!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
 Ajout de la prise en charge d’attributs de produit supplémentaires pour inclure la classe de taxe, le jeu d’attributs et les données d’inventaire des configurations de produit Commerce dans le flux de produits. Les clients qui souhaitent inclure ces attributs dans les flux d’exportation de produits doivent ajouter le module Attributs de produit supplémentaires à leur projet Adobe Commerce. Voir [Ajouter une classe de taxe, un jeu d&#39;attributs et des attributs d&#39;inventaire](add-tax-attribute-set-inventory-attributes.md).<!--MDEE-1135-->
 
 ![Correctif](../assets/fix.svg) Correction d&#39;un problème qui entraînait une synchronisation incorrecte des mises à jour de produits supprimées si une erreur se produisait pendant un index de produit complet. Désormais, toutes les suppressions de produits sont correctement synchronisées, même si une erreur se produit pendant le processus d’indexation. <!--MDEE-1144-->
@@ -344,7 +350,7 @@ _20 Juin 2025_
 
 _27 Mai 2025_
 
-![L&#39;exportation de données SaaS &#x200B;](../assets/new.svg) prend désormais en charge le type de produit Adobe Commerce `giftcard`. Dans le flux de données, les produits de carte cadeau sont exportés en tant que produits simples avec le type d’attribut de produit `ac_giftcard`. <!--MDEE-1042-->
+![L&#39;exportation de données SaaS ](../assets/new.svg) prend désormais en charge le type de produit Adobe Commerce `giftcard`. Dans le flux de données, les produits de carte cadeau sont exportés en tant que produits simples avec le type d’attribut de produit `ac_giftcard`. <!--MDEE-1042-->
 
 ![Correctif](../assets/fix.svg) Amélioration des rapports d’erreur d’exportation de données. Les journaux incluent désormais des messages d’erreur plus détaillés, y compris des détails techniques d’origine, pour faciliter le débogage et le suivi des erreurs. <!--MDEE-1064-->
 
@@ -418,7 +424,7 @@ _13 Février 2025_
 
 _28 Janvier 2025_
 
-![Les mises à jour intermédiaires &#x200B;](../assets/fix.svg) pour les entités de produit et de catégorie sont désormais correctement déclenchées lors des mises à jour des données d&#39;exportation de données.<!--MDEE-963-->
+![Les mises à jour intermédiaires ](../assets/fix.svg) pour les entités de produit et de catégorie sont désormais correctement déclenchées lors des mises à jour des données d&#39;exportation de données.<!--MDEE-963-->
 
 ### Version 103.3.17
 
@@ -530,7 +536,7 @@ _31 Mai 2024_
 
 _21 Mai 2024_
 
-![L&#39;exportation de données SaaS &#x200B;](../assets/new.svg) met désormais en cache les attributs Entity-Attribute-Value (EAV) pour la requête de métadonnées d&#39;attribut.
+![L&#39;exportation de données SaaS ](../assets/new.svg) met désormais en cache les attributs Entity-Attribute-Value (EAV) pour la requête de métadonnées d&#39;attribut.
 
 ![Correctif](../assets/fix.svg) Correction d’un problème en raison duquel le flux `InventoryStockStatus` n’était pas enregistré lors de la nouvelle tentative si le produit était supprimé.
 
