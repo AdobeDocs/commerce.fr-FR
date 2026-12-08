@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: a473907b3ccb585c862f395021501b5215b7be8d
+source-git-commit: 69371fbfb89e5ac26d4d75275df4ec5fb511b828
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '833'
 ht-degree: 0%
 ---
 # Synchroniser les flux à l’aide de l’interface de ligne de commande Commerce
@@ -42,7 +42,7 @@ La commande de l’interface de ligne de commande `saas:resync` permet de gérer
 Adobe déconseille d&#39;utiliser régulièrement la commande `saas:resync`. Les scénarios classiques d’utilisation de la commande sont les suivants :
 
 - Synchronisation initiale
-- Synchronisez les données avec un nouvel espace de données après avoir modifié l&#39;[identifiant d&#39;espace de données SaaS](https://experienceleague.adobe.com/fr/docs/commerce-admin/config/services/saas)
+- Synchronisez les données avec un nouvel espace de données après avoir modifié l&#39;[identifiant d&#39;espace de données SaaS](https://experienceleague.adobe.com/en/docs/commerce-admin/config/services/saas)
 - Dépannage
 
 Surveillez les opérations de synchronisation dans le fichier `var/log/saas-export.log`.
@@ -53,7 +53,7 @@ Surveillez les opérations de synchronisation dans le fichier `var/log/saas-expo
 >
 >La synchronisation initiale s’exécute automatiquement lorsque Live Search ou les recommandations de produits sont activées. Les commandes manuelles ne sont pas nécessaires.
 >
->Pour les déploiements [!DNL Adobe Commerce Optimizer Connector], la commande `aco:config:init` planifie la synchronisation complète initiale en invalidant tous les indexeurs de flux du connecteur. Voir [&#128279;](../aco-connector/get-started.md#enable-the-adobe-commerce-optimizer-integration)Activer l&#39;intégration [!DNL Commerce Optimizer] 2&rbrace; et [Gérer la synchronisation vers [!DNL Commerce Optimizer]](../aco-connector/data-sync-status.md).
+>Pour les déploiements [!DNL Adobe Commerce Optimizer Connector], la commande `aco:config:init` planifie la synchronisation complète initiale en invalidant tous les indexeurs de flux du connecteur. Voir [Activer l&#39;intégration [!DNL Commerce Optimizer] 2} et [Gérer la synchronisation vers [!DNL Commerce Optimizer]](../aco-connector/data-sync-status.md).](../aco-connector/get-started.md#enable-the-adobe-commerce-optimizer-integration)
 
 Lorsque vous déclenchez un `saas:resync` à partir de la ligne de commande, en fonction de la taille de votre catalogue, la mise à jour des données peut prendre de quelques minutes à quelques heures.
 
@@ -151,6 +151,12 @@ bin/magento saas:resync --feed products --cleanup-feed
 ## `--continue-resync`
 
 Reprend une opération de resynchronisation interrompue. Pris en charge uniquement pour les flux `products`, `productAttributes` et `productOverrides`.
+
+La commande ne comporte aucun point de contrôle. Elle se poursuit après l’identifiant d’entité le plus élevé déjà présent dans la table de flux, donc elle n’est fiable que dans un cas limité.
+
+>[!WARNING]
+>
+>Cette option est destinée à la resynchronisation initiale, lorsqu’aucune mise à jour d’entité ne se produit en arrière-plan (par exemple, par les tâches cron). Une entité mise à jour avec un identifiant plus élevé est ajoutée à la table de flux et la commande ignore toutes les entités non synchronisées sous cet identifiant. Dans d’autres cas, exécutez à nouveau une resynchronisation complète.
 
 **Exemple :**
 
