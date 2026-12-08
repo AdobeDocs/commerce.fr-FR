@@ -8,6 +8,12 @@ badgePaas: label="PaaS uniquement" type="Informative" url="https://experiencelea
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,9 +28,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 # Installer [!DNL Payment Services]
@@ -33,36 +39,36 @@ Pour commencer à utiliser les services de paiement pour [!DNL Adobe Commerce] e
 
 >[!INFO]
 >
-> Consultez notre vidéo [Configurer [!DNL Payment Services] pour Adobe Commerce](https://experienceleague.adobe.com/fr/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-payment-services) pour plus d’informations.
+> Consultez notre vidéo [Configurer [!DNL Payment Services] pour Adobe Commerce](https://experienceleague.adobe.com/fr/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-payment-services) pour plus d’informations.
 
-Le téléchargement et l’installation de l’extension [!DNL Payment Services] pour [!DNL Adobe Commerce] et [!DNL Magento Open Source] sont des conditions préalables à l’utilisation de [!DNL Payment Services].
+Le téléchargement et l’installation de l’extension [!DNL Payment Services] pour [!DNL Adobe Commerce] et [!DNL Magento Open Source] sont des étapes préalables à l’utilisation de [!DNL Payment Services].
 
 ## Télécharger l’extension
 
-Vous devez d’abord télécharger l’extension à partir de [&#128279;](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/resources/commerce-marketplace) avant de l’installer.
+Vous devez d’abord télécharger l’extension à partir de [Commerce Marketplace](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/resources/commerce-marketplace) avant de l’installer.
 
-1. Accédez à l’extension [&#x200B; Services de paiement dans Commerce Marketplace](https://commercemarketplace.adobe.com/magento-payment-services.html).
-1. Pour choisir l’édition et la version, faites basculer le **[!UICONTROL Edition]** et le **[!UICONTROL Your store version]** vers vos sélections préférées.
+1. Accédez à l’extension [Payment Services dans Commerce Marketplace](https://commercemarketplace.adobe.com/magento-payment-services.html).
+1. Pour choisir l’édition et la version, faites basculer **[!UICONTROL Edition]** et **[!UICONTROL Your store version]** vers vos sélections préférées.
 1. Cliquez sur **[!UICONTROL Add to Cart]**.
-1. Effectuez le passage en caisse et cliquez sur **[!UICONTROL Place Order]**.
+1. Effectuez le paiement et cliquez sur **[!UICONTROL Place Order]**.
 1. Consultez l’e-mail associé à votre téléchargement Marketplace pour obtenir une confirmation de commande et des détails.
 
 >[!NOTE]
 >
-> Pour Adobe Commerce, la version 2.4.7 ou une version plus récente [!DNL Payment Services] est disponible prête à l’emploi.
+> Pour Adobe Commerce, les versions 2.4.7 ou ultérieures [!DNL Payment Services] sont prêtes à l’emploi.
 
 ## Installation de l’extension
 
-Vous pouvez installer l’extension [!DNL Payment Services] pour les [!DNL Adobe Commerce] sur l’infrastructure cloud et les instances sur site, qui sont liées à votre compte Commerce [mageid](https://developer.adobe.com/commerce/marketplace/guides/sellers/profile-information#access-keys) fourni lors du processus d’inscription.
+Vous pouvez installer l’extension [!DNL Payment Services] pour [!DNL Adobe Commerce] sur l’infrastructure cloud et les instances sur site, qui sont liées à votre compte Commerce [mageid](https://developer.adobe.com/commerce/marketplace/guides/sellers/profile-information#access-keys) fourni lors du processus d’inscription.
 [!DNL Magento Open Source] clients utilisent les instructions sur site.
 
-Le compositeur utilise ces clés lors de l’installation initiale d’[!DNL Adobe Commerce] ou dans des situations où les clés du compositeur n’ont pas été enregistrées précédemment dans le fichier `auth.json`.
+Le compositeur utilise ces clés lors de l’installation initiale de [!DNL Adobe Commerce] ou dans des situations où les clés du compositeur n’ont pas été enregistrées auparavant dans le fichier `auth.json`.
 
 Voir [Obtenir vos clés d’authentification](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/prerequisites/authentication-keys) pour plus d’informations sur l’obtention des clés du compositeur.
 
-Consultez [Installation d’une extension](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/tutorials/extensions) pour plus d’informations sur les éléments à prendre en compte avant de télécharger et d’installer une extension.
+Voir [Installer une extension](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/tutorials/extensions) pour plus d’informations sur les éléments à prendre en compte avant de télécharger et d’installer une extension.
 
-### [!DNL Adobe Commerce] sur les infrastructures cloud
+### [!DNL Adobe Commerce] sur l’infrastructure cloud
 
 Cette méthode est utilisée pour installer l’extension [!DNL Payment Services] pour une instance Commerce Cloud.
 
@@ -84,7 +90,7 @@ Cette méthode est utilisée pour installer l’extension [!DNL Payment Services
 
 ### Configurations sur site et autres
 
-Cette méthode est utilisée pour installer l’extension [!DNL Payment Services] pour une instance locale et les clients [!DNL Magento Open Source].
+Cette méthode est utilisée pour installer l’extension [!DNL Payment Services] pour une instance locale et [!DNL Magento Open Source] clients.
 
 1. Pour obtenir l’extension, exécutez les commandes suivantes :
 
@@ -117,7 +123,11 @@ Cette méthode est utilisée pour installer l’extension [!DNL Payment Services
 
 >[!NOTE]
 >
-> [!DNL Payment Services] 1.6.1 est compatible avec PHP versions 7.x. Cependant, il est vivement recommandé d’effectuer une mise à jour vers la dernière version de [!DNL Payment Services].
+> [!DNL Payment Services] 1.6.1 est compatible avec les versions 7.x de PHP. Cependant, il est vivement recommandé de mettre à jour vers la dernière version de [!DNL Payment Services].
+
+## Modules de compatibilité Hyvä
+
+Si votre boutique utilise Hyvä, consultez [Installer [!DNL Payment Services] pour les thèmes Hyvä](hyva-themes.md) ou [Installer [!DNL Payment Services] pour le passage en caisse Hyvä](hyva-checkout.md) pour connaître les exigences du module de compatibilité et les instructions d&#39;installation.
 
 ## Mettre à niveau l’extension
 
@@ -145,7 +155,7 @@ Des erreurs peuvent s’afficher lors de la tentative d’installation de l’ex
 
 ### Liste des référentiels
 
-Vérifiez que `repo.magento.com` est présent dans la liste des référentiels.
+Vérifiez que `repo.magento.com` est présent dans votre liste de référentiels.
 
 ### Clés du compositeur incorrectes
 
@@ -159,19 +169,19 @@ Vérifiez que vos clés de compositeur sont valides et que vous avez accès à d
 
 Pour voir quelles clés du compositeur sont configurées :
 
-1. Recherchez l’emplacement du fichier `auth.json` :
+1. Recherchez l&#39;emplacement du fichier `auth.json` :
 
    ```bash
    composer config --global home
    ```
 
-1. Affichez le fichier `auth.json` :
+1. Afficher le fichier `auth.json` :
 
    ```bash
    cat /path/to/auth.json
    ```
 
-1. Voir [quelles clés sont associées à votre compte Commerce `MageID`](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
+1. Vérifiez [les clés associées à votre compte Commerce `MageID`](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
 
 ### Mémoire insuffisante pour PHP
 
@@ -181,7 +191,7 @@ Si vous voyez l&#39;erreur suivante indiquant que vous n&#39;avez pas assez de m
 Fatal error: Allowed memory size of 2146435072 bytes exhausted (tried to allocate 4096 bytes) in phar:///usr/local/bin/composer/src/Composer/DependencyResolver/RuleWatchGraph.php on line 52
 ```
 
-[Augmentez la limite de mémoire](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/configure/app/php-settings#increase-php-memory-limit) pour PHP sur votre environnement en `php.ini`.
+[Augmentez la limite de mémoire](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/configure/app/php-settings#increase-php-memory-limit) pour PHP sur votre environnement dans `php.ini`.
 
 Vous pouvez également spécifier la limite de mémoire à l’aide de la commande suivante : `php -d memory_limit=-1 [path to composer]/composer require magento/payment-services`.
 

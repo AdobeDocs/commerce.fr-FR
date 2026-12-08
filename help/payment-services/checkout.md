@@ -1,11 +1,17 @@
 ---
 title: Extraire dans [!DNL Payment Services]
-description: Personnalisez [!DNL Payment Services] passage en caisse pour répondre aux besoins de votre client.
+description: Personnalisez le passage en caisse de [!DNL Payment Services] pour l'adapter aux besoins de votre client.
 feature: Payments, Checkout, Paas, Saas
 exl-id: 47df165f-2145-4e0e-b272-54b8e768cf19
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,15 +28,17 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '343'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 
 # Extraire dans [!DNL Payment Services]
 
-Vous pouvez configurer le passage en caisse d’Adobe Commerce [!DNL Payment Services] pour qu’il corresponde au mieux à vos clients. Des fonctionnalités telles que [commande de voirie automatique](#order-auto-voided-if-error) et [chambre forte de carte de crédit](#credit-card-vaulting) garantissent une expérience utilisateur fluide à vos acheteurs.
+Vous pouvez configurer le passage en caisse d’Adobe Commerce [!DNL Payment Services] pour qu’il convienne le mieux à vos clientes et clients. Des fonctionnalités telles que la [annulation automatique des commandes](#order-auto-voided-if-error) et la [chambre forte des cartes de crédit](#credit-card-vaulting) garantissent à vos acheteurs une expérience utilisateur fluide.
+
+Si votre boutique utilise Hyvä Checkout, consultez [Installer [!DNL Payment Services] pour Hyvä Checkout](hyva-checkout.md) pour connaître les exigences et la configuration du module de compatibilité.
 
 ## Commande annulée automatiquement en cas d&#39;erreur
 
@@ -38,21 +46,21 @@ Si une erreur se produit lors du passage en caisse, [!DNL Payment Services] annu
 
 Un message d’erreur s’affiche sur la page de passage en caisse de l’acheteur. Le message peut varier.
 
-![Erreur lors de la vérification](assets/user-checkout-error.png "Erreur lors de la récupération"){width="600" zoomable="yes"}
+![Erreur lors de l&#39;extraction](assets/user-checkout-error.png "Erreur lors de l&#39;extraction"){width="600" zoomable="yes"}
 
-Un commentaire concernant la commande annulée s’affiche également dans l’Administration pour une [commande](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en) spécifique.
+Un commentaire concernant la commande annulée s&#39;affiche également dans l&#39;Admin pour une [commande](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en) spécifique.
 
 ![Commentaire de commande annulé dans Admin pour la commande](assets/admin-checkout-error.png "Commentaire de commande annulé dans Admin pour la commande"){width="600" zoomable="yes"}
 
-Si un acheteur obtient l’autorisation de passer une commande, mais que celle-ci n’a pas été créée et convertie en `Capture`, la commande est annulée automatiquement. Ce processus permet de s’assurer qu’aucun crédit n’est réservé sur la carte de crédit de l’acheteur et d’éviter les frais du fournisseur de services de paiement qui se produisent lorsque l’autorisation est annulée à la fin de la période standard de 29 jours.
+Si un acheteur obtient l&#39;autorisation de passer une commande, mais que celle-ci n&#39;a pas été créée et convertie en `Capture`, la commande est annulée automatiquement. Ce processus permet de s’assurer qu’aucun crédit n’est réservé sur la carte de crédit de l’acheteur et d’éviter les frais du fournisseur de services de paiement qui se produisent lorsque l’autorisation est annulée à la fin de la période standard de 29 jours.
 
 >[!NOTE]
 >
->L&#39;annulation automatique de la commande ne se produit que lorsque le client utilise un mode de paiement défini sur `Authorize`, et non sur `Authorize and Capture`.
+>La validation automatique de la commande ne se produit que lorsque le client utilise un mode de paiement défini sur le mode `Authorize`, et non le mode `Authorize and Capture`.
 
 ## Extraire à partir de la page du produit
 
-Lorsqu’un client extrait directement de la page du produit, à l’aide des boutons PayPal ou [!DNL Pay Later], seul l’article représenté sur la page du produit actuel est acheté. Les articles qui se trouvent déjà dans le panier du client ne sont pas ajoutés au flux de passage en caisse et ne sont pas achetés.
+Lorsqu&#39;un client effectue un passage en caisse directement à partir de la page du produit, à l&#39;aide des boutons PayPal ou [!DNL Pay Later], seul l&#39;article représenté sur la page du produit actuel est acheté. Les articles qui se trouvent déjà dans le panier du client ne sont pas ajoutés au flux de passage en caisse et ne sont pas achetés.
 
 Cette fonction permet au client d’acheter rapidement l’article qu’il consulte actuellement, tout en conservant les articles précédemment ajoutés à son panier.
 Si le client ou la cliente annule la commande, l’article de la page produit en cours est ajouté au panier du client ou de la cliente.
@@ -63,4 +71,4 @@ Lorsqu’un client accède au flux de passage en caisse à partir de la page de 
 
 Les acheteurs peuvent mettre en coffre (ou « enregistrer ») leurs informations de carte de crédit pour leurs achats futurs au niveau du site web (n’importe quel magasin situé dans le compte du même commerçant).
 
-Pour plus d’informations, consultez [chambre forte des cartes de crédit](vaulting.md)
+Voir [chambre forte de carte de crédit](vaulting.md) pour plus d&#39;informations

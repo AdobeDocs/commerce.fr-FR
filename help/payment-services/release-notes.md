@@ -8,6 +8,12 @@ feature: Payments, Release Notes
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -21,7 +27,7 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d112f591ea46e4f3bdc081566a9a036df4ccfe5a
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
 source-wordcount: '5695'
 ht-degree: 0%
@@ -273,7 +279,7 @@ _18 Septembre 2025_
 
 [!BADGE Pris en charge]{type=Informative tooltip="Pris en charge"} Adobe Commerce versions 2.4.4 et ultérieures
 
-![Problème corrigé](../assets/fix.svg)<!-- PAY-6164 --> Désormais, [!DNL Payment Services] utilise la devise de base pour les méthodes d’expédition disponibles dans le [rappel d’expédition côté serveur (SSSC) PayPal](https://developer.paypal.com/docs/multiparty/checkout/standard/customize/shipping-module/).
+![Problème corrigé](../assets/fix.svg)<!-- PAY-6164 --> Désormais, [!DNL Payment Services] utilise la devise de base pour les méthodes d’expédition disponibles dans le [rappel d’expédition côté serveur (SSSC) PayPal](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module).
 
 ![Correction d’un problème](../assets/fix.svg)<!-- PAY-6267 --> Le bloc **Expédier à** est masqué sur la page de passage en caisse lorsque **l’option de retrait en magasin (ISPU)** est sélectionnée.
 
@@ -370,7 +376,7 @@ _13 Décembre 2024_
 
 ![Nouveau](../assets/fix.svg)<!-- PAY-5789 --> [!DNL Payment Services] prend désormais en charge l&#39;authentification sécurisée [3D avec Google Pay](security.md#3ds), ce qui renforce la sécurité des commerçants et des clients lors des transactions de paiement.
 
-![Correctif](../assets/fix.svg)<!-- PAY-5703 --> [!DNL Payment Services] permet aux [&#x200B; clients d&#39;enregistrer leurs cartes directement dans leur **Mon compte**](vaulting.md#vaulting-without-purchase), ce qui améliore la commodité et simplifie les paiements futurs. `Vault without purchase functionality might not be 100% compatible with Adobe Commerce 2.4.4 due to a known issue with` [`GraphQL authorization mechanisms`](https://developer.adobe.com/commerce/webapi/graphql/usage/authorization-tokens/).
+![Correctif](../assets/fix.svg)<!-- PAY-5703 --> [!DNL Payment Services] permet aux [&#x200B; clients d&#39;enregistrer leurs cartes directement dans leur **Mon compte**](vaulting.md#vaulting-without-purchase), ce qui améliore la commodité et simplifie les paiements futurs. `Vault without purchase functionality might not be 100% compatible with Adobe Commerce 2.4.4 due to a known issue with` [`GraphQL authorization mechanisms`](https://developer.adobe.com/commerce/webapi/graphql/usage/authorization-tokens).
 
 ![Correction](../assets/fix.svg)<!-- PAY-5762 --> d&#39;un problème en raison duquel les codes coupon n&#39;étaient pas appliqués sur la page de révision de la commande lorsque la commande était lancée à partir de la page des détails du produit (PDP).
 
@@ -446,7 +452,7 @@ _4 Juin 2024_
 
 ![Nouveau](../assets/new.svg)<!-- PAY-4877 --> Désormais, [!DNL Payment Services] prend en charge les [fonctionnalités de tarification L2/L3](levels-card-payment-transactions.md#level-2-and-level-3). Cette fonctionnalité est uniquement disponible pour les clients [!DNL Payment Services] pour lesquels le prix IC++ est activé. Si vous souhaitez utiliser les données de traitement L2/L3 pour [!DNL Payment Services], contactez votre gestionnaire de compte [!DNL Payment Services].
 
-![Le correctif](../assets/fix.svg)<!-- PAY-5455 -->[!DNL Payment Services] vous permet d’activer Apple Pay directement à partir de l’extension sans télécharger et héberger le fichier d’association de domaine [&#128279;](https://developer.paypal.com/docs/checkout/apm/apple-pay/#register-your-live-domain).
+![Le correctif](../assets/fix.svg)<!-- PAY-5455 -->[!DNL Payment Services] vous permet d’activer Apple Pay directement à partir de l’extension sans télécharger et héberger le fichier d’association de domaine [&#128279;](https://developer.paypal.com/v5/apple-pay/integrate#register-your-live-domain-on-paypal).
 
 ## v2.5.0
 
