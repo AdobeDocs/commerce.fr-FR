@@ -52,7 +52,7 @@ Pour les instances Commerce comportant **plusieurs sites Web**, vous aurez peut-
 
 L’intégration au niveau du site web n’est disponible que lorsque votre boutique répond à ces exigences :
 
-- L&#39;installation du connecteur de services Commerce [](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas) est terminée.
+- L&#39;installation du connecteur de services Commerce [&#128279;](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas) est terminée.
 - Un compte PayPal est connecté à la portée globale (configuration par défaut).
 
 Vous pouvez le confirmer en vérifiant que les champs suivants sont renseignés à l’étendue par défaut :
@@ -65,7 +65,7 @@ Si ces champs sont vides, vous devez d’abord [terminer l’intégration global
 
 ## Démarrer la connexion au niveau du site web
 
-1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**et choisissez **[!UICONTROL Payment Methods]**.
+1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**&#x200B;et choisissez **[!UICONTROL Payment Methods]**.
 1. Dans le sélecteur d’étendue dans le coin supérieur gauche, passez de **[!UICONTROL Default Config]** à **[!UICONTROL Website]** que vous souhaitez intégrer.
 1. Cliquez sur **[!UICONTROL Connect different account]**.
 

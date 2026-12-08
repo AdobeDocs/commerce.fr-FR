@@ -62,7 +62,7 @@ PCI 3-D Secure (3DS) permet l&#39;authentification de l&#39;acheteur auprès de 
 
 Si vous êtes un commerçant dans l’UE ou en Grande-Bretagne où la conformité 3DS est requise, vous devez activer manuellement le 3DS (il s’agit de `Off` par défaut) dans l’[Administrateur de configuration](configure-admin.md#credit-card-fields).
 
-3DS est pris en charge pour les champs de carte de crédit **[1 et **[[!DNL Google Pay]](configure-admin.md#google-pay)**.](configure-admin.md#credit-card-fields)** Chaque mode de paiement possède son propre paramètre d’authentification 3D Secure dans l’administrateur, qui peut être défini sur `Always`, `When required` ou `Off`.
+3DS est pris en charge pour les champs de carte de crédit **[&#128279;](configure-admin.md#credit-card-fields)1 et &#x200B;** [[!DNL Google Pay]](configure-admin.md#google-pay)**.** Chaque mode de paiement possède son propre paramètre d’authentification 3D Secure dans l’administrateur, qui peut être défini sur `Always`, `When required` ou `Off`.
 
 Dans [!DNL Payment Services] version 2.17.0 ou ultérieure, les acheteurs qui paient avec une [carte de crédit enregistrée](vaulting.md) peuvent également relever les défis d’authentification 3DS requis par l’émetteur. Une carte enregistrée n&#39;exempte pas un paiement de l&#39;authentification exigée par l&#39;émetteur de la carte.
 

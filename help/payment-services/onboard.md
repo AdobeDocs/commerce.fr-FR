@@ -105,7 +105,7 @@ Ce diagramme de flux présente les étapes requises pour l’intégration de [!D
 
 **Étapes d’intégration pour les versions v2.4.0 à 2.4.6 Partie 1 : Sandbox**
 
-1. [Installez l’extension [!DNL Payment Services] 2} si nécessaire.](install.md#get-payment-services)
+1. [Installez l’extension [!DNL Payment Services] 2&rbrace; si nécessaire.](install.md#get-payment-services)
 1. [Obtention des informations d’identification API](connect.md#obtain-api-credentials).
 1. [Connectez votre instance](connect.md#configure-commerce-services) aux services Commerce. Cette connexion ne doit être établie qu’une seule fois par instance Commerce.
 1. [Configurer le service Sandbox](sandbox.md#sandbox-onboarding)
@@ -142,4 +142,4 @@ Ce diagramme de flux présente le processus général d’activation de [!DNL Pa
 > * [Compte de sandbox PayPal non vérifié](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26836)
 > * [Différé [!DNL Payment Services] données du rapport](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26837)
 > * [Le test de la carte de crédit échoue avec PayPal lors du traitement des paiements dans un environnement Sandbox](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26825)
-> * [Désactiver l’extension [!DNL Payment Services] 2}](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure-store/extensions#manage-extensions-1)
+> * [Désactiver l’extension [!DNL Payment Services] 2&rbrace;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure-store/extensions#manage-extensions-1)

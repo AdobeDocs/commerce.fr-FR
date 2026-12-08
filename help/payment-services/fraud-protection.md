@@ -73,12 +73,12 @@ Signifyd agissant sur vos commandes, il est nécessaire de configurer l&#39;exte
 
 Ces options de configuration ne sont pas compatibles avec les services de paiement et l’intégration de Signify :
 
-* Lorsque [!DNL Payment Services] est configuré avec l’action de paiement _`Authorize` et que_ Signifyd est en mode `PostAuth` avec l’option _[!UICONTROL Decline Guarantees]_définie sur **Créer un avoir**.
+* Lorsque [!DNL Payment Services] est configuré avec l’action de paiement _`Authorize` et que_ Signifyd est en mode `PostAuth` avec l’option _[!UICONTROL Decline Guarantees]_&#x200B;définie sur **Créer un avoir**.
 
   Motif : [!DNL Payment Services] crée une transaction d’autorisation que Signifyd tente ensuite de rembourser.
 
 
-* [!DNL Payment Services] est configuré avec l’action de paiement _`Authorize and Capture` et_ Signifyd est en mode `PostAuth` avec l’option _[!UICONTROL Decline Guarantees]_définie sur **Annuler la commande**.
+* [!DNL Payment Services] est configuré avec l’action de paiement _`Authorize and Capture` et_ Signifyd est en mode `PostAuth` avec l’option _[!UICONTROL Decline Guarantees]_&#x200B;définie sur **Annuler la commande**.
 
   Motif : [!DNL Payment Services] crée une transaction de capture que Signifyd tente ensuite d’annuler.
 

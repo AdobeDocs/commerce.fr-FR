@@ -41,7 +41,7 @@ ht-degree: 0%
 ---
 # Configuration de ligne de commande
 
-Après avoir installé [!DNL Payment Services], vous pouvez facilement le configurer à partir de [ dans l’accueil](payments-home.md) ou via l’interface de ligne de commande (CLI).
+Après avoir installé [!DNL Payment Services], vous pouvez facilement le configurer à partir de [&#x200B; dans l’accueil](payments-home.md) ou via l’interface de ligne de commande (CLI).
 
 ## Configurer l’export des données
 

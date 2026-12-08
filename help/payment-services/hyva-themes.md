@@ -54,7 +54,7 @@ Avant d’installer le module de compatibilité :
 
 Exécutez les commandes suivantes à partir de la racine de votre projet Commerce.
 
-Pour [!DNL Adobe Commerce] sur l’infrastructure cloud, incorporez ces modifications dans la version de votre projet et le workflow de déploiement. Voir [Installer l’extension [!DNL Payment Services] 2} pour les conventions d’installation sur le cloud et sur site.](install.md)
+Pour [!DNL Adobe Commerce] sur l’infrastructure cloud, incorporez ces modifications dans la version de votre projet et le workflow de déploiement. Voir [Installer l’extension [!DNL Payment Services] 2&rbrace; pour les conventions d’installation sur le cloud et sur site.](install.md)
 
 1. Installez le package :
 

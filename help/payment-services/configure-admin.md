@@ -42,7 +42,7 @@ ht-degree: 0%
 
 Vous pouvez personnaliser [!DNL Payment Services] selon vos besoins à l’aide des options de configuration utiles dans l’Administration.
 
-Lorsque vous configurez [!DNL Payment Services] pour [!DNL Adobe Commerce] et [!DNL Magento Open Source] dans l’administration, ces configurations s’appliquent à l’environnement défini dans le champ _[!UICONTROL Method]_de_[!UICONTROL General Configuration]_. Toute modification apportée aux champs de configuration est indépendante du changement de la sélection _[!UICONTROL Method]_. Si vous changez de méthode, vos sélections ne sont pas réinitialisées.
+Lorsque vous configurez [!DNL Payment Services] pour [!DNL Adobe Commerce] et [!DNL Magento Open Source] dans l’administration, ces configurations s’appliquent à l’environnement défini dans le champ _[!UICONTROL Method]_&#x200B;de&#x200B;_[!UICONTROL General Configuration]_. Toute modification apportée aux champs de configuration est indépendante du changement de la sélection _[!UICONTROL Method]_. Si vous changez de méthode, vos sélections ne sont pas réinitialisées.
 
 Si vous exécutez une seule instance Commerce avec plusieurs sites web (et vues de boutique), vous aurez peut-être besoin d’un compte marchand PayPal différent pour certains sites web. [!DNL Payment Services] prend en charge l&#39;intégration de PayPal à l&#39;échelle du site web dans l&#39;administrateur une fois l&#39;instance configurée et intégrée à l&#39;étendue globale (par défaut). Consultez [Connecter un compte PayPal différent pour un site web](connect-website-account.md) pour connaître les conditions préalables et les étapes complètes d&#39;intégration d&#39;un compte PayPal de taille site web.
 
@@ -56,15 +56,15 @@ Dans la section _[!UICONTROL General Configuration]_, configurez le pays commer�
 
 1. Dans le panneau de gauche, développez **[!UICONTROL Sales]** et choisissez **[!UICONTROL Payment Methods]**.
 
-1. Définissez le champ _[!UICONTROL Merchant Country]_dans_[!UICONTROL Merchant Location]_. Si aucun _[!UICONTROL Merchant Country]_n’est spécifié, le_[!UICONTROL Default Country]_ de la configuration générale est utilisé.
+1. Définissez le champ _[!UICONTROL Merchant Country]_&#x200B;dans&#x200B;_[!UICONTROL Merchant Location]_. Si aucun _[!UICONTROL Merchant Country]_&#x200B;n’est spécifié, le&#x200B;_[!UICONTROL Default Country]_ de la configuration générale est utilisé.
 
-1. Pour accéder à la section _[!UICONTROL Payment Services]_, développez la section_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
+1. Pour accéder à la section _[!UICONTROL Payment Services]_, développez la section&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
 
-1. Dans la section _[!UICONTROL Payment Services]_, développez la section_[!UICONTROL General Configuration]_.
+1. Dans la section _[!UICONTROL Payment Services]_, développez la section&#x200B;_[!UICONTROL General Configuration]_.
 
 1. Pour activer [!DNL Payment Services] pour votre boutique, définissez **Activer** sur `Yes`.
 
-1. Pour la méthode **1}, définissez-la sur `Sandbox` si vous testez toujours [!DNL Payment Services] pour votre magasin ou sur `Production` si vous êtes prêt à activer les paiements dynamiques.**
+1. Pour la méthode **1&rbrace;, définissez-la sur `Sandbox` si vous testez toujours [!DNL Payment Services] pour votre magasin ou sur `Production` si vous êtes prêt à activer les paiements dynamiques.**
 
 1. Vérifiez que les champs [!UICONTROL Payment Services Sandbox ID] et [!UICONTROL Payment Services Production ID] contiennent des valeurs.
 
@@ -104,7 +104,7 @@ Dans la section _[!UICONTROL General Configuration]_, configurez le pays commer�
 
 ## Connecter un compte PayPal différent pour un site Web
 
-Si vous exécutez une seule instance Commerce avec **plusieurs sites web** (et vues de magasin), vous aurez peut-être besoin d’un **compte marchand PayPal différent** pour certains sites web. [!DNL Payment Services] vous permet de terminer l’intégration de PayPal à l’échelle du site web **** dans l’administrateur une fois l’instance configurée et intégrée à l’étendue **globale** (par défaut).
+Si vous exécutez une seule instance Commerce avec **plusieurs sites web** (et vues de magasin), vous aurez peut-être besoin d’un **compte marchand PayPal différent** pour certains sites web. [!DNL Payment Services] vous permet de terminer l’intégration de PayPal à l’échelle du site web **&#x200B;**&#x200B;dans l’administrateur une fois l’instance configurée et intégrée à l’étendue **globale** (par défaut).
 
 Dans les versions antérieures, le mappage de compte PayPal au niveau du site Web exigeait généralement que vous [contactiez le support](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) ou votre représentant Adobe. Utilisez l&#39;action **[!UICONTROL Connect different account]** lorsque vous remplissez les conditions préalables ci-dessous.
 
@@ -112,7 +112,7 @@ Dans les versions antérieures, le mappage de compte PayPal au niveau du site We
 
 Le contrôle **[!UICONTROL Connect different account]** n&#39;est disponible et activé que sur une étendue **website** lorsque **tous** les éléments suivants sont déjà vrais pour l&#39;instance à la configuration **par défaut/global** :
 
-1. L&#39;installation du connecteur de services Commerce [](../landing/saas.md) est terminée.
+1. L&#39;installation du connecteur de services Commerce [&#128279;](../landing/saas.md) est terminée.
 
 1. Les clés API [Sandbox et production](connect.md#configure-commerce-services) (publiques et privées) sont enregistrées dans l’Admin.
 
@@ -131,7 +131,7 @@ Voir [Options de paiement](payments-options.md#credit-card-fields) pour plus d&#
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 1. Dans le panneau de gauche, développez **[!UICONTROL Sales]** et choisissez **[!UICONTROL Payment Methods]**.
 1. Développez la section _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
-1. Dans la section _[!UICONTROL Payment Services]_, développez la section_[!UICONTROL Credit Card Fields]_.
+1. Dans la section _[!UICONTROL Payment Services]_, développez la section&#x200B;_[!UICONTROL Credit Card Fields]_.
 1. Pour **[!UICONTROL Title]**, saisissez du texte (si nécessaire) pour modifier le nom du mode de paiement, comme indiqué lors du passage en caisse.
 1. Pour [définir l&#39;action de paiement](production.md#set-payment-services-as-payment-method), sélectionnez **[!UICONTROL Authorize]** ou **Autoriser et capturer**.
 1. Pour donner la priorité à un mode de paiement sur la page de passage en caisse, fournissez une valeur `Numeric Only` dans le champ **[!UICONTROL Sort order]**.
@@ -165,7 +165,7 @@ Voir [Options de paiement](payments-options.md#fastlane-button) pour plus d&#39;
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 1. Dans le panneau de gauche, développez **[!UICONTROL Sales]** et choisissez **[!UICONTROL Payment Methods]**.
 1. Développez la section _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
-1. Dans la section _[!UICONTROL Payment Services]_, développez la section_[!UICONTROL Fastlane]_.
+1. Dans la section _[!UICONTROL Payment Services]_, développez la section&#x200B;_[!UICONTROL Fastlane]_.
 1. Pour l’activer, sélectionnez `Yes` pour le **[!UICONTROL Enable Fastlane]** (`No` le désactive).
 
    >[!NOTE]
@@ -202,7 +202,7 @@ Ces paramètres facultatifs peuvent personnaliser l&#39;affichage de [!UICONTROL
 >
 >Les styles qui ne respectent pas les directives d’accessibilité reviennent aux paramètres par défaut.
 
-1. Dans la section _[!UICONTROL Payment Services]_, accédez à la section_[!UICONTROL Fastlane]_.
+1. Dans la section _[!UICONTROL Payment Services]_, accédez à la section&#x200B;_[!UICONTROL Fastlane]_.
 1. Développez la section _[!UICONTROL Advanced Style Settings (optional)]_.
 1. Modifiez les paramètres selon les besoins.
 1. Cliquez sur **[!UICONTROL Save Config]** pour enregistrer vos modifications.
@@ -249,7 +249,7 @@ Voir [Options de paiement](payments-options.md#apple-pay-button) pour plus d&#39
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 1. Dans le panneau de gauche, développez **[!UICONTROL Sales]** et choisissez **[!UICONTROL Payment Methods]**.
 1. Développez la section _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
-1. Dans la section _[!UICONTROL Payment Services]_, développez la section_[!UICONTROL Apple Pay]_.
+1. Dans la section _[!UICONTROL Payment Services]_, développez la section&#x200B;_[!UICONTROL Apple Pay]_.
 1. Pour **[!UICONTROL Title]**, saisissez du texte (si nécessaire) pour modifier le nom du mode de paiement, comme indiqué lors du passage en caisse.
 1. Pour [définir l&#39;action de paiement](production.md#set-payment-services-as-payment-method), sélectionnez **[!UICONTROL Authorize]** ou **[!UICONTROL Authorize and Capture]**.
 1. Spécifiez où l’option [!DNL Apple Pay] est activée dans Adobe Commerce en sélectionnant `Yes` dans les options suivantes selon vos besoins :
@@ -285,7 +285,7 @@ Voir [Options de paiement](payments-options.md#google-pay-button) pour plus d&#3
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 1. Dans le panneau de gauche, développez **[!UICONTROL Sales]** et choisissez **[!UICONTROL Payment Methods]**.
 1. Développez la section _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
-1. Dans la section _[!UICONTROL Payment Services]_, développez la section_[!UICONTROL Google Pay]_.
+1. Dans la section _[!UICONTROL Payment Services]_, développez la section&#x200B;_[!UICONTROL Google Pay]_.
 1. (Facultatif) Modifiez le nom du mode de paiement affiché lors du passage en caisse en saisissant le nouveau nom dans le champ **[!UICONTROL Title]**.
 1. [Définissez l&#39;action de paiement](production.md#set-payment-services-as-payment-method) en sélectionnant **[!UICONTROL Authorize]** ou **[!UICONTROL Authorize and Capture]**.
 1. Spécifiez où l’option [!DNL Google Pay] est activée dans Adobe Commerce en sélectionnant `Yes` dans les options suivantes selon vos besoins :
@@ -297,7 +297,7 @@ Voir [Options de paiement](payments-options.md#google-pay-button) pour plus d&#3
 1. Pour choisir si les acheteurs verront une page **Révision de la paie Google** distincte après la feuille de paie Google, définissez **[!UICONTROL Skip Review]** sur `Yes` ou `No`. Lorsque la valeur est définie sur `Yes`, les flux express pris en charge affichent **les méthodes d’expédition dans la feuille de paie Google** (rappels d’expédition côté client) et peuvent être terminés sans l’étape de révision supplémentaire. Lorsque la valeur est définie sur `No`, les acheteurs peuvent confirmer l’expédition et les totaux sur la page de révision avant de payer.
 1. Pour activer **[!UICONTROL 3D Secure authentication]** (`Off` par défaut), choisissez `Always` ou `When required`.
 1. Pour activer le mode de débogage, sélectionnez `Yes` pour le **[!UICONTROL Debug Mode]** (`No` le désactive).
-1. Configurez l’aspect du bouton _[!UICONTROL Google Pay]_en sélectionnant les **[!UICONTROL Button Color]**,**[!UICONTROL Button Type]**et **[!UICONTROL Button Style]**selon vos besoins.
+1. Configurez l’aspect du bouton _[!UICONTROL Google Pay]_&#x200B;en sélectionnant les **[!UICONTROL Button Color]**,**[!UICONTROL Button Type]**&#x200B;et **[!UICONTROL Button Style]**&#x200B;selon vos besoins.
 1. Pour définir la hauteur, utilisez la valeur par défaut de la hauteur définie dans **[!UICONTROL Button Style]**.
 1. Pour enregistrer vos modifications, cliquez sur **[!UICONTROL Save Config]** .
 1. Accédez à **[!UICONTROL System]** > **[!UICONTROL Cache Management]**, puis cliquez sur **[!UICONTROL Flush Cache]** pour actualiser tous les caches non valides.
@@ -320,7 +320,7 @@ Voir [Options de paiement](payments-options.md#google-pay-button) pour plus d&#3
 | [!UICONTROL Button Color] | Affichage de la boutique | Définissez la couleur du bouton [!DNL Google Pay]. Options : `[!UICONTROL Default]` / `[!UICONTROL Black]` / `[!UICONTROL White]` |
 | [!UICONTROL Button Type] | Affichage de la boutique | Définissez le type du bouton [!DNL Google Pay]. Options : `[!UICONTROL buy]` / `[!UICONTROL checkout]` / `[!UICONTROL order]` / `[!UICONTROL pay]` / `[!UICONTROL plain]` |
 
-Pour plus d’informations, consultez la documentation Options d’objet de requête de l’API Google Pay](https://developers.google.com/pay/api/web/reference/request-objects) [.
+Pour plus d’informations, consultez la documentation Options d’objet de requête de l’API Google Pay[&#128279;](https://developers.google.com/pay/api/web/reference/request-objects) .
 
 ## [!DNL PayPal Payment Buttons]
 
@@ -337,7 +337,7 @@ Dans [!DNL Payment Services] version 2.17.0 ou ultérieure, **[!UICONTROL Skip R
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 1. Dans le panneau de gauche, développez **[!UICONTROL Sales]** et choisissez **[!UICONTROL Payment Methods]**.
 1. Développez la section _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
-1. Dans la section _[!UICONTROL Payment Services]_, développez la section_[!UICONTROL PayPal payment buttons]_.
+1. Dans la section _[!UICONTROL Payment Services]_, développez la section&#x200B;_[!UICONTROL PayPal payment buttons]_.
 1. Pour modifier le nom du mode de paiement tel qu&#39;il apparaît lors du passage en caisse, modifiez le champ _[!UICONTROL Title]_.
 1. Pour [définir l&#39;action de paiement](production.md#set-payment-services-as-payment-method), sélectionnez **[!UICONTROL Authorize]** ou **[!UICONTROL Authorize and Capture]**.
 1. Pour PayPal Express Checkout, définissez **[!UICONTROL Skip Review]** sur `No` pour afficher la page d&#39;évaluation du vendeur avant que l&#39;acheteur ne passe la commande, ou `Yes` pour l&#39;ignorer.
@@ -388,7 +388,7 @@ Les modes de paiement locaux (LPM) prennent en charge les modes de paiement spé
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 1. Dans le panneau de gauche, développez **[!UICONTROL Sales]** et choisissez **[!UICONTROL Payment Methods]**.
 1. Développez la section _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
-1. Dans la section _[!UICONTROL Payment Services]_, développez la section_[!UICONTROL Local Payment Methods]_.
+1. Dans la section _[!UICONTROL Payment Services]_, développez la section&#x200B;_[!UICONTROL Local Payment Methods]_.
 1. Pour **[!UICONTROL Active]**, sélectionnez `Yes` pour activer les LPM ou `No` pour les désactiver.
 1. Pour **[!UICONTROL Title]**, saisissez le texte à afficher comme nom du mode de paiement lors du passage en caisse. Ce titre apparaît également dans la grille des commandes client.
 1. Pour **[!UICONTROL Allowed Payment Methods]**, sélectionnez les modes de paiement que vous souhaitez proposer. Les méthodes disponibles dépendent de l&#39;adresse de facturation de l&#39;acheteur et de la devise de base du site Web.
@@ -421,12 +421,12 @@ Les articles de ligne envoient des informations détaillées sur les commandes �
 
 ## Style de bouton
 
-Vous pouvez également configurer les options _[!UICONTROL Button style]_des boutons de paiement :
+Vous pouvez également configurer les options _[!UICONTROL Button style]_&#x200B;des boutons de paiement :
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 1. Dans le panneau de gauche, développez **[!UICONTROL Sales]** et choisissez **[!UICONTROL Payment Methods]**.
 1. Développez la section _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
-1. Dans la section _[!UICONTROL Payment Services]_, développez la section_[!UICONTROL PayPal Smart Button Styling]_.
+1. Dans la section _[!UICONTROL Payment Services]_, développez la section&#x200B;_[!UICONTROL PayPal Smart Button Styling]_.
 1. Pour définir la disposition, sélectionnez `Vertical` ou `Horizontal` pour **[!UICONTROL Layout]**
 1. Pour définir la couleur, sélectionnez l&#39;une des couleurs disponibles dans **[!UICONTROL Color]**.
 1. Pour définir la forme, sélectionnez `Rectangular` ou `Pill` pour **[!UICONTROL Shape]**.

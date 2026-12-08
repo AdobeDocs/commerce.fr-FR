@@ -21,7 +21,7 @@ ht-degree: 2%
 - [Notes de mise à jour](release-notes.md)
 - Intégration de [!DNL Payment Services] {#get-started}
   - [Présentation de l’intégration](onboard.md)
-  - [Installer l’extension  [!DNL Payment Services] ](install.md)
+  - [Installer l’extension  [!DNL Payment Services] &#x200B;](install.md)
   - [Connexion de votre instance](connect.md)
   - [Configurer le sandbox de test](sandbox.md)
   - Implémentation de Hyvä {#hyva-implementation}

@@ -240,16 +240,16 @@ Cela vous permet d’effectuer les opérations suivantes :
 
 Pour **capturer des paiements avec _uniquement_ boutons de paiement PayPal (_pas_ l&#39;option de paiement par carte de crédit PayPal)** :
 
-1. Vérifiez que votre boutique est [ en mode de production](configure-admin.md#general-configuration).
+1. Vérifiez que votre boutique est [&#x200B; en mode de production](configure-admin.md#general-configuration).
 1. [Configurez les boutons de paiement PayPal souhaités](configure-admin.md#paypal-payment-buttons) dans les paramètres.
-1. Désactivez _l&#39;option **[[!UICONTROL Show PayPal Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)**dans la section_[!UICONTROL Payment buttons]_._
+1. Désactivez _l&#39;option **[[!UICONTROL Show PayPal Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)**&#x200B;dans la section&#x200B;_[!UICONTROL Payment buttons]_._
 
 Pour **capturer des paiements avec votre fournisseur de carte de crédit existant _et_ boutons de paiement PayPal** :
 
-1. Vérifiez que votre boutique est [ en mode de production](configure-admin.md#general-configuration).
+1. Vérifiez que votre boutique est [&#x200B; en mode de production](configure-admin.md#general-configuration).
 1. [Configurez les boutons de paiement PayPal souhaités](configure-admin.md#paypal-payment-buttons).
-1. Désactivez _l&#39;option **[[!UICONTROL PayPal Show Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)**dans la section_[!UICONTROL Payment buttons]_._
-1. Désactivez _l&#39;option **[[!UICONTROL Show on checkout page]](configure-admin.md#credit-card-fields)**dans la section_[!UICONTROL Credit card fields]_ et utilisez votre [compte de fournisseur de carte de crédit existant](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/payments#payments)._
+1. Désactivez _l&#39;option **[[!UICONTROL PayPal Show Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)**&#x200B;dans la section&#x200B;_[!UICONTROL Payment buttons]_._
+1. Désactivez _l&#39;option **[[!UICONTROL Show on checkout page]](configure-admin.md#credit-card-fields)**&#x200B;dans la section&#x200B;_[!UICONTROL Credit card fields]_ et utilisez votre [compte de fournisseur de carte de crédit existant](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/payments#payments)._
 
 ## Modes de paiement locaux
 
@@ -286,7 +286,7 @@ Pour activer les boutons de passage en caisse express, configurez chaque mode de
 
 >[!NOTE]
 >
->La disponibilité du mode de paiement dépend de la localisation de l&#39;acheteur. Pour simuler différentes régions pour les tests de sandbox, utilisez la configuration du pays de l’acheteur [1}. ](sandbox.md#buyers-country)Par exemple, Venmo n’est disponible qu’aux États-Unis. Pay Later est disponible aux États-Unis et au Royaume-Uni.
+>La disponibilité du mode de paiement dépend de la localisation de l&#39;acheteur. Pour simuler différentes régions pour les tests de sandbox, utilisez la configuration du pays de l’acheteur [1&rbrace;. &#x200B;](sandbox.md#buyers-country)Par exemple, Venmo n’est disponible qu’aux États-Unis. Pay Later est disponible aux États-Unis et au Royaume-Uni.
 
 ## Options de passage en caisse
 
