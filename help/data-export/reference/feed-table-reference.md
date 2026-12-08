@@ -1,6 +1,6 @@
 ---
 title: Référence du schéma de la table de flux
-description: Découvrez le schéma de la table des flux utilisé par [!DNL SaaS Data Export] pour suivre l’état de l’élément de flux, le statut d’exportation et les détails de l’erreur.
+description: Découvrez le schéma de la table des flux utilisé par [!DNL SaaS Data Export] pour effectuer le suivi de l’état de l’élément de flux, du statut d’exportation et des détails d’erreur.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 feature: Services
@@ -58,7 +58,7 @@ La liste réelle des flux dépend du package [!DNL SaaS Data Export] installé.
 
 La colonne **Mode d’exportation** indique comment chaque flux collecte et envoie des données :
 
-- **Flux en mode immédiat** : collectez des données, ignorez les éléments inchangés à l’aide de hachages de contenu (déduplication de hachage) et envoyez des mises à jour au cours de la même exécution de l’indexeur.
+- **Flux en mode immédiat** — Collectez des données, ignorez les éléments inchangés à l’aide de hachages de contenu (déduplication de hachage) et envoyez des mises à jour dans la même exécution de l’indexeur.
 - **Flux en mode hérité** (`scopesWebsite`, `scopesCustomerGroup`, `orders`) : stockez d’abord les données assemblées dans la table de flux et envoyez-les via une tâche cron distincte.
 
 Voir [Modes de synchronisation](../sync-overview.md#synchronization-modes).
@@ -68,11 +68,11 @@ Voir [Modes de synchronisation](../sync-overview.md#synchronization-modes).
 | Colonne | Type | Description |
 | --- | --- | ---------------- |
 | `id` | INT (PK) | Incrémenter automatiquement la clé primaire |
-| `source_entity_id` | INT | Identifiant d’entité de la table source de Commerce (par exemple, `catalog_product_entity.entity_id`) |
+| `source_entity_id` | INT | Identifiant d&#39;entité de la table source Commerce (par exemple, `catalog_product_entity.entity_id`) |
 | `feed_id` | VARCHAR | Identifiant unique d’un élément de flux. Calculé en tant que hachage des champs d’identité de l’élément (par exemple, `sku + storeViewCode`), et non en tant que valeur d’incrémentation automatique. |
 | `feed_data` | JSON | Payload de flux pour cet élément. Seules les informations minimales telles que l’identifiant d’entité et la portée sont renseignées. Lorsque `PERSIST_EXPORTED_FEED=1` est défini, la payload complète est stockée. |
 | `feed_hash` | VARCHAR | Hachage de contenu utilisé pour la détection des modifications. Calculé à partir de la payload, horodatages exclus (`modifiedAt`, `updatedAt`). Si le hachage correspond à l’exportation précédente, l’élément n’est pas renvoyé. |
-| `is_deleted` | TINYINT | Marqueur de suppression réversible. Définissez cette variable sur `1` lorsque l’entité est supprimée dans Commerce. |
+| `is_deleted` | TINYINT | Marqueur de suppression réversible. Définissez-le sur `1` lorsque l’entité est supprimée dans Commerce. |
 | `modified_at` | DATE ET HEURE | Dernière modification de cet élément de flux |
 | `status` | INT | Code d’état de l’envoi de la dernière tentative d’exportation. Voir [Envoi du flux et gestion des erreurs HTTP](../sync-overview.md#feed-submission-and-http-error-handling). |
 | `errors` | TEXTE | Détails d’erreur codés JSON renvoyés par le service SaaS pour cet élément |
@@ -80,9 +80,9 @@ Voir [Modes de synchronisation](../sync-overview.md#synchronization-modes).
 
 ## Requêtes de diagnostic courantes
 
-Utilisez les requêtes SQL suivantes pour inspecter directement l’état de la table de flux. Remplacez les valeurs d’espace réservé telles que `<SKU>`, `<ATTRIBUTE_CODE>` et `<CATEGORY_ID>` par les valeurs réelles de votre environnement. Consultez [Flux pris en charge](#supported-feeds) pour obtenir la liste complète des noms de tableau.
+Utilisez les requêtes SQL suivantes pour inspecter directement l’état de la table de flux. Remplacez les valeurs d’espace réservé telles que `<SKU>`, `<ATTRIBUTE_CODE>` et `<CATEGORY_ID>` par les valeurs réelles de votre environnement. Consultez [Flux pris en charge](#supported-feeds) pour obtenir la liste complète des noms de table.
 
-**Flux de produits — par SKU:**
+**Flux de produits — par SKU :**
 
 ```sql
 SELECT JSON_EXTRACT(f.feed_data, '$.sku') AS 'SKU',
@@ -92,7 +92,7 @@ FROM cde_products_feed f
 WHERE JSON_EXTRACT(f.feed_data, '$.sku') IN ('<SKU>');
 ```
 
-**Flux d’attributs de produit — par code d’attribut :**
+**Flux d&#39;attributs de produit — par code d&#39;attribut :**
 
 ```sql
 SELECT JSON_EXTRACT(f.feed_data, '$.attributeCode') AS 'code',
@@ -102,7 +102,7 @@ FROM cde_product_attributes_feed f
 WHERE JSON_EXTRACT(f.feed_data, '$.attributeCode') IN ('<ATTRIBUTE_CODE>');
 ```
 
-**Prix des aliments pour animaux — par SKU :**
+**Flux de prix — par SKU :**
 
 ```sql
 SELECT JSON_EXTRACT(f.feed_data, '$.sku') AS 'SKU',
@@ -116,7 +116,7 @@ LEFT JOIN customer_group cg
 WHERE JSON_EXTRACT(f.feed_data, '$.sku') IN ('<SKU>');
 ```
 
-**Le produit remplace le flux — par SKU :**
+**Flux de remplacements de produit — par SKU :**
 
 ```sql
 SELECT JSON_EXTRACT(f.feed_data, '$.sku') AS 'SKU',
@@ -154,6 +154,6 @@ WHERE JSON_EXTRACT(feed_data, '$.parentSku') = '<SKU>';
 
 >[!MORELIKETHIS]
 >
->- [Synchroniser les données avec l’exportation de données SaaS](../sync-overview.md)
+>- [Synchroniser les données avec l&#39;export de données SaaS](../sync-overview.md)
 >- [Afficher et gérer la synchronisation](../data-sync-manage.md)
 >- [Synchroniser les flux à l’aide de l’interface de ligne de commande Commerce](../data-export-cli-commands.md)

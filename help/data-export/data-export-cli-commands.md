@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: a473907b3ccb585c862f395021501b5215b7be8d
+source-git-commit: 69371fbfb89e5ac26d4d75275df4ec5fb511b828
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '833'
 ht-degree: 0%
 ---
 # Synchroniser les flux à l’aide de l’interface de ligne de commande Commerce
@@ -151,6 +151,12 @@ bin/magento saas:resync --feed products --cleanup-feed
 ## `--continue-resync`
 
 Reprend une opération de resynchronisation interrompue. Pris en charge uniquement pour les flux `products`, `productAttributes` et `productOverrides`.
+
+La commande ne comporte aucun point de contrôle. Elle se poursuit après l’identifiant d’entité le plus élevé déjà présent dans la table de flux, donc elle n’est fiable que dans un cas limité.
+
+>[!WARNING]
+>
+>Cette option est destinée à la resynchronisation initiale, lorsqu’aucune mise à jour d’entité ne se produit en arrière-plan (par exemple, par les tâches cron). Une entité mise à jour avec un identifiant plus élevé est ajoutée à la table de flux et la commande ignore toutes les entités non synchronisées sous cet identifiant. Dans d’autres cas, exécutez à nouveau une resynchronisation complète.
 
 **Exemple :**
 

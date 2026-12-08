@@ -1,6 +1,6 @@
 ---
 title: Synchroniser les données avec l'export de données SaaS
-description: Découvrez comment le collecte et synchronise  [!DNL SaaS Data Export]  données entre les instances Adobe Commerce et les services Commerce connectés.
+description: Découvrez comment [!DNL SaaS Data Export] collecte et synchronise des données entre les instances Adobe Commerce et les services Commerce connectés.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 2ca7c92a-fb52-4055-ae16-11e99b38d161
@@ -37,16 +37,14 @@ topic_v2:
     internal-label: Data management
 source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
 workflow-type: tm+mt
-source-wordcount: 921
+source-wordcount: '922'
 ht-degree: 0%
-
 ---
-
 # Synchroniser les données avec l&#39;export de données SaaS
 
 Lorsque vous installez un service [!DNL Adobe Commerce] qui nécessite l’exportation de données, tel que Catalog Service, Live Search ou Product Recommendations, une collection de modules d’exportation de données SaaS est installée pour gérer le processus de collecte de données et de synchronisation.
 
-L’exportation des données SaaS déplace régulièrement les données de produit d’une instance Adobe Commerce vers la plateforme Commerce Services afin de maintenir les données à jour. Par exemple, Recommandations de produits nécessite des informations de catalogue actuelles pour renvoyer avec précision des recommandations aux noms, prix et disponibilité corrects. Pour plus d&#39;informations sur la surveillance du processus de synchronisation, voir [Afficher et gérer le processus de synchronisation](data-sync-manage.md).
+L’exportation des données SaaS déplace régulièrement les données de produit d’une instance Adobe Commerce vers la plateforme Commerce Services afin de maintenir les données à jour. Par exemple, Recommandations de produits nécessite des informations de catalogue actuelles pour renvoyer avec précision des recommandations aux noms, prix et disponibilité corrects. Pour plus d&#39;informations sur la surveillance du processus de synchronisation, consultez [Afficher et gérer le processus de synchronisation](data-sync-manage.md).
 
 Le diagramme suivant illustre le flux d’exportation des données SaaS.
 
@@ -54,21 +52,21 @@ Le diagramme suivant illustre le flux d’exportation des données SaaS.
 
 Lorsque les données du catalogue changent dans [!DNL Adobe Commerce], la synchronisation passe par ces étapes.
 
-1. **Détection des modifications d&#39;entité** - Le système Mview de Magento détecte les modifications de ligne dans les tables de base de données auxquelles vous êtes abonné (par exemple, `catalog_product_entity`) et écrit les entrées dans une table de journal des modifications.
-1. **Indexation des flux** - L’indexeur des flux lit le journal des modifications, charge les données d’entité à partir des tables source et assemble les éléments de flux.
-1. **Collecte et transformation des données** - Les fournisseurs enregistrés dans le schéma de flux [`et_schema.xml`](extensibility-and-customizations.md#feed-schema-overview) collecter des données de champ.
+1. **Détection des modifications d&#39;entité** - Le système Mview de Magento détecte les modifications de ligne dans les tables de base de données auxquelles vous êtes abonné (par exemple, `catalog_product_entity`) et écrit des entrées dans une table changelog.
+1. **Indexation des flux** - L’indexeur de flux lit le journal des modifications, charge les données d’entité à partir des tables sources et assemble les éléments de flux.
+1. **Collecte et transformation des données** - Les fournisseurs enregistrés dans le schéma de flux [`et_schema.xml`](extensibility-and-customizations.md#feed-schema-overview) collectent les données de champ.
 1. **Déduplication de hachage** - Un hachage de contenu est calculé pour chaque élément de flux. Les éléments dont le hachage n’a pas changé depuis la dernière exportation sont ignorés, de sorte que seules les données modifiées sont transmises.
-1. **Envoi HTTP** - Les éléments de flux sont envoyés par lots HTTP POST authentifiés au service d’ingestion de flux SaaS d’Adobe.
+1. **Envoi HTTP** - Les éléments de flux sont envoyés sous forme de lots HTTP POST authentifiés au service d’ingestion de flux SaaS d’Adobe.
 1. **Statut persistant** - Le statut de la réponse de l’API est réécrit dans le [tableau de flux](reference/feed-table-reference.md) pour chaque élément.
-1. **Reprise en échec** - Les éléments dont l’exportation a échoué sont automatiquement repris par une tâche cron planifiée.
+1. **Reprise d’échec** - Les éléments dont l’exportation a échoué sont automatiquement repris par une tâche cron planifiée.
 
 >[!NOTE]
 >
->Pour les déploiements [!DNL Adobe Commerce Optimizer Connector], [!DNL SaaS Data Export] gère la détection des modifications d’entité et l’assemblage d’alimentation. Le connecteur mappe ensuite les flux au format [!DNL Catalog Data Ingestion API] et les envoie vers [!DNL Adobe Commerce Optimizer]. Voir [Pipeline de synchronisation du connecteur](../aco-connector/connector-sync-pipeline.md) pour le contrôle de l’étendue, l’envoi et la gestion des erreurs.
+>Pour les déploiements [!DNL Adobe Commerce Optimizer Connector], [!DNL SaaS Data Export] gère la détection des modifications d’entité et l’assemblage de flux. Le connecteur mappe ensuite les flux au format [!DNL Catalog Data Ingestion API] et les envoie à [!DNL Adobe Commerce Optimizer]. Voir [Pipeline de synchronisation du connecteur](../aco-connector/connector-sync-pipeline.md) pour le contrôle de l’étendue, l’envoi et la gestion des erreurs.
 
 >[!NOTE]
 >
->Pour garantir une planification fluide et éviter toute perturbation du fonctionnement du site, Adobe recommande d’estimer le volume de données et l’heure de synchronisation avant de démarrer la synchronisation des flux de données. Cette estimation est importante lors de la planification de synchronisations initiales ou de mises à jour de catalogue à grande échelle, telles que des modifications de prix en masse. Pour plus d’informations, voir [&#x200B; Estimation du volume de données et de la durée de transmission pour la synchronisation des données](estimate-data-volume-sync-time.md)
+>Pour garantir une planification fluide et éviter toute perturbation du fonctionnement du site, Adobe recommande d’estimer le volume de données et l’heure de synchronisation avant de démarrer la synchronisation des flux de données. Cette estimation est importante lors de la planification de synchronisations initiales ou de mises à jour de catalogue à grande échelle, telles que des modifications de prix en masse. Pour plus d&#39;informations, consultez [Estimer le volume de données et le temps de transmission pour la synchronisation des données](estimate-data-volume-sync-time.md)
 
 ## Modes de synchronisation
 
@@ -76,7 +74,7 @@ L’exportation des données SaaS comporte deux modes de traitement des flux d�
 
 - **Mode d’exportation immédiat** : dans ce mode, les données sont collectées et envoyées immédiatement au service Commerce en une seule itération. Ce mode accélère la diffusion des mises à jour d’entités au service Commerce et réduit la taille de stockage des tables de flux.
 
-- **Mode d’exportation hérité** : dans ce mode, les données sont collectées dans un seul processus. Ensuite, une tâche cron envoie les données collectées aux services commerciaux connectés. Dans les entrées du journal d’exportation de données, les flux qui utilisent le mode hérité sont étiquetés `(legacy)`.
+- **Mode d&#39;exportation hérité** : dans ce mode, les données sont collectées dans un seul processus. Ensuite, une tâche cron envoie les données collectées aux services commerciaux connectés. Dans les entrées du journal d’exportation de données, les flux qui utilisent le mode hérité sont étiquetés `(legacy)`.
 
 ## Types de synchronisation
 
@@ -92,7 +90,7 @@ Après la connexion d’une instance Adobe Commerce au service Commerce, effectu
 
 >[!NOTE]
 >
->La commande `saas:resync` transmet uniquement les nouveaux éléments, les éléments mis à jour et les éléments dont l’exportation a échoué précédemment. Les éléments dont le hachage du contenu n’a pas changé depuis la dernière exportation sont ignorés.
+>La commande `saas:resync` transmet uniquement les nouveaux éléments, les éléments mis à jour et les éléments dont l&#39;exportation a échoué précédemment. Les éléments dont le hachage du contenu n’a pas changé depuis la dernière exportation sont ignorés.
 
 ### Synchronisation partielle {#partial-sync}
 
@@ -104,7 +102,7 @@ Pour que la synchronisation partielle fonctionne, l’application Commerce néce
 
 ### Réessayer la synchronisation des éléments ayant échoué {#retry-failed-items-sync}
 
-La synchronisation des éléments en échec de la reprise utilise un processus distinct pour renvoyer les éléments qui n’ont pas pu être synchronisés en raison d’erreurs lors du processus de synchronisation, par exemple une erreur d’application, une interruption de réseau ou une erreur de service SaaS. Les tâches cron `*_resend_failed_items` du groupe `resync_failed_feeds_data_exporter` le gèrent automatiquement toutes les 5 minutes.
+La synchronisation des éléments en échec de la reprise utilise un processus distinct pour renvoyer les éléments qui n’ont pas pu être synchronisés en raison d’erreurs lors du processus de synchronisation, par exemple une erreur d’application, une interruption de réseau ou une erreur de service SaaS. Les `*_resend_failed_items` tâches cron du groupe `resync_failed_feeds_data_exporter` le gèrent automatiquement toutes les 5 minutes.
 
 ## Traitements cron planifiés
 
@@ -125,17 +123,17 @@ Les éléments de flux sont envoyés en tant que lots JSON compressés GZIP auth
 | Code de statut | Réessayer ? | Signification |
 |-------------|--------|---------------------------------------------------------------------------------------------------------------------|
 | 200 | Non | Accepted successfully |
-| 400 | Non | Données incorrectes ou échec de validation - nécessite une enquête manuelle. `var/log/saas-export-errors.log` pour plus de détails. |
-| 429 | Oui | Accès à la limite de débit : réduisez les `thread_count` dans [paramètres de traitement des exportations](customize-export-processing.md). |
+| 400 | Non | Données incorrectes ou échec de validation - nécessite une enquête manuelle. Vérifiez `var/log/saas-export-errors.log` pour plus de détails. |
+| 429 | Oui | Accès à la limite de taux - réduire `thread_count` dans [les paramètres de traitement des exportations](customize-export-processing.md) |
 | 5xx | Oui | Erreur côté SaaS : reprise automatique |
 | 2 | Oui | La reprise de l&#39;élément est planifiée |
 
-Outre les échecs au niveau du HTTP, les erreurs au niveau de l’application, telles que les échecs de traitement local ou les perturbations du réseau, sont également planifiées pour une reprise automatique par les tâches cron `*_resend_failed_items`.
+Outre les échecs au niveau HTTP, des erreurs au niveau de l’application, telles que des échecs de traitement local ou des perturbations du réseau, sont également planifiées pour une reprise automatique par les tâches cron `*_resend_failed_items`.
 
-Surveillez le statut par flux à partir de la page [[!UICONTROL Data Feed Sync Status]](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) de l’administration Commerce.
+Surveillez le statut par flux à partir de la page [[!UICONTROL Data Feed Sync Status]](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) dans l’administration Commerce.
 
 >[!MORELIKETHIS]
 >
-> - [Gérer la synchronisation](data-sync-manage.md) — Vérifier le statut de synchronisation et resynchroniser manuellement les flux.
-> - [Schéma de la table de flux](reference/feed-table-reference.md) — Examinez le statut au niveau de l’élément et les détails des erreurs.
-> - [Améliorer les performances d’exportation des données](customize-export-processing.md) — Ajuster la taille du lot et le nombre de threads.
+> - [Gérer la synchronisation](data-sync-manage.md) — Vérifier l&#39;état de synchronisation et resynchroniser manuellement les flux.
+> - [Schéma du tableau de flux](reference/feed-table-reference.md) — Inspectez le statut au niveau de l’élément et les détails de l’erreur.
+> - [Améliorer les performances d&#39;exportation des données](customize-export-processing.md) — Ajuster la taille du lot et le nombre de threads.
