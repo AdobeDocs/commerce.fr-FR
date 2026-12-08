@@ -148,6 +148,6 @@ Pour les magasins utilisant Hyvä, consultez les instructions d&#39;installation
 
 Si vous avez besoin d&#39;informations ou si vous avez des questions sur [!DNL Payment Services] qui ne sont pas abordées dans ce guide, contactez votre représentant commercial [!DNL Payment Services] ou utilisez les ressources disponibles dans votre page d&#39;accueil [!DNL Payment Services] :
 
->[!VIDEO](https://video.tv.adobe.com/v/3447836)
+>[!VIDEO](https://video.tv.adobe.com/v/3448229?captions=fre_fr)
 
 Voir [Quelle option [!DNL Payment Services] vous convient ?](compatibility.md#which-payment-services-option-is-right-for-you) rubrique pour vérifier quelle est l&#39;option [!DNL Payment Services] qui vous convient le mieux.

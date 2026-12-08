@@ -39,7 +39,7 @@ ht-degree: 0%
 
 Connectez votre instance Commerce à l’aide d’une clé API et d’une clé privée, puis spécifiez l’espace de données dans la configuration à l’aide du [connecteur de services Commerce](../landing/saas.md). **Vous n&#39;avez configuré cette connexion qu&#39;une seule fois.**
 
->[!VIDEO](https://video.tv.adobe.com/v/3447835)
+>[!VIDEO](https://video.tv.adobe.com/v/3448019?captions=fre_fr)
 
 >[!INFO]
 >

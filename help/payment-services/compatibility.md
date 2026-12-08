@@ -73,7 +73,7 @@ Des modules de compatibilité sont disponibles pour les thèmes Hyvä et le pass
 
 ### Quelle option [!DNL Payment Services] vous convient le mieux ?
 
->[!VIDEO](https://video.tv.adobe.com/v/3447811)
+>[!VIDEO](https://video.tv.adobe.com/v/3447920?captions=fre_fr)
 
 Voir [Connexion](connect.md) pour plus d’informations sur la configuration de votre extension [!DNL Payment Services].
 
