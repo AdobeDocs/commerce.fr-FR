@@ -39,7 +39,7 @@ ht-degree: 0%
 ---
 # Compatibilité pour [!DNL Payment Services]
 
-[!DNL Payment Services] est disponible pour [!DNL Adobe Commerce as a Cloud Service], toutes les versions de [!DNL Adobe Commerce on Cloud] et locales prises en charge, ainsi que pour Magento Open Source. Voir la page [Politique de cycle de vie](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/lifecycle-policy) pour obtenir des informations spécifiques à la version.
+[!DNL Payment Services] est disponible pour [!DNL Adobe Commerce as a Cloud Service], toutes les versions de [!DNL Adobe Commerce on Cloud] et locales prises en charge, ainsi que pour Magento Open Source. Voir la page [Politique de cycle de vie](https://experienceleague.adobe.com/fr/docs/commerce-operations/release/planning/lifecycle-policy) pour obtenir des informations spécifiques à la version.
 
 ## Conditions préalables
 
@@ -51,7 +51,7 @@ Pour utiliser [!DNL Payment Services], vous devez d&#39;abord connecter votre in
 
    >[!TIP]
    >
-   > Pour plus d’informations, consultez notre tutoriel vidéo [Adobe Commerce Services Connector](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector) .
+   > Pour plus d’informations, consultez notre tutoriel vidéo [Adobe Commerce Services Connector](https://experienceleague.adobe.com/fr/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector) .
 
 1. Si vous avez déjà connecté votre instance, accédez à la page [intégration](onboard.md) pour connaître les étapes suivantes.
 
@@ -125,13 +125,13 @@ Voir [Connexion](connect.md) pour plus d’informations sur la configuration de 
 
 >[!ENDTABS]
 
-Consultez la [Politique de cycle de vie](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/lifecycle-policy) et les [[!DNL Payment Services] notes de mise à jour](release-notes.md) pour plus d’informations sur les versions et les versions.
+Consultez la [Politique de cycle de vie](https://experienceleague.adobe.com/fr/docs/commerce-operations/release/planning/lifecycle-policy) et les [[!DNL Payment Services] notes de mise à jour](release-notes.md) pour plus d’informations sur les versions et les versions.
 
 Pour obtenir les instructions complètes et démarrer le processus d’intégration, consultez [Prise en main de [!DNL Payment Services]](onboard.md).
 
 ### Cartes de crédit et devises acceptées
 
-[!DNL Payment Services] accepte les devises des pays dans lesquels il est disponible. Voir [Configuration de la devise](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/currency/currency-configuration) pour plus d&#39;informations sur la configuration des taux de change.
+[!DNL Payment Services] accepte les devises des pays dans lesquels il est disponible. Voir [Configuration de la devise](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/site-store/currency/currency-configuration) pour plus d&#39;informations sur la configuration des taux de change.
 
 Pour plus d&#39;informations sur les devises et les modes de paiement disponibles avec les produits et services PayPal, consultez les pages suivantes :
 

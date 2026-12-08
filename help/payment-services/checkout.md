@@ -48,7 +48,7 @@ Un message d’erreur s’affiche sur la page de passage en caisse de l’achete
 
 ![Erreur lors de l&#39;extraction](assets/user-checkout-error.png "Erreur lors de l&#39;extraction"){width="600" zoomable="yes"}
 
-Un commentaire concernant la commande annulée s&#39;affiche également dans l&#39;Admin pour une [commande](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en) spécifique.
+Un commentaire concernant la commande annulée s&#39;affiche également dans l&#39;Admin pour une [commande](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en) spécifique.
 
 ![Commentaire de commande annulé dans Admin pour la commande](assets/admin-checkout-error.png "Commentaire de commande annulé dans Admin pour la commande"){width="600" zoomable="yes"}
 

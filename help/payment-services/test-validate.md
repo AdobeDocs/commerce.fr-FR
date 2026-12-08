@@ -44,7 +44,7 @@ Le test de [!DNL Payment Services] dans un environnement sandbox est une étape 
 1. Effectuez un passage en caisse réussi à partir de votre boutique, avec [Champs de carte de crédit](payments-options.md#credit-card-fields) ou l&#39;un des [boutons de paiement PayPal](payments-options.md#paypal-payment-buttons). Consultez [Test des informations d’identification](#testing-credentials) pour plus d’informations sur l’utilisation de fausses cartes de crédit à des fins de test.
 1. Capturer (lorsque votre action de paiement est [définie sur `Authorize and Capture`](production.md#set-payment-services-as-payment-method)), [rembourser](refunds.md) ou [annuler](voids.md) la commande terminée.
 
-Vous pouvez également [créer une facture](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"} pour une commande, si votre action de paiement est définie sur `Authorize` au lieu de `Authorize and Capture`.
+Vous pouvez également [créer une facture](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"} pour une commande, si votre action de paiement est définie sur `Authorize` au lieu de `Authorize and Capture`.
 
 1. Dans les 24 à 48 heures, affichez la transaction et d&#39;autres informations dans le [rapport des paiements](payouts.md).
 

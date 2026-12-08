@@ -70,7 +70,7 @@ Ce diagramme de flux présente le processus d’intégration des sandbox avec un
 1. [Configurer le service Sandbox](sandbox.md#sandbox-onboarding)
 1. Testez les paiements dans un environnement [sandbox](sandbox.md#test-in-sandbox-environment).
 
-[![en savoir plus](assets/learn-more-button.svg)](https://helpx.adobe.com/legal/product-descriptions/payment-services-for-Adobe-Commerce-and-Magento-Open-Source-On-demand-Services.html)
+[![en savoir plus](assets/learn-more-button.svg)](https://helpx.adobe.com/fr/legal/product-descriptions/payment-services-for-Adobe-Commerce-and-Magento-Open-Source-On-demand-Services.html)
 
 >[!TAB Production]
 
@@ -111,7 +111,7 @@ Ce diagramme de flux présente les étapes requises pour l’intégration de [!D
 1. [Configurer le service Sandbox](sandbox.md#sandbox-onboarding)
 1. Testez les paiements dans un environnement [sandbox](sandbox.md#test-in-sandbox-environment).
 
-[![en savoir plus](assets/learn-more-button.svg)](https://helpx.adobe.com/legal/product-descriptions/payment-services-for-Adobe-Commerce-and-Magento-Open-Source-On-demand-Services.html)
+[![en savoir plus](assets/learn-more-button.svg)](https://helpx.adobe.com/fr/legal/product-descriptions/payment-services-for-Adobe-Commerce-and-Magento-Open-Source-On-demand-Services.html)
 
 >[!TAB Production]
 
@@ -138,8 +138,8 @@ Ce diagramme de flux présente le processus général d’activation de [!DNL Pa
 
 >[!MORELIKETHIS]
 >
-> * [Résolution des problèmes [!DNL Payment Services] installation](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26826)
-> * [Compte de sandbox PayPal non vérifié](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26836)
-> * [Différé [!DNL Payment Services] données du rapport](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26837)
-> * [Le test de la carte de crédit échoue avec PayPal lors du traitement des paiements dans un environnement Sandbox](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26825)
-> * [Désactiver l’extension [!DNL Payment Services] 2&rbrace;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure-store/extensions#manage-extensions-1)
+> * [Résolution des problèmes [!DNL Payment Services] installation](https://experienceleague.adobe.com/fr/docs/experience-cloud-kcs/kbarticles/ka-26826)
+> * [Compte de sandbox PayPal non vérifié](https://experienceleague.adobe.com/fr/docs/experience-cloud-kcs/kbarticles/ka-26836)
+> * [Différé [!DNL Payment Services] données du rapport](https://experienceleague.adobe.com/fr/docs/experience-cloud-kcs/kbarticles/ka-26837)
+> * [Le test de la carte de crédit échoue avec PayPal lors du traitement des paiements dans un environnement Sandbox](https://experienceleague.adobe.com/fr/docs/experience-cloud-kcs/kbarticles/ka-26825)
+> * [Désactiver l’extension [!DNL Payment Services] 2&rbrace;](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/configure-store/extensions#manage-extensions-1)

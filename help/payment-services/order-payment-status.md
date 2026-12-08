@@ -144,7 +144,7 @@ Activer la surveillance asynchrone : [!BADGE PaaS uniquement]{type=Informative t
    bin/magento config:set payment/payment_services/async_status_updates 1
    ```
 
-1. Activez et planifiez la tâche cron `sync_order_payment_status` de sorte que les mises à jour de l’état soient automatiquement récupérées. Voir [Configurer les tâches cron](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs).
+1. Activez et planifiez la tâche cron `sync_order_payment_status` de sorte que les mises à jour de l’état soient automatiquement récupérées. Voir [Configurer les tâches cron](https://experienceleague.adobe.com/fr/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs).
 
 Une fois le paramètre et la tâche cron activés, la tâche cron s’exécute toutes les 10 minutes pour récupérer les mises à jour des commandes avec le statut `Payment Review`. Après la configuration, aucune action supplémentaire du commerçant n’est requise dans des conditions de fonctionnement normales.
 
@@ -155,11 +155,11 @@ Les commerçants peuvent vérifier le statut de paiement mis à jour à partir d
 
 [!DNL Payment Services] utilise les données de commande et les combine avec les données de paiement agrégées provenant d&#39;autres sources (y compris PayPal), afin de fournir des rapports significatifs et très utiles.
 
-Les données de commande sont exportées et conservées dans le service de paiement. Lorsque vous [modifiez ou ajoutez des statuts de commande](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/order-status#custom-order-status) ou [modifiez une vue de magasin](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/store-views#edit-a-store-view), [magasin](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/store-details#store-information) ou un nom de site web, ces données sont combinées aux données de paiement et le rapport Statut du paiement des commandes est renseigné avec les informations combinées.
+Les données de commande sont exportées et conservées dans le service de paiement. Lorsque vous [modifiez ou ajoutez des statuts de commande](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/order-management/orders/order-status#custom-order-status) ou [modifiez une vue de magasin](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/site-store/store-views#edit-a-store-view), [magasin](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/setup/store-details#store-information) ou un nom de site web, ces données sont combinées aux données de paiement et le rapport Statut du paiement des commandes est renseigné avec les informations combinées.
 
 Ce processus comporte deux étapes :
 
-1. L’index est modifié, soit `ON SAVE` (à chaque modification des informations de commande ou de magasin), soit `BY SCHEDULE` (selon un planning cron préconfiguré), en fonction de sa configuration dans [Gestion des index](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/index-management) dans l’administration.
+1. L’index est modifié, soit `ON SAVE` (à chaque modification des informations de commande ou de magasin), soit `BY SCHEDULE` (selon un planning cron préconfiguré), en fonction de sa configuration dans [Gestion des index](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/index-management) dans l’administration.
 
    Par défaut, l’indexation des données se produit `ON SAVE`, ce qui signifie que chaque fois qu’un élément change dans la commande, le statut de la commande, l’affichage du magasin, le magasin ou le site web, le processus de réindexation se produit immédiatement.
 
@@ -175,7 +175,7 @@ Les seules données exportées et collectées à des fins de reporting sont les 
 
 Même si, par défaut, la réindexation se produit en mode `ON SAVE`, il est recommandé de procéder à l’indexation en mode `BY SCHEDULE`. L&#39;index `BY SCHEDULE` s&#39;exécute selon un planning cron d&#39;une minute et toutes les données modifiées apparaissent dans votre rapport d&#39;état des commandes dans les deux minutes suivant la modification des données. Cette réindexation planifiée vous permet de réduire la pression sur votre magasin, en particulier si vous avez un grand volume de commandes entrantes, car elle se produit selon un planning (et non pas lorsque chaque commande est passée).
 
-Vous pouvez modifier le mode d&#39;index—`ON SAVE` ou `BY SCHEDULE`—[dans l&#39;Admin](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/index-management#change-the-index-mode).
+Vous pouvez modifier le mode d&#39;index—`ON SAVE` ou `BY SCHEDULE`—[dans l&#39;Admin](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/index-management#change-the-index-mode).
 
 Pour savoir comment configurer l’exportation des données, consultez [Configuration de ligne de commande](configure-cli.md#configure-data-export).
 
@@ -286,10 +286,10 @@ Les états de statut du paiement de la commande contiennent les informations sui
 
 | Colonne | Description |
 | ------------ | -------------------- |
-| [!UICONTROL Order ID] | ID de commande Commerce<br> <br>Pour afficher les [informations de commande](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders){target="_blank"} associées, cliquez sur l’ID. |
+| [!UICONTROL Order ID] | ID de commande Commerce<br> <br>Pour afficher les [informations de commande](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/order-management/orders/orders){target="_blank"} associées, cliquez sur l’ID. |
 | [!UICONTROL Order Date] | Date et heure de commande |
 | [!UICONTROL Authorized Date] | Date et heure de l’autorisation de paiement |
-| [!UICONTROL Order Status] | Statut de la commande [Commerce actuelle](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/order-status){target="_blank"} |
+| [!UICONTROL Order Status] | Statut de la commande [Commerce actuelle](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/order-management/orders/order-status){target="_blank"} |
 | [!UICONTROL Invoiced] | Statut de la facture de la commande : *[!UICONTROL No]*, *[!UICONTROL Partial]* ou *[!UICONTROL Yes]* |
 | [!UICONTROL Shipped] | Statut d&#39;expédition de la commande : *[!UICONTROL No]*, *[!UICONTROL Partial]* ou *[!UICONTROL Yes]* |
 | [!UICONTROL Order Amt] | Montant total général de la commande |

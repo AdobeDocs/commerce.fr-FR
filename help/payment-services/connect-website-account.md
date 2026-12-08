@@ -52,7 +52,7 @@ Pour les instances Commerce comportant **plusieurs sites Web**, vous aurez peut-
 
 L’intégration au niveau du site web n’est disponible que lorsque votre boutique répond à ces exigences :
 
-- L&#39;installation du connecteur de services Commerce [&#128279;](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas) est terminée.
+- L&#39;installation du connecteur de services Commerce [&#128279;](https://experienceleague.adobe.com/fr/docs/commerce/user-guides/integration-services/saas) est terminée.
 - Un compte PayPal est connecté à la portée globale (configuration par défaut).
 
 Vous pouvez le confirmer en vérifiant que les champs suivants sont renseignés à l’étendue par défaut :

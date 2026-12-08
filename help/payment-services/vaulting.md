@@ -55,7 +55,7 @@ Les clients connectés peuvent archiver un mode de paiement dans le tableau de b
 
 1. Accédez à **[!UICONTROL Stored Payment Methods]** dans le volet de navigation de gauche pour afficher tous leurs modes de paiement stockés.
 
-   Voir [Modes de paiement stockés](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/stored-payment-methods) pour plus d&#39;informations.
+   Voir [Modes de paiement stockés](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/payments/stored-payment-methods) pour plus d&#39;informations.
 
 1. Le client clique sur **[!UICONTROL Add New Card]** pour stocker une nouvelle carte.
 
@@ -96,10 +96,10 @@ Vous ne pouvez utiliser des cartes voûtées dans l&#39;Admin que si le client d
 
 Pour créer une commande dans l’Administration pour un client à l’aide de sa carte de crédit voûtée :
 
-1. [Créer une commande et ajouter des produits](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order).
+1. [Créer une commande et ajouter des produits](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order).
 1. Dans _[!UICONTROL Payment & Shipping Information]_, sélectionnez **[!UICONTROL Stored Cards]**&#x200B;comme mode de paiement.
 1. Select le mode de paiement par carte de crédit voûtée souhaité.
-1. Après avoir effectué toutes les autres étapes nécessaires pour la commande, [envoyez-la](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order?lang=en#step-3%3A-submit-the-order).
+1. Après avoir effectué toutes les autres étapes nécessaires pour la commande, [envoyez-la](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order?lang=en#step-3%3A-submit-the-order).
 
    ![Utilisez une carte de crédit voûtée dans Admin pour le client](assets/admin-vaultedcard.png){width="600" zoomable="yes"}
 

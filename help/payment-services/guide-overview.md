@@ -138,11 +138,11 @@ Pour les magasins utilisant Hyvä, consultez les instructions d&#39;installation
 
 >[!MORELIKETHIS]
 >
-> * [[!DNL Adobe Commerce] 2.4 Guide de l’utilisateur](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home) : documentation axée sur les commerçants pour [!DNL Adobe Commerce] et [!DNL Magento Open Source]
-> * [[!DNL Adobe Commerce] 2.4 Guide de l’utilisateur](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home) : documentation destinée aux développeurs utilisée pour créer et personnaliser [!DNL Adobe Commerce] ou [!DNL Magento Open Source]
+> * [[!DNL Adobe Commerce] 2.4 Guide de l’utilisateur](https://experienceleague.adobe.com/fr/docs/commerce-admin/user-guides/home) : documentation axée sur les commerçants pour [!DNL Adobe Commerce] et [!DNL Magento Open Source]
+> * [[!DNL Adobe Commerce] 2.4 Guide de l’utilisateur](https://experienceleague.adobe.com/fr/docs/commerce-admin/user-guides/home) : documentation destinée aux développeurs utilisée pour créer et personnaliser [!DNL Adobe Commerce] ou [!DNL Magento Open Source]
 > * [Notes de mise à jour](release-notes.md) : en savoir plus sur les prochaines versions, les détails du produit et les versions d’Adobe Commerce qui prennent en charge l’extension [!DNL Payment Services]
-> * [Centre d&#39;aide](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/overview)—Recherchez les articles de dépannage liés à [!DNL Payment Services] dans la base de connaissances
-> * [Tickets d’assistance](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)—Les clients Commerce peuvent envoyer un ticket pour recevoir une aide supplémentaire
+> * [Centre d&#39;aide](https://experienceleague.adobe.com/fr/docs/commerce-knowledge-base/kb/overview)—Recherchez les articles de dépannage liés à [!DNL Payment Services] dans la base de connaissances
+> * [Tickets d’assistance](https://experienceleague.adobe.com/fr/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)—Les clients Commerce peuvent envoyer un ticket pour recevoir une aide supplémentaire
 
 ## Support technique
 

@@ -106,7 +106,7 @@ Dans la section _[!UICONTROL General Configuration]_, configurez le pays commer�
 
 Si vous exécutez une seule instance Commerce avec **plusieurs sites web** (et vues de magasin), vous aurez peut-être besoin d’un **compte marchand PayPal différent** pour certains sites web. [!DNL Payment Services] vous permet de terminer l’intégration de PayPal à l’échelle du site web **&#x200B;**&#x200B;dans l’administrateur une fois l’instance configurée et intégrée à l’étendue **globale** (par défaut).
 
-Dans les versions antérieures, le mappage de compte PayPal au niveau du site Web exigeait généralement que vous [contactiez le support](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) ou votre représentant Adobe. Utilisez l&#39;action **[!UICONTROL Connect different account]** lorsque vous remplissez les conditions préalables ci-dessous.
+Dans les versions antérieures, le mappage de compte PayPal au niveau du site Web exigeait généralement que vous [contactiez le support](https://experienceleague.adobe.com/fr/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) ou votre représentant Adobe. Utilisez l&#39;action **[!UICONTROL Connect different account]** lorsque vous remplissez les conditions préalables ci-dessous.
 
 ### Conditions préalables (portée globale)
 
@@ -148,7 +148,7 @@ Voir [Options de paiement](payments-options.md#credit-card-fields) pour plus d&#
 | Champ | Portée | Description |
 |---|---|---|
 | [!UICONTROL Title] | vue magasin | Ajoutez le texte à afficher en tant que titre pour cette option de paiement dans la vue Mode de paiement lors du passage en caisse. Options : [!UICONTROL text field] |
-| [!UICONTROL Payment Action] | site internet | [action de paiement](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods) pour le mode de paiement spécifié. Options : [!UICONTROL Authorize] / [!UICONTROL Authorize and Capture] |
+| [!UICONTROL Payment Action] | site internet | [action de paiement](https://experienceleague.adobe.com/fr/docs/commerce-admin/config/sales/payment-methods/payment-methods) pour le mode de paiement spécifié. Options : [!UICONTROL Authorize] / [!UICONTROL Authorize and Capture] |
 | [!UICONTROL Sort order] | vue magasin | Ordre de tri du mode de paiement spécifié dans la page de passage en caisse. Valeur `Numeric Only` |
 | [!UICONTROL Show on checkout page] | site internet | Activez ou désactivez les champs de carte de crédit sur la page de passage en caisse. Options : [!UICONTROL Yes] / [!UICONTROL No] |
 | [!UICONTROL Vault enabled] | vue magasin | Activer ou désactiver [le coffre de cartes de crédit](vaulting.md). Options : [!UICONTROL Yes] / [!UICONTROL No] |
@@ -189,7 +189,7 @@ Voir [Options de paiement](payments-options.md#fastlane-button) pour plus d&#39;
 |---|---|---|
 | [!UICONTROL Enable Fastlane] | vue magasin | Activez ou désactivez [!DNL Fastlane] sur la page de passage en caisse. Options : `[!UICONTROL Yes]` / `[!UICONTROL No]` |
 | [!UICONTROL Title] | vue magasin | Ajoutez le texte à afficher en tant que titre pour cette option de paiement dans la vue Mode de paiement lors du passage en caisse. La valeur par défaut est `Credit Card (via Fastlane)`. Options : [!UICONTROL text field] |
-| [!UICONTROL Payment Action] | site internet | [action de paiement](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods) pour le mode de paiement spécifié. Options : [!UICONTROL Authorize] / [!UICONTROL Authorize and Capture] |
+| [!UICONTROL Payment Action] | site internet | [action de paiement](https://experienceleague.adobe.com/fr/docs/commerce-admin/config/sales/payment-methods/payment-methods) pour le mode de paiement spécifié. Options : [!UICONTROL Authorize] / [!UICONTROL Authorize and Capture] |
 | [!UICONTROL 3D Secure authentication] | vue magasin | Activer ou désactiver l&#39;authentification sécurisée [3D pour Fastlane](security.md#3ds). Options : [!UICONTROL Always] / [!UICONTROL When Required] / [!UICONTROL Off] |
 | [!UICONTROL Sort order] | vue magasin | Ordre de tri du mode de paiement spécifié dans la page de passage en caisse. Valeur `Numeric Only` |
 | [!UICONTROL Enable messaging] | vue magasin | Indiquez si le branding [!UICONTROL Fastlane] est activé lors de l’extraction dans Adobe Commerce. Options : `[!UICONTROL Yes]` / `[!UICONTROL No]` |
@@ -267,7 +267,7 @@ Voir [Options de paiement](payments-options.md#apple-pay-button) pour plus d&#39
 | Champ | Portée | Description |
 |---|---|---|
 | [!UICONTROL Title] | vue magasin | Ajoutez le texte à afficher en tant que titre pour cette option de paiement dans la vue Mode de paiement lors du passage en caisse. Options : [!UICONTROL text field] |
-| [!UICONTROL Payment Action] | site internet | [action de paiement](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods) pour le mode de paiement spécifié. Options : [!UICONTROL Authorize] / [!UICONTROL Authorize and Capture] |
+| [!UICONTROL Payment Action] | site internet | [action de paiement](https://experienceleague.adobe.com/fr/docs/commerce-admin/config/sales/payment-methods/payment-methods) pour le mode de paiement spécifié. Options : [!UICONTROL Authorize] / [!UICONTROL Authorize and Capture] |
 | [!UICONTROL Show Apple Pay on checkout page] | site internet | Activez ou désactivez [!DNL Apple Pay] sur la page de passage en caisse. Options : `[!UICONTROL Yes]` / `[!UICONTROL No]` |
 | [!UICONTROL Show Apple Pay at start of checkout] | vue magasin | Activez ou désactivez [!DNL Apple Pay] au début du flux de passage en caisse. Options : `[!UICONTROL Yes]` / `[!UICONTROL No]` |
 | [!UICONTROL Sort order] | vue magasin | Ordre de tri du mode de paiement spécifié dans la page de passage en caisse. Valeur `Numeric Only` |
@@ -307,7 +307,7 @@ Voir [Options de paiement](payments-options.md#google-pay-button) pour plus d&#3
 | Champ | Portée | Description |
 |---|---|---|
 | [!UICONTROL Title] | vue magasin | Spécifie le libellé de texte qui s&#39;affiche pour cette option de paiement dans la vue Mode de paiement lors du passage en caisse. Options : `[!UICONTROL text field]` |
-| [!UICONTROL Payment Action] | site internet | [action de paiement](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods) pour le mode de paiement spécifié. Options : `[!UICONTROL Authorize]` / `[!UICONTROL Authorize and Capture]` |
+| [!UICONTROL Payment Action] | site internet | [action de paiement](https://experienceleague.adobe.com/fr/docs/commerce-admin/config/sales/payment-methods/payment-methods) pour le mode de paiement spécifié. Options : `[!UICONTROL Authorize]` / `[!UICONTROL Authorize and Capture]` |
 | [!UICONTROL Show Google Pay on checkout page] | site internet | Activez ou désactivez [!DNL Google Pay] sur la page de passage en caisse. Options : `[!UICONTROL Yes]` / `[!UICONTROL No]` |
 | [!UICONTROL Show Google Pay at start of checkout] | vue magasin | Activez ou désactivez [!DNL Google Pay] au début du flux de passage en caisse. Options : `[!UICONTROL Yes]` / `[!UICONTROL No]` |
 | [!UICONTROL Sort order] | vue magasin | Ordre de tri du mode de paiement spécifié dans la page de passage en caisse. Valeur `Numeric Only` |
@@ -364,7 +364,7 @@ Dans [!DNL Payment Services] version 2.17.0 ou ultérieure, **[!UICONTROL Skip R
 | Champ | Portée | Description |
 |---|---|---|
 | [!UICONTROL Title] | vue magasin | Ajoutez le texte à afficher comme titre pour cette option de paiement dans la vue Mode de paiement lors du passage en caisse. Options : champ de texte |
-| [!UICONTROL Payment Action] | site internet | [action de paiement](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods#payment-actions){target="_blank"} pour le mode de paiement spécifié. Options : [!UICONTROL Authorize] / [!UICONTROL Authorize and Capture] |
+| [!UICONTROL Payment Action] | site internet | [action de paiement](https://experienceleague.adobe.com/fr/docs/commerce-admin/config/sales/payment-methods/payment-methods#payment-actions){target="_blank"} pour le mode de paiement spécifié. Options : [!UICONTROL Authorize] / [!UICONTROL Authorize and Capture] |
 | [!UICONTROL Skip Review] | vue magasin | Dans [!DNL Payment Services] version 2.17.0 ou ultérieure, contrôlez la page d&#39;évaluation des commerçants pour le passage en caisse PayPal Express. Définissez cette valeur sur `[!UICONTROL No]` pour afficher la page après le modal de paiement PayPal, ou sur `[!UICONTROL Yes]` pour l’ignorer. Options : `[!UICONTROL Yes]` / `[!UICONTROL No]`. Valeur par défaut : `[!UICONTROL Yes]`. |
 | [!UICONTROL Display Pay Later Message] | site internet | Activez ou désactivez la messagerie PayPal Pay Later dans le panier, la page produit, le mini panier et pendant le flux de passage en caisse. Options : `[!UICONTROL Yes]` / `[!UICONTROL No]` |
 | [!UICONTROL Configure Messaging] | vue magasin | Modifiez les styles de messagerie PayPal Pay Later. Options : `[!UICONTROL Product page]` / `[!UICONTROL Cart]` |
@@ -457,13 +457,13 @@ Si vous modifiez la configuration dans _Paramètres_, videz manuellement le cach
 
 Si un type de cache de la table Gestion du cache a le statut `INVALIDATED`, votre boutique risque de ne pas afficher la configuration la plus récente pour cet élément. Videz le cache pour mettre à jour votre magasin afin d’afficher la configuration la plus récente.
 
-Pour vous assurer que votre magasin affiche la configuration correcte, [videz régulièrement le cache](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management).
+Pour vous assurer que votre magasin affiche la configuration correcte, [videz régulièrement le cache](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/cache-management).
 
 ## Configuration des rôles
 
 Pour que les utilisateurs administrateurs puissent créer et gérer des commandes dans Commerce Admin, activez les ressources spécifiques à [!DNL Payment Services] pour les rôles utilisateur.
 
-Pour savoir comment gérer les rôles, voir [Rôles utilisateur](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/user-accounts/permissions-user-roles).
+Pour savoir comment gérer les rôles, voir [Rôles utilisateur](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/user-accounts/permissions-user-roles).
 
 Lors de l’affectation de ressources au rôle, vous devez sélectionner les éléments suivants :
 
@@ -494,9 +494,9 @@ Voir [3DS dans Sécurité](security.md#3ds) pour plus d&#39;informations.
 
 ## Utiliser plusieurs comptes PayPal
 
-Dans [!UICONTROL Payment Services], vous pouvez utiliser plusieurs comptes PayPal dans **un** compte marchand au niveau du site web. Par exemple, si vous exploitez des magasins dans plusieurs pays (qui utilisent différentes [devises](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/currency/currency)) ou si vous souhaitez utiliser Adobe Commerce pour certaines parties de votre entreprise, mais pas _tous_, vous pouvez configurer votre compte commercial pour utiliser plusieurs comptes PayPal.
+Dans [!UICONTROL Payment Services], vous pouvez utiliser plusieurs comptes PayPal dans **un** compte marchand au niveau du site web. Par exemple, si vous exploitez des magasins dans plusieurs pays (qui utilisent différentes [devises](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/site-store/currency/currency)) ou si vous souhaitez utiliser Adobe Commerce pour certaines parties de votre entreprise, mais pas _tous_, vous pouvez configurer votre compte commercial pour utiliser plusieurs comptes PayPal.
 
-Consultez [Site, magasin et étendue d’affichage](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/websites-stores-views) pour plus d’informations sur la hiérarchie des sites web, magasins et affichages de magasin.
+Consultez [Site, magasin et étendue d’affichage](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/setup/websites-stores-views) pour plus d’informations sur la hiérarchie des sites web, magasins et affichages de magasin.
 
 Pour connecter un compte PayPal **différent à un site web individuel** de l’administrateur après l’intégration des services Commerce **globaux** et PayPal terminée, utilisez **[!UICONTROL Connect different account]** à l’étendue **[!UICONTROL Website]**. Voir [Connecter un compte PayPal différent pour un site Web](#connect-a-different-paypal-account-for-a-website).
 
