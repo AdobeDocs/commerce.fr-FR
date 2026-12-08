@@ -9,6 +9,12 @@ TQID: 'https://experienceleague.adobe.com/0jiNXLUWzekxm4ajhgs0VLUCmVDMdn6OE1m07T
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: c1256247-af4b-46d8-9dca-0c654ecfa157
     internal-label: Order Management System
@@ -31,49 +37,51 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '338'
+source-wordcount: '323'
 ht-degree: 0%
 ---
 # Présentation de [!DNL Payment Services]
 
 [!DNL Payment Services] pour Adobe Commerce et Magento Open Source est votre solution clé en main en libre-service, qui inclut des tests de sandbox et une configuration simple, pour offrir un traitement des paiements robuste et sécurisé pour vos sites web Commerce.
 
-Que vous soyez une petite entreprise, un concurrent du milieu du marché ou une grande entreprise, cette solution de paiement vous aide à réduire les frais généraux d’exploitation, à augmenter les revenus et à vous donner des outils utiles pour améliorer l’expérience d’achat dans son ensemble. [!DNL Payment Services] est prêt à l’emploi avec [!DNL Adobe Commerce] depuis la version 2.4.7.
+Cette solution de paiement permet aux entreprises de toutes tailles de réduire leurs frais généraux d’exploitation, d’augmenter leurs revenus et d’améliorer l’expérience des acheteurs. [!DNL Payment Services] est disponible préinstallé avec [!DNL Adobe Commerce] 2.4.7 et versions ultérieures.
 
 >[!BEGINSHADEBOX]
 
 Payment Services est :
 
-![check](assets/icon-check.png) Facile à configurer et à gérer
+![vérifier](assets/icon-check.png) Facile à configurer et à gérer
 
-![check](assets/icon-check.png) Conçu pour maximiser vos profits
+![chèque](assets/icon-check.png) Conçu pour maximiser vos profits
 
-![check](assets/icon-check.png) Sécurisé et sécurisé
+![vérifier](assets/icon-check.png) de manière sûre et sécurisée
 
-![check](assets/icon-check.png) Conçu pour répondre à tous vos besoins de paiement
+![chèque](assets/icon-check.png) Conçu pour répondre à tous vos besoins de paiement
 
-![check](assets/icon-check.png) Autonome au sein de l’administrateur
+![check](assets/icon-check.png) Auto-contenu dans l&#39;administrateur
 
 >[!ENDSHADEBOX]
 
 ## Fonctionnalités
 
-La demande pour une expérience Commerce de qualité est élevée, et un processus de paiement intégré est essentiel pour y parvenir. [!DNL Payment Services] est votre guichet unique pour le passage en caisse en ligne, couvrant tout, du règlement et des remboursements au paiement. Il fournit des outils puissants pour vous donner l’insight et le contrôle nécessaires à la création du meilleur parcours pour vos acheteurs.
+La demande pour une expérience Commerce de qualité est élevée, et un processus de paiement intégré est essentiel pour y parvenir. [!DNL Payment Services] est votre solution complète pour le passage en caisse en ligne, qui couvre tout, du règlement aux remboursements en passant par le paiement. Il fournit des outils puissants pour vous donner l’insight et le contrôle nécessaires à la création du meilleur parcours pour vos acheteurs.
 
 [!DNL Payment Services] offres :
 
-1. **[Options de paiement](payments-options.md)** - Plusieurs options de paiement, telles que les champs de carte de débit et de carte de crédit, les portefeuilles numériques et les produits et services PayPal pour personnaliser les méthodes disponibles pour vos clients de magasin (ou multi-magasin).
+1. **[Options de paiement](payments-options.md)**—Plusieurs options de paiement, y compris les cartes de débit et de crédit, les portefeuilles numériques et PayPal, pour personnaliser les méthodes de paiement disponibles pour vos clients.
 
-1. **Expérience de passage en caisse efficace**—Supprimez tous les obstacles à un passage en caisse simple et rapide et créez des clients fidèles grâce à [chambre forte de cartes](vaulting.md).
+1. **Expérience de passage en caisse efficace** : supprimez tous les obstacles à un passage en caisse simple et rapide et créez des clients fidèles grâce au stockage de [cartes](vaulting.md).
 
-1. **Flux de passage en caisse personnalisés** : proposez des options de passage en caisse à différentes étapes du parcours commercial pour réduire les frictions au cours du processus d’achat et augmenter les taux de conversion.
+1. **Flux de passage en caisse personnalisés** : proposez des options de passage en caisse à différentes étapes du parcours commercial pour réduire les frictions pendant le processus d’achat et augmenter les taux de conversion.
+
+1. **Compatibilité Hyvä** : utilisez [!DNL Payment Services] avec [Thèmes Hyvä](hyva-themes.md) et [Passage en caisse Hyvä](hyva-checkout.md) via des modules de compatibilité dédiés.
 
 1. **[Compatibilité découplée avec GraphQL](https://developer.adobe.com/commerce/webapi/graphql/payment-services-extension/)** : les commerçants disposent d’alternatives aux API web REST et SOAP pour le développement frontal.
 
-1. **Informations financières**—Synchronisez [détails de paiement](order-payment-status.md) avec les ordres pour obtenir une transparence totale sur le volume traité, le solde des paiements, les [paiements](payouts.md) et le [rapport détaillé au niveau des transactions](reporting.md) pour un rapprochement financier et une visibilité maximale des transactions.
+1. **Rapports financiers**—Synchronisez les [détails de paiement](order-payment-status.md) avec les commandes pour obtenir une transparence totale sur le volume traité, le solde de paiement, les [paiements](payouts.md) et les [rapports détaillés au niveau des transactions](reporting.md) pour le rapprochement financier et la plus grande visibilité des transactions.
 
 >[!NOTE]
 >
-> Certaines des fonctionnalités mentionnées ici peuvent ne pas encore être disponibles sur votre marché. Voir [Compatibilité](compatibility.md#standard-vs-advanced-payment-services-experience) pour plus d’informations.
+> Certaines fonctionnalités mentionnées ici peuvent ne pas encore être disponibles sur votre marché. Voir [Compatibilité](compatibility.md#standard-vs-advanced-payment-services-experience) pour plus d’informations.

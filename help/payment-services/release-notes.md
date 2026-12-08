@@ -8,6 +8,12 @@ feature: Payments, Release Notes
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -21,7 +27,7 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d112f591ea46e4f3bdc081566a9a036df4ccfe5a
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
 source-wordcount: '5695'
 ht-degree: 0%
@@ -41,7 +47,7 @@ Les mises à jour incluent :
 
 Pour les modifications et correctifs de fonctionnalités publiés en dehors de la version standard de mise à jour des fonctionnalités, passez en revue les sections _Mises à jour de service hébergées_.
 
-Pour en savoir plus sur les prochaines versions, la prise en charge des produits et les versions d’Adobe Commerce qui prennent en charge l’extension [!DNL Payment Services], consultez le [Calendrier des versions](https://experienceleague.adobe.com/fr/docs/commerce-operations/release/planning/schedule) et la [Disponibilité des produits](https://experienceleague.adobe.com/fr/docs/commerce-operations/release/product-availability) d’Adobe Commerce.
+Pour en savoir plus sur les prochaines versions, la prise en charge des produits et les versions d’Adobe Commerce qui prennent en charge l’extension [!DNL Payment Services], consultez le [Calendrier des versions](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/schedule) et la [Disponibilité des produits](https://experienceleague.adobe.com/en/docs/commerce-operations/release/product-availability) d’Adobe Commerce.
 
 ## Mises à jour des services hébergés
 
@@ -119,7 +125,7 @@ _28 Juin 2021_
 
 ![Nouveaux](../assets/new.svg)<!-- Issue PAY-1720 --> litiges relatifs aux commandes en magasin sont désormais disponibles dans [le rapport État du paiement des commandes](order-payment-status.md#view-disputes). Vous pouvez résoudre les litiges en accédant directement au Centre de résolution PayPal à partir de [!DNL Payment Services].
 
-![Les nouvelles &#x200B;](../assets/new.svg)<!-- Issue PAY-2854 --> améliorations de l’expérience utilisateur de l’accueil [!DNL Payment Services] incluent la possibilité de modifier une configuration au niveau de l’héritage actuel et des améliorations de l’affichage de l’en-tête et de la navigation.
+![Les nouvelles ](../assets/new.svg)<!-- Issue PAY-2854 --> améliorations de l’expérience utilisateur de l’accueil [!DNL Payment Services] incluent la possibilité de modifier une configuration au niveau de l’héritage actuel et des améliorations de l’affichage de l’en-tête et de la navigation.
 
 ![Nouveau](../assets/new.svg)<!-- Issue PAY-2854 --> Vous pouvez désormais voir des avertissements lorsque vous passez du mode sandbox au mode production et lorsque vous tentez de quitter une vue avec des mises à jour qui n’ont pas été enregistrées.
 
@@ -273,7 +279,7 @@ _18 Septembre 2025_
 
 [!BADGE Pris en charge]{type=Informative tooltip="Pris en charge"} Adobe Commerce versions 2.4.4 et ultérieures
 
-![Problème corrigé](../assets/fix.svg)<!-- PAY-6164 --> Désormais, [!DNL Payment Services] utilise la devise de base pour les méthodes d’expédition disponibles dans le [rappel d’expédition côté serveur (SSSC) PayPal](https://developer.paypal.com/docs/multiparty/checkout/standard/customize/shipping-module/).
+![Problème corrigé](../assets/fix.svg)<!-- PAY-6164 --> Désormais, [!DNL Payment Services] utilise la devise de base pour les méthodes d’expédition disponibles dans le [rappel d’expédition côté serveur (SSSC) PayPal](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module).
 
 ![Correction d’un problème](../assets/fix.svg)<!-- PAY-6267 --> Le bloc **Expédier à** est masqué sur la page de passage en caisse lorsque **l’option de retrait en magasin (ISPU)** est sélectionnée.
 
@@ -285,15 +291,15 @@ _20 Août 2025_
 
 [!BADGE Pris en charge]{type=Informative tooltip="Pris en charge"} Adobe Commerce versions 2.4.4 et ultérieures
 
-![Nouveau](../assets/new.svg)<!-- PAY-6022 --> [Fastlane](https://experienceleague.adobe.com/fr/docs/commerce/payment-services/payments-checkout/payments-options) offre un achat plus rapide lors des passages en caisse des invités.
+![Nouveau](../assets/new.svg)<!-- PAY-6022 --> [Fastlane](https://experienceleague.adobe.com/en/docs/commerce/payment-services/payments-checkout/payments-options) offre un achat plus rapide lors des passages en caisse des invités.
 
 ![Nouveau](../assets/new.svg)<!-- PAY-6168 --> Ajout de la mutation [`addProductsToNewCart`](https://developer.adobe.com/commerce/webapi/graphql/payment-services-extension/mutations/) à [!DNL Payment Services] pour permettre des transitions plus fluides et une meilleure réutilisation du panier.
 
 ![Nouveau](../assets/new.svg)<!-- PAY-6169 --> Ajout de la mutation [`setCartAsInactive`](https://developer.adobe.com/commerce/webapi/graphql/payment-services-extension/mutations/) à [!DNL Payment Services] pour améliorer la gestion du cycle de vie des devis.
 
-![Nouveau](../assets/new.svg)<!-- PAY-6227 --> Lors du passage en caisse avec PayPal, [!DNL Payment Services] ignore la fenêtre contextuelle de confirmation de commande pour accélérer le processus d&#39;achat. Cette fonction est activée par le rappel d&#39;expédition côté serveur [&#128279;](payments-options.md#server-side-shipping-callbacks-for-paypal-payment-buttons), qui calcule l&#39;expédition et les totaux directement dans la page de vérification PayPal.
+![Nouveau](../assets/new.svg)<!-- PAY-6227 --> Lors du passage en caisse avec PayPal, [!DNL Payment Services] ignore la fenêtre contextuelle de confirmation de commande pour accélérer le processus d&#39;achat. Cette fonction est activée par le rappel d&#39;expédition côté serveur [](payments-options.md#server-side-shipping-callbacks-for-paypal-payment-buttons), qui calcule l&#39;expédition et les totaux directement dans la page de vérification PayPal.
 
-![Nouveau](../assets/new.svg)<!-- PAY-6234 --> Ajout d&#39;une nouvelle fonctionnalité pour l&#39;option de paiement [Payer plus tard](https://experienceleague.adobe.com/fr/docs/commerce/payment-services/payments-checkout/payments-options). Désormais, le configurateur de messagerie BNPL offre plus de flexibilité pour afficher les messages BNPL à payer plus tard sur les pages de passage en caisse des clients.
+![Nouveau](../assets/new.svg)<!-- PAY-6234 --> Ajout d&#39;une nouvelle fonctionnalité pour l&#39;option de paiement [Payer plus tard](https://experienceleague.adobe.com/en/docs/commerce/payment-services/payments-checkout/payments-options). Désormais, le configurateur de messagerie BNPL offre plus de flexibilité pour afficher les messages BNPL à payer plus tard sur les pages de passage en caisse des clients.
 
 ![Problème résolu](../assets/fix.svg)<!-- PAY-5505 --> Désormais, [!DNL Payment Services] définit le devis comme inactif lorsqu’un pop-up Google Pay ou PayPal est fermé dans la page du produit.
 
@@ -370,11 +376,11 @@ _13 Décembre 2024_
 
 ![Nouveau](../assets/fix.svg)<!-- PAY-5789 --> [!DNL Payment Services] prend désormais en charge l&#39;authentification sécurisée [3D avec Google Pay](security.md#3ds), ce qui renforce la sécurité des commerçants et des clients lors des transactions de paiement.
 
-![Correctif](../assets/fix.svg)<!-- PAY-5703 --> [!DNL Payment Services] permet aux [&#x200B; clients d&#39;enregistrer leurs cartes directement dans leur **Mon compte**](vaulting.md#vaulting-without-purchase), ce qui améliore la commodité et simplifie les paiements futurs. `Vault without purchase functionality might not be 100% compatible with Adobe Commerce 2.4.4 due to a known issue with` [`GraphQL authorization mechanisms`](https://developer.adobe.com/commerce/webapi/graphql/usage/authorization-tokens/).
+![Correctif](../assets/fix.svg)<!-- PAY-5703 --> [!DNL Payment Services] permet aux [ clients d&#39;enregistrer leurs cartes directement dans leur **Mon compte**](vaulting.md#vaulting-without-purchase), ce qui améliore la commodité et simplifie les paiements futurs. `Vault without purchase functionality might not be 100% compatible with Adobe Commerce 2.4.4 due to a known issue with` [`GraphQL authorization mechanisms`](https://developer.adobe.com/commerce/webapi/graphql/usage/authorization-tokens).
 
 ![Correction](../assets/fix.svg)<!-- PAY-5762 --> d&#39;un problème en raison duquel les codes coupon n&#39;étaient pas appliqués sur la page de révision de la commande lorsque la commande était lancée à partir de la page des détails du produit (PDP).
 
-![Correctif](../assets/fix.svg)<!-- PAY-5792 --> [!DNL Payment Services] affiche désormais les descriptions et les adresses de facturation des [&#x200B; cartes voûtées sur la page de passage en caisse](vaulting.md), ce qui donne aux clients une plus grande visibilité sur leurs modes de paiement enregistrés.
+![Correctif](../assets/fix.svg)<!-- PAY-5792 --> [!DNL Payment Services] affiche désormais les descriptions et les adresses de facturation des [ cartes voûtées sur la page de passage en caisse](vaulting.md), ce qui donne aux clients une plus grande visibilité sur leurs modes de paiement enregistrés.
 
 ![Correctif](../assets/fix.svg)<!-- PAY-5793 --> [!DNL Payment Services] permet aux commerçants de stocker l&#39;adresse de facturation des cartes voûtées directement à partir de la page de passage en caisse, en veillant à ce que les informations de paiement soient exactes et complètes.
 
@@ -428,7 +434,7 @@ _2 Août 2024_
 
 ![Nouveau](../assets/new.svg)<!-- PAY-5380 --> [!DNL Payment Services] améliore la configuration [dans l’expérience d’administration](configure-admin.md#general-configuration) pour les commerçants afin de faciliter et de rendre plus intuitif le processus d’intégration. Cette fonctionnalité permet aux commerçants de réinitialiser leurs [!DNL Payment Services] identifiants.
 
-![Nouveau](../assets/new.svg)<!-- PAY-5255 --> [!DNL Payment Services] inclut une [notification d&#39;échec de paiement](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/point-of-purchase/checkout/checkout-payment-failed-emails). Cette fonctionnalité fournit des notifications en temps quasi réel des échecs de paiement aux commerçants, de sorte que les commandes peuvent être enregistrées en contactant l’acheteur et en améliorant potentiellement la résolution des problèmes.
+![Nouveau](../assets/new.svg)<!-- PAY-5255 --> [!DNL Payment Services] inclut une [notification d&#39;échec de paiement](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/checkout/checkout-payment-failed-emails). Cette fonctionnalité fournit des notifications en temps quasi réel des échecs de paiement aux commerçants, de sorte que les commandes peuvent être enregistrées en contactant l’acheteur et en améliorant potentiellement la résolution des problèmes.
 
 ![Correctif](../assets/fix.svg)<!-- PAY-5469 --> Correction d’un problème en raison duquel la fenêtre contextuelle de paiement de **Google était bloquée par Safari**. Les acheteurs peuvent désormais effectuer leurs transactions de paiement Google Pay sur Safari.
 
@@ -446,7 +452,7 @@ _4 Juin 2024_
 
 ![Nouveau](../assets/new.svg)<!-- PAY-4877 --> Désormais, [!DNL Payment Services] prend en charge les [fonctionnalités de tarification L2/L3](levels-card-payment-transactions.md#level-2-and-level-3). Cette fonctionnalité est uniquement disponible pour les clients [!DNL Payment Services] pour lesquels le prix IC++ est activé. Si vous souhaitez utiliser les données de traitement L2/L3 pour [!DNL Payment Services], contactez votre gestionnaire de compte [!DNL Payment Services].
 
-![Le correctif](../assets/fix.svg)<!-- PAY-5455 -->[!DNL Payment Services] vous permet d’activer Apple Pay directement à partir de l’extension sans télécharger et héberger le fichier d’association de domaine [&#128279;](https://developer.paypal.com/docs/checkout/apm/apple-pay/#register-your-live-domain).
+![Le correctif](../assets/fix.svg)<!-- PAY-5455 -->[!DNL Payment Services] vous permet d’activer Apple Pay directement à partir de l’extension sans télécharger et héberger le fichier d’association de domaine [](https://developer.paypal.com/v5/apple-pay/integrate#register-your-live-domain-on-paypal).
 
 ## v2.5.0
 
@@ -454,7 +460,7 @@ _23 Avril 2024_
 
 [!BADGE Pris en charge]{type=Informative tooltip="Pris en charge"} Adobe Commerce versions 2.4.4 et ultérieures
 
-![Le correctif](../assets/fix.svg)<!-- Issue PAY-5396 -->[!DNL Payment Services] prend désormais en charge les [instructions Adobe Commerce pour le paramètre `--db-prefix`](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/advanced#install-from-the-command-line) pour Adobe Commerce versions 2.4.7 et ultérieures.
+![Le correctif](../assets/fix.svg)<!-- Issue PAY-5396 -->[!DNL Payment Services] prend désormais en charge les [instructions Adobe Commerce pour le paramètre `--db-prefix`](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/advanced#install-from-the-command-line) pour Adobe Commerce versions 2.4.7 et ultérieures.
 
 ## v2.4.3
 
@@ -534,7 +540,7 @@ _7 Décembre 2023_
 
 - la page des commandes client sur le storefront
 - e-mail de confirmation de commande envoyé à l’acheteur
-- dans la vue [détails de la commande](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/order-management/orders/order-processing#view-an-order) de l’administrateur Commerce.
+- dans la vue [détails de la commande](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/order-processing#view-an-order) de l’administrateur Commerce.
 
 ## v2.3.0
 
@@ -602,7 +608,7 @@ _10 Mars 2023_
 
 ![Correction](../assets/fix.svg)<!-- Issue PAY-4205 --> d&#39;un problème en raison duquel l&#39;état de l&#39;adresse de livraison spécifiée était remplacé par l&#39;état dans les paramètres de taxe par défaut lors du passage en caisse à l&#39;aide de l&#39;option [PayPal](payments-options.md#paypal-payment-buttons). Désormais, les clients peuvent faire expédier leurs commandes vers un état autre que celui configuré par défaut dans les paramètres fiscaux du commerçant.
 
-![Correction](../assets/fix.svg)<!-- Issue PAY-4202 --> d&#39;un problème empêchant les clients d&#39;utiliser le coffre-fort par carte pour effectuer un achat ou supprimer un mode de paiement avec coffre-fort pour un magasin [&#x200B; à l&#39;aide de l&#39;action de paiement `Authorize and Capture`](production.md#set-payment-services-as-payment-method). Auparavant, une erreur « Identifiant de coffre du fournisseur introuvable » s’affichait lorsque le client tentait d’utiliser ou de modifier ses cartes de crédit protégées.
+![Correction](../assets/fix.svg)<!-- Issue PAY-4202 --> d&#39;un problème empêchant les clients d&#39;utiliser le coffre-fort par carte pour effectuer un achat ou supprimer un mode de paiement avec coffre-fort pour un magasin [ à l&#39;aide de l&#39;action de paiement `Authorize and Capture`](production.md#set-payment-services-as-payment-method). Auparavant, une erreur « Identifiant de coffre du fournisseur introuvable » s’affichait lorsque le client tentait d’utiliser ou de modifier ses cartes de crédit protégées.
 
 ## v1.6.0
 
@@ -658,7 +664,7 @@ _18 Novembre 2022_
 
 ![Nouveau](../assets/new.svg)<!-- Issue PAY-3880 --> Un acheteur peut désormais [mettre en chambre forte (enregistrer) ses informations de carte de crédit lors du passage en caisse](vaulting.md) pour les utiliser lors d&#39;un achat ultérieur pour le même magasin ou un autre magasin au sein du même compte commercial.
 
-![Les nouveaux](../assets/new.svg)<!-- Issue PAY-3950 --> commerçants peuvent désormais activer la fonctionnalité de [Commerce d’achat instantané](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/point-of-purchase/checkout-instant-purchase) pour leurs magasins afin que les acheteurs puissent (utiliser les [informations de carte de crédit voûtées](vaulting.md)) accélérer le passage en caisse.
+![Les nouveaux](../assets/new.svg)<!-- Issue PAY-3950 --> commerçants peuvent désormais activer la fonctionnalité de [Commerce d’achat instantané](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/checkout-instant-purchase) pour leurs magasins afin que les acheteurs puissent (utiliser les [informations de carte de crédit voûtées](vaulting.md)) accélérer le passage en caisse.
 
 ## v1.4.1
 
@@ -696,7 +702,7 @@ _9 Août 2022_
 
 [!BADGE Pris en charge]{type=Informative tooltip="Pris en charge"} Adobe Commerce versions 2.4.0 et ultérieures
 
-![La nouvelle version de disponibilité générale](../assets/new.svg)<!-- Issue PAY-XX -->—[!DNL Payment Services] est désormais [prise en charge par [!DNL Adobe Commerce] et [!DNL Magento Open Source] les versions 2.4.0 à 2.4.5](https://experienceleague.adobe.com/fr/docs/commerce-operations/release/product-availability).
+![La nouvelle version de disponibilité générale](../assets/new.svg)<!-- Issue PAY-XX -->—[!DNL Payment Services] est désormais [prise en charge par [!DNL Adobe Commerce] et [!DNL Magento Open Source] les versions 2.4.0 à 2.4.5](https://experienceleague.adobe.com/en/docs/commerce-operations/release/product-availability).
 
 ![Problème résolu](../assets/fix.svg)<!-- Issue PAY-x --> Apple Pay est désormais compatible avec le navigateur Safari v15.5 pour mobiles et ordinateurs de bureau.
 
@@ -716,7 +722,7 @@ _29 Juin 2022_
 
 ![Correction d’un problème](../assets/fix.svg)<!-- Issue PAY-3338 PAY-2502 --> lorsque les informations d’identification des services Commerce ne sont pas valides,[!DNL Payment Services] vous avertit désormais en affichant une erreur d’informations d’identification à partir de l’Accueil [!DNL Payment Services] dans l’administration.
 
-![Problème connu](../assets/bug.svg)<!-- Issue PAY-0 --> [!DNL Payment Services] est incompatible avec `commerce-data-export` v101.20 et les versions ultérieures, ce qui le rend incompatible avec l’extension [[!DNL Channel manager] 3&rbrace; (arrêtée).](https://experienceleague.adobe.com/fr/docs/discontinued/using/commerce-channels)
+![Problème connu](../assets/bug.svg)<!-- Issue PAY-0 --> [!DNL Payment Services] est incompatible avec `commerce-data-export` v101.20 et les versions ultérieures, ce qui le rend incompatible avec l’extension [[!DNL Channel manager] 3} (arrêtée).](https://experienceleague.adobe.com/en/docs/discontinued/using/commerce-channels)
 
 ## v1.1.0
 
@@ -724,7 +730,7 @@ _31 Mars 2022_
 
 [!BADGE Pris en charge]{type=Informative tooltip="Pris en charge"} Adobe Commerce versions 2.4.0 et ultérieures
 
-![La nouvelle version de disponibilité générale](../assets/new.svg)<!-- Issue PAY-2127 -->—[!DNL Payment Services] est désormais [prise en charge par [!DNL Adobe Commerce] et [!DNL Magento Open Source] les versions 2.4.0 à 2.4.4](https://experienceleague.adobe.com/fr/docs/commerce-operations/release/product-availability).
+![La nouvelle version de disponibilité générale](../assets/new.svg)<!-- Issue PAY-2127 -->—[!DNL Payment Services] est désormais [prise en charge par [!DNL Adobe Commerce] et [!DNL Magento Open Source] les versions 2.4.0 à 2.4.4](https://experienceleague.adobe.com/en/docs/commerce-operations/release/product-availability).
 
 ![Nouveau](../assets/new.svg)<!-- Issue PAY-2682 --> L&#39;extension [!DNL Payment Services] pour [!DNL Adobe Commerce] et [!DNL Magento Open Source] est maintenant disponible pour les commerçants canadiens. Les commerçants peuvent afficher la configuration des paiements en [français](compatibility.md##standard-vs-advanced-payment-services-experience) ou [anglais](compatibility.md#standard-vs-advanced-payment-services-experience).
 
@@ -740,11 +746,11 @@ _31 Mars 2022_
 
 ![Problème résolu](../assets/fix.svg)<!-- Issue PAY-2742 --> Vous pouvez désormais activer et désactiver les modes de paiement disponibles, tels que Venmo, au niveau de la vue du magasin. Auparavant, vous pouviez uniquement configurer les modes de paiement par site web.
 
-![Problème résolu](../assets/fix.svg)<!-- Issue PAY-2277 --> Vous pouvez désormais activer ou désactiver de manière sélective les boutons de paiement PayPal[&#128279;](configure-admin.md#paypal-payment-buttons).
+![Problème résolu](../assets/fix.svg)<!-- Issue PAY-2277 --> Vous pouvez désormais activer ou désactiver de manière sélective les boutons de paiement PayPal](configure-admin.md#paypal-payment-buttons).[
 
 ![Problème résolu](../assets/fix.svg)<!-- Issue PAY-2561 --> Les produits précédemment supprimés n’apparaissent pas dans le panier sur la page _Vérifier la commande_.
 
-![Problème connu](../assets/bug.svg)<!-- Issue PAY-2842 --> Les transactions de carte de crédit de test [&#x200B; peuvent échouer avec PayPal](https://experienceleague.adobe.com/fr/docs/experience-cloud-kcs/kbarticles/ka-26825) lors du traitement des paiements dans un environnement sandbox.
+![Problème connu](../assets/bug.svg)<!-- Issue PAY-2842 --> Les transactions de carte de crédit de test [ peuvent échouer avec PayPal](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26825) lors du traitement des paiements dans un environnement sandbox.
 
 ## v1.0.0
 
@@ -768,8 +774,8 @@ _29 Novembre 2021_
 
 ![Nouveau](../assets/new.svg)<!-- Issue PAY-1443 --> Vous pouvez facilement [personnaliser l&#39;apparence](payments-options.md) des boutons de paiement PayPal et des champs de carte de crédit pour l&#39;extension [!DNL Payment Services].
 
-![Problème connu](../assets/bug.svg)<!-- Issue PAY-2473 --> L’utilisation de [clés de compositeur incorrectes](https://experienceleague.adobe.com/fr/docs/experience-cloud-kcs/kbarticles/ka-26826) lors de l’installation de l’extension empêche l’utilisateur de [s’authentifier](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/prerequisites/authentication-keys) avec la bonne `MAGEID`.
+![Problème connu](../assets/bug.svg)<!-- Issue PAY-2473 --> L’utilisation de [clés de compositeur incorrectes](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26826) lors de l’installation de l’extension empêche l’utilisateur de [s’authentifier](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/prerequisites/authentication-keys) avec la bonne `MAGEID`.
 
-![Problème connu](../assets/bug.svg)<!-- Issue PAY-2474 --> [!DNL Payment Services] rapports [&#x200B; ne se synchronisent peut-être pas immédiatement](https://experienceleague.adobe.com/fr/docs/experience-cloud-kcs/kbarticles/ka-26837).
+![Problème connu](../assets/bug.svg)<!-- Issue PAY-2474 --> [!DNL Payment Services] rapports [ ne se synchronisent peut-être pas immédiatement](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26837).
 
-![Problème connu](../assets/bug.svg)<!-- Issue PAY-2475 --> Votre [compte sandbox PayPal](https://experienceleague.adobe.com/fr/docs/experience-cloud-kcs/kbarticles/ka-26836) pour [!DNL Payment Services] ne peut pas être vérifié si vous créez ce compte lors de l’intégration.
+![Problème connu](../assets/bug.svg)<!-- Issue PAY-2475 --> Votre [compte sandbox PayPal](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26836) pour [!DNL Payment Services] ne peut pas être vérifié si vous créez ce compte lors de l’intégration.

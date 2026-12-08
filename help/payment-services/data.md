@@ -8,6 +8,12 @@ feature: Payments, Checkout, Data Import/Export, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -25,9 +31,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '167'
+source-wordcount: '166'
 ht-degree: 0%
 ---
 # Données disponibles
@@ -38,7 +44,7 @@ Certaines données sur les commandes et les paiements vous sont accessibles afin
 
 Vous pouvez réconcilier les rapports financiers Adobe Commerce avec votre système de planification des ressources de l&#39;entreprise (ERP) autre qu&#39;Adobe à l&#39;aide de l&#39;ID d&#39;incrément associé à une commande spécifique.
 
-Lorsque Payment Services envoie la commande Commerce à PayPal, l&#39;ID d&#39;incrément est inclus comme `custom_id` _et_ dans le `invoice_id` (qui contient également une chaîne aléatoire après le `increment_id`).
+Lorsque les services de paiement envoient la commande Commerce à PayPal, l’ID d’incrément est inclus en tant que `custom_id` _et_ dans le `invoice_id` (qui contient également une chaîne aléatoire après le `increment_id`).
 
 Les identifiants sont facilement accessibles dans les détails de l’activité du commerçant pour un paiement et dans le webhook PayPal.
 
@@ -97,5 +103,5 @@ Les `invoice_id` et `custom_id` sont affichés près du bas des détails de l’
 
 Consultez la documentation des API REST de PayPal pour plus d’informations :
 
-* [`purchase_unit`, où `custom_id` et `invoice_id` résident](https://developer.paypal.com/docs/api/orders/v2/#definition-purchase_unit)
-* [Afficher les détails de la commande](https://developer.paypal.com/docs/api/orders/v2/#orders_get)
+* [`purchase_unit`, dans lequel résident `custom_id` et `invoice_id`](https://developer.paypal.com/api/orders/v2/definitions/purchase_unit)
+* [Afficher les détails de la commande](https://developer.paypal.com/api/orders/v2/orders-get)

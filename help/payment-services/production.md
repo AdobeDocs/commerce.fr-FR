@@ -1,11 +1,17 @@
 ---
-title: Activer le [!DNL Payment Services] pour la production
-description: Terminez le processus d’intégration en activant les [!DNL Payment Services] pour la production.
+title: Activer [!DNL Payment Services] pour la production
+description: Terminez le processus d’intégration en activant [!DNL Payment Services] pour la production.
 exl-id: 3b1269e8-127b-47f8-9738-9722a5737c63
 feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -26,32 +32,32 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '1110'
 ht-degree: 0%
 ---
-# Activer le [!DNL Payment Services] pour la production
+# Activer [!DNL Payment Services] pour la production
 
-Vous pouvez mettre le service en production et terminer le [processus d’intégration](onboard.md), conformément aux étapes de cette rubrique, après avoir :
+Vous pouvez mettre le service en production et terminer le [processus d’intégration](onboard.md), en suivant les étapes de cette rubrique, après avoir :
 
 * [!BADGE PaaS uniquement]{type=Informative tooltip="S’applique uniquement à Adobe Commerce sur les projets cloud (infrastructure PaaS gérée par Adobe)."} [Installer](install.md) l’extension Payment Services
-* [!BADGE PaaS uniquement]{type=Informative tooltip="S’applique uniquement à Adobe Commerce sur les projets cloud (infrastructure PaaS gérée par Adobe)."} [&#x200B; Configurer et connecter](connect.md) votre instance
+* [!BADGE PaaS uniquement]{type=Informative tooltip="S’applique uniquement à Adobe Commerce sur les projets cloud (infrastructure PaaS gérée par Adobe)."} [Configurer et connecter](connect.md) votre instance
 * [Configurer](sandbox.md) et [tester](test-validate.md) votre sandbox
 
 ## Définir [!DNL Payment Services] comme mode de paiement
 
-Après avoir [configuré vos services Commerce](connect.md#configure-commerce-services) et activé [test de sandbox](sandbox.md#sandbox-onboarding) ou [paiements en direct](#enable-live-payments), vous devez définir [!DNL Payment Services] comme mode de paiement.
+Après avoir [configuré vos services Commerce](connect.md#configure-commerce-services) et activé les [tests de sandbox](sandbox.md#sandbox-onboarding) ou [paiements en direct](#enable-live-payments), vous devez définir [!DNL Payment Services] comme mode de paiement.
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
 1. Cliquez sur **[!UICONTROL Enable Payment Services]**.
 
-   Cette option est visible si vous n’avez pas encore configuré [!DNL Payment Services] comme mode de paiement pour un ou plusieurs de vos sites web.
+   Cette option est visible si vous n&#39;avez pas encore configuré [!DNL Payment Services] comme mode de paiement pour un ou plusieurs de vos sites Web.
 
-   Vous accédez à la zone des paramètres de la vue d’accueil avec les options appropriées développées (**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_), où vous pouvez activer les options [!DNL Payment Services] comme [mode de paiement](https://experienceleague.adobe.com/fr/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"}.
+   Vous accédez à la zone des paramètres de la vue d’accueil avec les options appropriées développées (**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_), où vous pouvez activer les options [!DNL Payment Services] comme [mode de paiement](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"}.
 
-1. Dans _[!UICONTROL General Configuration]_, définissez **[!UICONTROL Enable]**&#x200B;sur `Yes`.
-1. Définissez **[!UICONTROL Payment Action]**, pour les _[!UICONTROL Credit Card Fields]_&#x200B;et les&#x200B;_[!UICONTROL PayPal payment buttons]_, sur l’une des options suivantes :
+1. Dans _[!UICONTROL General Configuration]_, définissez **[!UICONTROL Enable]**sur `Yes`.
+1. Définissez **[!UICONTROL Payment Action]**, pour _[!UICONTROL Credit Card Fields]_et_[!UICONTROL PayPal payment buttons]_, sur l’une des valeurs suivantes :
 
    | Paramètre | Description |
    |---|---|
@@ -62,32 +68,32 @@ Après avoir [configuré vos services Commerce](connect.md#configure-commerce-se
    >
    >[!DNL Payment Services] prend en charge les captures partielles. Un commerçant peut capturer partiellement (facturer) des parties d’une commande. Par exemple, vous pouvez capturer chaque élément individuellement ou un élément maintenant et le reste plus tard.
 
-   Les commerçants éligibles disposant d&#39;un contrat de surcapture PayPal peuvent également activer la [surcapture](over-capture.md) dans la [!DNL Payment Services] 2.17.0 ou une version ultérieure. La surcapture nécessite de définir **[!UICONTROL Payment Action]** sur `Authorize`, la capture étant effectuée ultérieurement lors de la facturation.
+   Les commerçants éligibles avec un contrat de surcapture PayPal peuvent également activer la [surcapture](over-capture.md) dans [!DNL Payment Services] version 2.17.0 ou ultérieure. La surcapture nécessite de définir **[!UICONTROL Payment Action]** sur `Authorize`, la capture étant effectuée ultérieurement lors de la facturation.
 
 1. Cliquez sur **[!UICONTROL Save]**.
 1. Cliquez sur **[!UICONTROL Go to Payment Services]** pour être redirigé vers la page d’accueil [!DNL Payment Services].
-1. [Videz votre cache](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/cache-management).
+1. [Videz votre cache](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management).
 
    L’effacement doit être effectué après chaque modification de la configuration.
 
-Voir [Configurer [!DNL Payment Services]](configure-admin.md) pour plus d’informations sur la configuration des champs de carte de crédit et des boutons de paiement PayPal.
+Consultez [Configurer [!DNL Payment Services]](configure-admin.md) pour plus d&#39;informations sur la configuration des champs de carte de crédit et des boutons de paiement PayPal.
 
 ## Intégration complète des commerçants
 
 Pour permettre à vos magasins de mettre en ligne les services de paiement, l’étape suivante consiste à terminer l’intégration en direct.
 
-Les services de paiement offrent des options de paiement [**avancées** (entièrement prises en charge) et **standard** (paiement express)](../payment-services/payments-options.md#standard-vs-advanced-payments-experience) ainsi que des flux d’intégration, en fonction du pays dans lequel vous opérez et de votre expérience de paiement préférée.
+Payment Services propose des options de paiement [**avancées** (entièrement prises en charge) et **standard** (paiement express)](../payment-services/payments-options.md#standard-vs-advanced-payments-experience) et des flux d’intégration, selon le pays dans lequel vous opérez et votre expérience de paiement préférée.
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
 1. Cliquez sur **[!UICONTROL Live onboarding]**.
 
    Cette option est visible si vous n’avez pas encore terminé l’intégration en direct pour [!DNL Payment Services].
 
-1. Dans la boîte de dialogue modale _Sélectionnez votre pays_, sélectionnez le pays à partir duquel vous effectuez vos opérations.
+1. Dans la fenêtre modale _Select de votre pays_, sélectionnez le pays à partir duquel vous effectuez vos opérations.
 
-   Payment Services offre actuellement un support complet pour toutes les options de paiement dans [cinq pays](compatibility.md#compatibility.md#standard-vs-advanced-payment-services-experience). Les services de paiement offrent des fonctionnalités de paiement express (un sous-ensemble d’options de paiement) pour tous les autres pays représentés sur la liste des pays.
+   Payment Services prend actuellement en charge toutes les options de paiement dans [cinq pays](compatibility.md#compatibility.md#standard-vs-advanced-payment-services-experience). Les services de paiement offrent des fonctionnalités de paiement express (un sous-ensemble d’options de paiement) pour tous les autres pays représentés sur la liste des pays.
 
-   Le pays que vous choisissez dans la liste détermine les options de paiement et le flux d’intégration, [avancé](#advanced-onboarding) (entièrement pris en charge) ou [standard](#standard-onboarding) (paiement express), qui vous sont disponibles.
+   Le pays que vous choisissez dans la liste déterminera les options de paiement et le flux d&#39;intégration—[Avancé](#advanced-onboarding) (entièrement pris en charge) ou [Standard](#standard-onboarding) (Paiement express)—disponibles pour vous.
 
 >[!TIP]
 >
@@ -95,20 +101,20 @@ Les services de paiement offrent des options de paiement [**avancées** (entièr
 
 ### Intégration avancée
 
-Ce flux d’intégration est disponible pour les commerçants dans [pays entièrement pris en charge](compatibility.md#accepted-credit-cards-and-currencies).
+Ce flux d’intégration est disponible pour les commerçants dans [les pays entièrement pris en charge](compatibility.md#accepted-credit-cards-and-currencies).
 
 Une fois le pays sélectionné :
 
 1. Dans la boîte de dialogue modale qui s’affiche, sélectionnez **Avancé**.
 
-   Pour l’option **Standard**, passez au [Flux d’intégration standard](#standard-onboarding).
+   Pour l’option **Standard**, passez au [flux d’intégration standard](#standard-onboarding).
 
-1. Cliquez sur **Continuer**.
-1. Continuez avec le flux PayPal pour l’intégration avancée entièrement prise en charge, en utilisant les informations d’identification de votre compte PayPal (et non celles de votre compte sandbox) _ou_ inscrivez-vous à un nouveau compte PayPal.
+1. Cliquez Sur **Continuer**.
+1. Poursuivez avec le flux PayPal pour l’intégration avancée entièrement prise en charge, en utilisant les informations d’identification de votre compte PayPal (et non celles de votre compte Sandbox) _ou_ en vous inscrivant à un nouveau compte PayPal.
 
 >[!IMPORTANT]
 >
->**Intégration avancée** nécessite que les commerçants [demandent des droits de paiement](#request-payments-entitlement-from-adobe) pour activer l’intégration en direct.
+>**L’intégration avancée** nécessite que les commerçants [demandent des droits de paiement](#request-payments-entitlement-from-adobe) pour activer l’intégration en direct.
 
 ### Intégration standard
 
@@ -116,8 +122,8 @@ Ce flux d’intégration standard est disponible pour les commerçants dans les 
 
 Une fois le pays sélectionné :
 
-1. Dans la fenêtre modale _Accord de services de paiement_ qui s’affiche, cliquez sur le lien **Accord de services de paiement** pour afficher l’accord de services de paiement Adobe Commerce.
-1. Dans la fenêtre modale _Accord de services de paiement_, cliquez sur **J’accepte**.
+1. Dans la fenêtre modale _Contrat de services de paiement_ qui s’affiche, cliquez sur le lien **Contrat de services de paiement** pour afficher le contrat de services de paiement Adobe Commerce.
+1. Dans la fenêtre modale _Contrat de services de paiement_, cliquez sur **J&#39;accepte**.
 1. Continuez avec le flux PayPal pour l&#39;intégration du paiement express, en utilisant les informations d&#39;identification de votre compte PayPal (et non celles de votre compte Sandbox) ou inscrivez-vous à un nouveau compte PayPal.
 
 >[!IMPORTANT]
@@ -128,7 +134,7 @@ Une fois le pays sélectionné :
 
 1. Dans la barre latérale d’administration, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**
 
-   Le bouton _[!UICONTROL Live onboarding]_&#x200B;n’est plus visible et une zone de texte « [!UICONTROL Live payments pending] » s’affiche.
+   Le bouton _[!UICONTROL Live onboarding]_n’est plus visible et une zone de texte « [!UICONTROL Live payments pending] » s’affiche.
 
    Dans cette zone de texte, vous pouvez également être invité à confirmer votre adresse e-mail auprès de PayPal pour terminer l&#39;intégration.
 
@@ -144,31 +150,31 @@ Une fois le pays sélectionné :
 
 ## Demander des droits de paiement à Adobe
 
-Pour activer vos magasins, demandez les droits de paiement à Adobe (pour [Intégration avancée uniquement](#advanced-onboarding)) :
+Pour activer vos magasins, demandez des droits de paiement à Adobe (pour l’[intégration avancée uniquement](#advanced-onboarding)) :
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
-1. Cliquez sur **[!UICONTROL Get Live Payments]** dans la page d’accueil [!DNL Payment Services].
+1. Cliquez sur **[!UICONTROL Get Live Payments]** dans votre page d’accueil [!DNL Payment Services].
 
-   ![Droits de demande](assets/request-entitlements.png){width="500" zoomable="yes"}
+   ![Droits de requête](assets/request-entitlements.png){width="500" zoomable="yes"}
 
 1. Remplissez le formulaire.
 1. Un membre de l&#39;équipe des ventes vous contactera.
 
-Vous pouvez également demander des droits de paiement à Adobe à l’adresse [business.adobe.com](https://business.adobe.com/fr/resources/payment-services.html).
+Vous pouvez également demander des droits de paiement à Adobe à l’adresse [business.adobe.com](https://business.adobe.com/resources/payment-services.html).
 
 >[!IMPORTANT]
 >
->L’**intégration en direct** n’est pas accessible tant que les droits aux paiements n’ont pas été approuvés.
+>**L’intégration en direct** n’est pas accessible tant que les droits aux paiements n’ont pas été approuvés.
 
 ## Configurer le niveau de tarification
 
-Obtenez votre [!DNL Payment Services] _Identifiant marchand_ :
+Obtenez votre [!DNL Payment Services] _ID de commerçant_ :
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
-1. Dans la vue d’accueil, cliquez sur **[!UICONTROL Settings]**. Voir [Accueil](payments-home.md) pour plus d’informations.
-1. Sélectionnez l’_ID de commerçant_ requis et envoyez-le à votre représentant commercial, qui configurera le niveau tarifaire correct.
+1. Dans la vue Accueil, cliquez sur **[!UICONTROL Settings]**. Voir [Accueil](payments-home.md) pour plus d’informations.
+1. Select l’_ID de commerçant_ requis et envoyez-le à votre représentant commercial, qui configurera le niveau tarifaire correct.
 
-Voir [Traitement de niveau 2 et de niveau 3](levels-card-payment-transactions.md) pour plus d&#39;informations sur les opérations de paiement.
+Voir [Traitement de niveau 2 et de niveau 3](levels-card-payment-transactions.md) pour plus d&#39;informations sur les transactions de paiement.
 
 ## Activer les paiements dynamiques
 
@@ -177,25 +183,25 @@ Un _ID de commerçant de production_ est généré automatiquement et renseigné
 Activer les paiements dynamiques :
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
-1. Sur l’Accueil, cliquez sur **[!UICONTROL Settings]** en haut à droite de la page. Voir [Accueil](payments-home.md) pour plus d’informations.
-1. Dans la section _[!UICONTROL General Configuration]_, définissez **[!UICONTROL Payment mode]**&#x200B;sur `Production`.
+1. Sur l&#39;Accueil, cliquez sur **[!UICONTROL Settings]** en haut à droite de la page. Voir [Accueil](payments-home.md) pour plus d’informations.
+1. Dans la section _[!UICONTROL General Configuration]_, définissez **[!UICONTROL Payment mode]**sur `Production`.
 1. Cliquez sur **[!UICONTROL Save]**.
-1. [Videz votre cache](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/tools/cache-management){target="_blank"}.
+1. [Videz votre cache](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management){target="_blank"}.
 
    >[!IMPORTANT]
    >
    >Si vous ne videz pas votre cache, les clients ne pourront pas voir les options de paiement PayPal lors du passage en caisse.
 
-Si vous revenez à [!DNL Payment Services] page d’accueil, le message Mode de paiement Sandbox n’apparaît plus, car vous traitez désormais des paiements dynamiques.
+Si vous revenez à l’Accueil [!DNL Payment Services], le message Mode de paiement Sandbox n’apparaît plus, car vous traitez désormais des paiements en direct.
 
-Voir [Configurer dans Admin](configure-admin.md) pour connaître les options de configuration héritées.
+Voir [Configurer dans l’administration](configure-admin.md) pour les options de configuration héritées.
 
 >[!IMPORTANT]
 >
->Si vous révoquez votre consentement à [!DNL Payment Services] pour le traitement de vos paiements (dans les paramètres de votre compte PayPal), les commandes dans votre boutique ne peuvent pas être traitées par [!DNL Payment Services]. Si vous souhaitez réactiver le traitement des paiements, vous devez terminer à nouveau l’intégration. Sur votre page d’accueil des services de paiement, une alerte concernant le consentement révoqué s’affiche.
+>Si vous révoquez le consentement à [!DNL Payment Services] pour le traitement de vos paiements (dans les paramètres de votre compte PayPal), les commandes dans votre boutique ne peuvent pas être traitées par [!DNL Payment Services]. Si vous souhaitez réactiver le traitement des paiements, vous devez terminer à nouveau l’intégration. Sur votre page d’accueil des services de paiement, une alerte concernant le consentement révoqué s’affiche.
 
 ## Test en production
 
 Il est vivement recommandé de tester Paiements en production, avec des cartes de crédit et des banques réelles, avant de présenter cette fonctionnalité aux acheteurs.
 
-Voir [Tester et valider](test-validate.md) pour plus d’informations.
+Voir [Test et validation](test-validate.md) pour plus d’informations.

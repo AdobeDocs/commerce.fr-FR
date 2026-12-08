@@ -8,6 +8,12 @@ feature: Payments, Checkout, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -23,14 +29,14 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '1356'
 ht-degree: 0%
 ---
 # Rapport des paiements
 
-[!DNL Payment Services] for [!DNL Adobe Commerce] and [!DNL Magento Open Source] vous offre des rapports complets afin que vous puissiez obtenir une vue claire des transactions, des commandes et des paiements de votre magasin.
+[!DNL Payment Services] pour [!DNL Adobe Commerce] et [!DNL Magento Open Source] vous offre des rapports complets afin que vous puissiez obtenir une vue claire des transactions, des commandes et des paiements de votre boutique.
 
 >[!NOTE]
 >
@@ -38,8 +44,8 @@ ht-degree: 0%
 
 Il existe deux vues de rapports Paiements disponibles pour vous permettre d’afficher des informations détaillées sur tous vos paiements :
 
-* **[Vue de visualisation des données des paiements](#payouts-data-visualization-view)** : graphique disponible sur l’Accueil des services de paiement qui est une représentation visuelle des montants agrégés par jour à partir de la vue Rapport des paiements
-* **[vue Rapport des paiements](#payouts-report-view)** : rapport disponible dans Paiements qui affiche des informations détaillées sur les paiements pour toutes les transactions
+* **[Vue de visualisation des données des paiements](#payouts-data-visualization-view)**—Graphique disponible sur la page d&#39;accueil des services de paiement qui est une représentation visuelle des montants agrégés par jour à partir de la vue Rapport des paiements
+* **[Affichage du rapport des paiements](#payouts-report-view)** : rapport disponible dans Paiements qui affiche des informations détaillées sur les paiements pour toutes les transactions
 
 Les vues Paiements affichent des informations complètes sur les paiements en un coup d&#39;œil, ce qui vous permet d&#39;obtenir une transparence totale quant au montant des paiements, au volume traité et à la création de rapports détaillés sur le niveau des transactions pour le rapprochement financier.
 
@@ -47,17 +53,17 @@ Vous pouvez [télécharger les transactions de paiement](#download-transactions)
 
 >[!NOTE]
 >
->Les rapports de paiements affichent uniquement les commandes capturées (l’action de paiement est définie sur [`Authorize and Capture`](production.md#set-payment-services-as-payment-method)) ou [marquées comme `Invoiced`](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice).
+>Les rapports de paiements affichent uniquement les commandes capturées (l’action de paiement est définie sur [`Authorize and Capture`](production.md#set-payment-services-as-payment-method)), ou [marquées comme `Invoiced`](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice).
 
 ## Vue de visualisation des données des paiements
 
-La vue de visualisation des données des paiements est disponible dans la page d’accueil des services de paiement. Il s’agit d’une représentation visuelle des montants agrégés par jour à partir du tableau détaillé [vue du rapport des paiements](#payouts-report-view).
+La vue de visualisation des données des paiements est disponible dans la page d’accueil des services de paiement. Il s’agit d’une représentation visuelle des montants agrégés par jour à partir de la vue de rapport des [paiements détaillée](#payouts-report-view) dans le tableau.
 
 Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** pour afficher le graphique de visualisation des données des crédits par rapport aux débits et les moyennes glissantes au fil du temps.
 
 ![Visualisation des données de disposition dans l’administration](assets/payouts-report.png){width="800" zoomable="yes"}
 
-Cliquez sur **[!UICONTROL View Report]** pour accéder au tableau détaillé [vue du rapport des paiements](#payouts-report-view).
+Cliquez sur **[!UICONTROL View Report]** pour accéder à la vue tabulaire détaillée [Rapport des paiements](#payouts-report-view).
 
 ### Personnaliser la période des transactions
 
@@ -66,7 +72,7 @@ Par défaut, 30 jours de transactions s’affichent.
 Dans la vue de visualisation des données des paiements, vous pouvez personnaliser la période des transactions de paiement que vous souhaitez afficher en sélectionnant une période :
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**. La vue de visualisation des données des paiements est visible dans la section Paiements .
-1. Cliquez sur le filtre du sélecteur de **[!UICONTROL Range]**.
+1. Cliquez sur le filtre du sélecteur **[!UICONTROL Range]**.
 1. Sélectionnez la période applicable : 30 jours, 15 jours ou 7 jours.
 1. Affichez les informations sur les transactions pour les dates spécifiées.
 
@@ -89,7 +95,7 @@ La vue de visualisation des données des paiements comprend les informations sui
 
 La vue Rapport des paiements est disponible dans la vue Paiements des Services de paiement. Il comprend toutes les informations disponibles sur les paiements pour vos magasins.
 
-Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**&#x200B;pour afficher la vue détaillée du rapport tabulaire des paiements.
+Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**pour afficher la vue détaillée du rapport tabulaire des paiements.
 
 ![Transactions de paiement dans l’administrateur](assets/payouts-report-new.png){width="800" zoomable="yes"}
 
@@ -101,15 +107,15 @@ Vous pouvez [télécharger les transactions de paiement](#download-transactions)
 
 >[!NOTE]
 >
->Les données affichées dans ce tableau sont triées par défaut par ordre décroissant (`DESC`) à l’aide de la `TRANS DATE` . La `TRANS DATE` correspond à la date et à l&#39;heure auxquelles la transaction a été initiée.
+>Par défaut, les données affichées dans ce tableau sont triées par ordre décroissant (`DESC`) à l’aide de l’attribut `TRANS DATE`. `TRANS DATE` est la date et l&#39;heure auxquelles la transaction a été initiée.
 
-### Sélectionner la source de données
+### Source de données Select
 
-Dans la vue Rapport des paiements, vous pouvez sélectionner la source de données (**[!UICONTROL Live]** ou **[!UICONTROL Sandbox]**) pour laquelle vous souhaitez afficher les résultats du rapport.
+Dans la vue Rapport des paiements, vous pouvez sélectionner la source de données—**[!UICONTROL Live]** ou **[!UICONTROL Sandbox]**—pour laquelle vous souhaitez afficher les résultats du rapport.
 
 ![Sélection des sources de données](assets/datasource.png){width="300" zoomable="yes"}
 
-Si _[!UICONTROL Live]_&#x200B;est la source de données sélectionnée, vous pouvez afficher les informations de rapport pour les magasins en mode de production. Si&#x200B;_[!UICONTROL Sandbox]_ est la source de données sélectionnée, vous pouvez afficher les informations de rapport stockées en mode sandbox.
+Si _[!UICONTROL Live]_est la source de données sélectionnée, vous pouvez afficher des informations de rapport pour les magasins en mode de production. Si_[!UICONTROL Sandbox]_ est la source de données sélectionnée, vous pouvez afficher les magasins d’informations de rapport en mode sandbox.
 
 Les sélections de sources de données fonctionnent comme suit :
 
@@ -130,7 +136,7 @@ Par défaut, 30 jours de transactions s’affichent.
 
 Le nombre de lignes renvoyées dans une recherche, ou affichées dans les 30 jours de transactions par défaut, s&#39;affiche au-dessus de la grille de la vue Paiements à côté du filtre du calendrier des dates de transaction.
 
-Faites défiler l&#39;écran vers la gauche et la droite pour afficher les [informations pour chaque transaction de paiement](#column-descriptions) dans l&#39;état quotidien, y compris la date de transaction, l&#39;ID référence, le numéro de facture et les détails du mode de paiement.
+Faites défiler l&#39;écran vers la gauche et la droite pour afficher les [informations de chaque transaction de paiement](#column-descriptions) dans le rapport quotidien, y compris la date de transaction, l&#39;ID de référence, le numéro de facture et les détails du mode de paiement.
 
 #### Personnaliser la période des transactions
 
@@ -146,7 +152,7 @@ Dans la vue Rapport des paiements, vous pouvez personnaliser le délai des trans
 Par défaut, la vue Rapport des paiements affiche la plupart des colonnes d’informations disponibles. Vous pouvez toutefois personnaliser les colonnes affichées dans le rapport.
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**.
-1. Cliquez sur l’icône _Paramètres de colonne_ (![icône des paramètres de colonne](assets/column-settings.png){width="20" zoomable="yes"}).
+1. Cliquez sur l’icône _Paramètres de colonne_ (![icône Paramètres de colonne](assets/column-settings.png){width="20" zoomable="yes"}).
 1. Pour personnaliser les colonnes du rapport, cochez ou décochez les colonnes de la liste.
 
    La vue Rapport des paiements affiche immédiatement toutes les modifications que vous avez effectuées dans le menu Paramètres des colonnes. Les préférences de colonne sont enregistrées et restent actives si vous quittez la vue du rapport.
@@ -157,7 +163,7 @@ Vous pouvez télécharger un fichier .csv contenant toutes les transactions visi
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Payouts]_>**[!UICONTROL View Report]**.
 1. [Personnaliser la période pour vos transactions](#customize-transactions-timeframe).
-1. Cliquez sur l’icône _Télécharger_ ( ![icône Télécharger](assets/icon-download.png){width="20" zoomable="yes"} ).
+1. Cliquez sur l’icône _Télécharger_ ( ![Icône Télécharger](assets/icon-download.png){width="20" zoomable="yes"} ).
 
 Vos paiements sont téléchargés au format .csv.
 
@@ -170,31 +176,31 @@ Les rapports de paiement contiennent les informations suivantes.
 | [!UICONTROL Provider] | Prestataire de paiement |
 | [!UICONTROL Provider trans] | ID de transaction |
 | [!UICONTROL Trans date] | Date et heure auxquelles la transaction a été initiée |
-| [!UICONTROL Type] | Type de transaction : *[!UICONTROL PAYMENT]*, *[!UICONTROL BONUS]*, *[!UICONTROL CHARGEBACK]*, *[!UICONTROL CORRECTION]*, *[!UICONTROL CURRENCY_CONVERSATION]*, *[!UICONTROL DEPOSIT]*, *[!UICONTROL DISBURSEMENT]*, *[!UICONTROL DISPUTE]*, *[!UICONTROL FEES]*, *[!UICONTROL HOLD]*, *[!UICONTROL HOLD_RELEASE]*, *[!UICONTROL INCENTIVES]*, *[!UICONTROL OTHERS]*, *[!UICONTROL RECOUP]*, *[!UICONTROL REFUND]*, *[!UICONTROL REVERSAL]*, *[!UICONTROL WITHDRAWAL]*, <br>,, <br>Voir [Types de transaction](#transaction-types) pour plus d’informations. |
-| [!UICONTROL Status] | Statut actuel de la transaction : *[!UICONTROL SUCCESS]*, *[!UICONTROL DENIED]*, *[!UICONTROL PENDING]* |
-| [!UICONTROL Code] | Code transaction qui indique soit Crédit (*CR*) soit Débit (*DR*) |
+| [!UICONTROL Type] | Type de transaction—*[!UICONTROL PAYMENT]*, *[!UICONTROL BONUS]*, *[!UICONTROL CHARGEBACK]*, *[!UICONTROL CORRECTION]*, *[!UICONTROL CURRENCY_CONVERSATION]*, *[!UICONTROL DEPOSIT]*, *[!UICONTROL DISBURSEMENT]*, *[!UICONTROL DISPUTE]*, *[!UICONTROL FEES]*, *[!UICONTROL HOLD]*, *[!UICONTROL HOLD_RELEASE]*, *[!UICONTROL INCENTIVES]*, *[!UICONTROL OTHERS]*, *[!UICONTROL RECOUP]*, *[!UICONTROL REFUND]*, *[!UICONTROL REVERSAL]*, *[!UICONTROL WITHDRAWAL]* <br> <br>Voir [Types de transaction](#transaction-types) pour plus d&#39;informations. |
+| [!UICONTROL Status] | Statut actuel de la transaction—*[!UICONTROL SUCCESS]*, *[!UICONTROL DENIED]*, *[!UICONTROL PENDING]* |
+| [!UICONTROL Code] | Code de transaction qui indique soit Crédit (*CR*) soit Débit (*DR*) |
 | [!UICONTROL Reference ID] | ID de transaction d&#39;origine auquel cet événement est associé |
 | [!UICONTROL Invoice] | Identifiant de la facture (un par commande) de la transaction |
-| [!UICONTROL Commerce order] | ID de commande Commerce <br> <br>Pour afficher les [informations de commande](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/order-management/orders/orders) associées, cliquez sur l’ID. |
+| [!UICONTROL Commerce order] | ID de commande Commerce <br> <br>Pour afficher les [informations de commande](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders) associées, cliquez sur l’ID. |
 | [!UICONTROL Commerce trans] | ID de transaction Commerce |
-| [!UICONTROL Pay method] | Type de carte de crédit (*[!UICONTROL BANK]*, *[!UICONTROL PAYPAL]*, *[!UICONTROL CREDIT_CARD]*) et fournisseur de carte associé (tel que *Visa* ou *MasterCard*) |
+| [!UICONTROL Pay method] | Type de carte de crédit—*[!UICONTROL BANK]*, *[!UICONTROL PAYPAL]*, *[!UICONTROL CREDIT_CARD]*—et fournisseur de carte associé (tel que *Visa* ou *MasterCard*) |
 | [!UICONTROL TRANS AMT] | Montant de la transaction |
 | [!UICONTROL CUR] | Unité monétaire du montant de la transaction |
 | [!UICONTROL PENDING] | Montant à décaisser |
 | [!UICONTROL CUR] | Unité monétaire du montant en attente |
-| [!UICONTROL SELLER AMT] | Montant des fonds transférés à ou depuis un <br> client <br>Les fonds qui sortent du compte vendeur affichent un tiret (-) préfixe. |
+| [!UICONTROL SELLER AMT] | Montant des fonds transférés à ou depuis un client <br> <br>Les fonds qui sortent du compte vendeur affichent un préfixe tiret (-). |
 | [!UICONTROL CUR] | Unité monétaire du montant vendeur |
 | [!UICONTROL PARTNER FEE] | Frais de partenaire associés à la transaction <br> <br>Les fonds qui sortent du compte de frais du partenaire affichent un préfixe tiret (-). |
 | [!UICONTROL CUR] | Unité monétaire pour les frais de partenaire |
-| [!UICONTROL PROV FEES] | Frais associés au <br> de transaction <br>Les fonds qui sortent du compte de frais du fournisseur affichent un préfixe tiret (-). |
+| [!UICONTROL PROV FEES] | Frais associés à la transaction <br> <br>Les fonds qui sortent du compte de frais du fournisseur affichent un préfixe tiret (-). |
 | [!UICONTROL CUR] | Unité monétaire pour les frais du fournisseur |
 | [!UICONTROL FEE %] | Pourcentage du montant de la transaction facturé en tant que frais |
 | [!UICONTROL FIXED FEE] | Montant fixe des frais du prestataire |
-| [!UICONTROL CHBK FEE] | Frais de refacturation associés au <br> de transaction <br>Un préfixe tiret (-) indique que les frais de refacturation ont été inversés. |
+| [!UICONTROL CHBK FEE] | Frais de refacturation associés à la transaction <br> <br>Un préfixe tiret (-) indique que les frais de refacturation ont été inversés. |
 | [!UICONTROL CUR] | Unité monétaire des frais de rétrofacturation |
-| [!UICONTROL HOLD AMT] | Montant mis en attente ou libéré des <br> en attente <br>Un préfixe tiret (-) indique que des fonds bloqués sont libérés. |
+| [!UICONTROL HOLD AMT] | Montant mis en attente ou débloqué <br> <br>Un préfixe tiret (-) indique que des fonds bloqués sont libérés. |
 | [!UICONTROL CUR] | Unité monétaire du montant du blocage |
-| [!UICONTROL RECOUP AMT] | Montant récupéré à partir du compte de récupération <br> <br>Les fonds qui sortent du compte de récupération affichent un préfixe tiret (-). |
+| [!UICONTROL RECOUP AMT] | Montant récupéré du compte de récupération <br> <br>Les fonds qui sortent du compte de récupération affichent un préfixe tiret (-). |
 | [!UICONTROL CUR] | Unité monétaire du montant de la récupération |
 
 ### Types de transactions
