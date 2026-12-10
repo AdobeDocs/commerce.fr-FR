@@ -40,8 +40,8 @@ En ce qui concerne la recherche de site, Adobe Commerce vous propose des options
 ## Général
 
 - L&#39;adaptateur de recherche est [obsolète](release-notes.md#live-search-400) depuis le [!DNL Live Search] 4.0.0. Le widget de page de liste de produits (PLP) est la solution prise en charge pour toutes les implémentations [!DNL Live Search] à l’avenir. La carte de recherche ne reçoit que les mises à jour liées à la sécurité. Consultez le [guide de migration](migrate-to-plp.md) pour plus d’informations sur la migration vers le widget PLP.
-- Le module [Recherche avancée](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/catalog/search/search) est désactivé lorsque [!DNL Live Search] est installé et que le lien Recherche avancée du pied de page du storefront est supprimé.
-- [La tarification de niveau](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/products/pricing/product-price-tier) n&#39;est pas prise en charge dans le champ [!DNL Live Search] et le widget de page de liste de produits.
+- Le module [Recherche avancée](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/catalog/search/search) est désactivé lorsque [!DNL Live Search] est installé et que le lien Recherche avancée du pied de page du storefront est supprimé.
+- [La tarification de niveau](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/products/pricing/product-price-tier) n&#39;est pas prise en charge dans le champ [!DNL Live Search] et le widget de page de liste de produits.
 - Les prix des produits incluent la taxe sur la valeur ajoutée (TVA), mais [!DNL Live Search] ne peut pas afficher la TVA comme une valeur distincte.
 - La recherche de contenu (pages et blocs CMS) n’est pas prise en charge.
 - Le nombre maximal de résultats pouvant être paginés est de 10 000. Pour vous assurer que les acheteurs n’ont pas à utiliser une pagination profonde lorsqu’une catégorie ou un résultat de recherche inclut un grand nombre de produits, fournissez des moyens significatifs de filtrer les produits.
@@ -52,7 +52,7 @@ En ce qui concerne la recherche de site, Adobe Commerce vous propose des options
 - Vous pouvez filtrer les résultats à l’aide des conditions « commence par » ou « contient » avec certaines limitations, comme décrit dans la [documentation pour les développeurs](https://developer.adobe.com/commerce/webapi/graphql/schema/live-search/queries/product-search#limitations).
 - Vous ne pouvez effectuer le suivi des mesures de performances que l’année dernière.
 - Si une requête de recherche contient plusieurs mots, l’espace vide entre les mots les traite comme des termes de recherche distincts. Utilisez [synonymes](./synonyms.md) si vous souhaitez tenir compte des requêtes de recherche à plusieurs mots.
-- [!DNL Live Search] ne prend pas en charge les [redirections de termes de recherche](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/catalog/search/search-terms) en mode natif. Implémentez des redirections à l’aide de Fastly ou d’une autre configuration personnalisée.
+- [!DNL Live Search] ne prend pas en charge les [redirections de termes de recherche](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/catalog/search/search-terms) en mode natif. Implémentez des redirections à l’aide de Fastly ou d’une autre configuration personnalisée.
 
 ## Indexation
 
@@ -66,8 +66,8 @@ En ce qui concerne la recherche de site, Adobe Commerce vous propose des options
 
 ## Facettes
 
-- Par défaut, vous pouvez configurer jusqu’à 100 attributs filtrables en tant que facettes. Les commerçants éligibles peuvent demander une augmentation jusqu&#39;à un maximum de 500 facettes par le biais de [l&#39;assistance Adobe](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"} ; l&#39;approbation est soumise à une évaluation de l&#39;éligibilité et des performances.
-- Dans une facette, 100 intervalles au maximum peuvent être renvoyés. Si vous devez renvoyer plus de 100 compartiments, [créez un ticket d’assistance](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) afin qu’Adobe puisse analyser l’impact sur les performances et déterminer s’il est possible d’augmenter cette limite pour votre environnement.
+- Par défaut, vous pouvez configurer jusqu’à 100 attributs filtrables en tant que facettes. Les commerçants éligibles peuvent demander une augmentation jusqu&#39;à un maximum de 500 facettes par le biais de [l&#39;assistance Adobe](https://experienceleague.adobe.com/fr/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"} ; l&#39;approbation est soumise à une évaluation de l&#39;éligibilité et des performances.
+- Dans une facette, 100 intervalles au maximum peuvent être renvoyés. Si vous devez renvoyer plus de 100 compartiments, [créez un ticket d’assistance](https://experienceleague.adobe.com/fr/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) afin qu’Adobe puisse analyser l’impact sur les performances et déterminer s’il est possible d’augmenter cette limite pour votre environnement.
 - Les facettes dynamiques peuvent entraîner des problèmes de performances dans les index volumineux et les index de haute ordinalité. Si vous avez créé des facettes dynamiques et que vous constatez une dégradation des performances ou que la page ne se charge pas avec des erreurs de délai d’expiration, essayez de remplacer vos facettes par épinglées afin de déterminer si cela résout votre problème de performances.
 - L&#39;état des stocks (`quantity_and_stock_status`) n&#39;est pas pris en charge en tant que facette. Sur [!DNL Adobe Commerce] dans l’infrastructure cloud et sur site, vous pouvez définir [!UICONTROL Display Out of Stock Products] = [!UICONTROL No] dans l’administrateur pour filtrer les produits en rupture de stock. Cette fonctionnalité est prise en charge de manière native dans le module [Widget PLP](plp-styling.md). Le paramètre n’est pas disponible dans l’administration [!DNL Adobe Commerce as a Cloud Service]. Utilisez donc un filtre API `inStock` à la place. Pour plus d&#39;informations, consultez [Gestion des produits en rupture de stock](manage-out-of-stock-products.md).
 - Les attributs de type date ne sont pas pris en charge sous la forme d’une facette.
@@ -107,12 +107,12 @@ En ce qui concerne la recherche de site, Adobe Commerce vous propose des options
 ## Autorisations B2B et de catégorie
 
 - Les produits ne s’affichent pas s’ils ne sont pas ajoutés à un catalogue partagé par défaut.
-- Pour restreindre les groupes de clients à l’aide d’autorisations de [catégorie](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/categories/category-permissions) :
+- Pour restreindre les groupes de clients à l’aide d’autorisations de [catégorie](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/categories/category-permissions) :
   - Les produits doivent être affectés à la catégorie racine. (**Remarque :** Vous pouvez supprimer cette limitation en mettant à jour l&#39;extension d&#39;exportation de données SaaS vers la version 103.4.0+. Voir [Gérer l’extension d’exportation des données](../data-export/manage-extension.md).
   - Le groupe de clients « Non connecté » doit se voir attribuer des autorisations de navigation « Autoriser ».
-  - Pour limiter les produits au groupe de clients « Non connectés », accédez à chaque catégorie et définissez des autorisations pour chaque [groupe de clients](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/shared-catalogs/catalog-shared-manage).
+  - Pour limiter les produits au groupe de clients « Non connectés », accédez à chaque catégorie et définissez des autorisations pour chaque [groupe de clients](https://experienceleague.adobe.com/fr/docs/commerce-admin/b2b/shared-catalogs/catalog-shared-manage).
 - La prise en charge prête à l’emploi du B2B avec le widget PLP sur PWA Studio n’est pas prise en charge à ce stade. Cependant, vous pouvez [utiliser l’API](install.md#pwa-support) pour implémenter cette fonctionnalité.
-- Les facettes de catégorie dans [!DNL Live Search] peuvent afficher des catégories qui ne sont pas affichables pour un [groupe de clients](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/shared-catalogs/catalog-shared-manage) spécifique.
+- Les facettes de catégorie dans [!DNL Live Search] peuvent afficher des catégories qui ne sont pas affichables pour un [groupe de clients](https://experienceleague.adobe.com/fr/docs/commerce-admin/b2b/shared-catalogs/catalog-shared-manage) spécifique.
 - [!DNL Live Search] peut prendre en charge jusqu&#39;à 1 000 groupes de clients.
 
 ## [!DNL Storefront popover]
