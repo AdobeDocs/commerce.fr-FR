@@ -29,7 +29,7 @@ Pour créer une règle, la première étape consiste à utiliser l’éditeur de
 ## Ajouter une règle
 
 1. Dans l’administration, accédez à **Marketing** > SEO et recherche > **[!DNL Live Search]**.
-1. Définissez la **Portée** pour identifier la [vue du magasin](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/websites-stores-views#scope-settings) où la règle s’applique.
+1. Définissez la **Portée** pour identifier la [vue du magasin](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/setup/websites-stores-views#scope-settings) où la règle s’applique.
 1. Cliquez sur l’espace de travail **Marchandisage de recherche**.
 1. Cliquez sur **Ajouter une règle** pour lancer l’éditeur de règles.
 
