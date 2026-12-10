@@ -1,10 +1,10 @@
 ---
-title: Référence des codes journaux [ !Data Export]
+title: '[!Data Exporter] La Référence Des Codes De Journal'
 description: Liste de référence pour les codes de journal d’exportation des données, les messages et les niveaux de gravité afin de résoudre les problèmes de synchronisation et de décider quand une resynchronisation partielle ou complète est requise.
 autotag-review: '2026-06-17T15:08:59.000Z'
 feature: Services
 exl-id: c1341863-1ec4-4d67-8ff2-821ef0a61f33
-last-update: 2026-10-26
+last-update: 2026-12-09
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -31,16 +31,16 @@ topic_v2:
     internal-label: Data management
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 92bcd22d78ab1d900161ae687bd354fea31d0233
+source-git-commit: 456efb7550c162085c10c9ead624af5e1f34e5aa
 workflow-type: tm+mt
 source-wordcount: '95'
 ht-degree: 0%
 ---
-# [!DNL Data Export] référence des codes journaux
+# [!DNL Data Export] référence des codes de journal
 
 Cette page fournit une référence pour les messages du journal d’exportation de données afin de résoudre les problèmes de synchronisation et de déterminer quand une resynchronisation partielle ou complète est requise. Il comprend uniquement les codes d’erreur, d’avertissement et de journal critique émis par l’extension [!DNL Data Export].
 
-Voir [Vérification des journaux et dépannage](logging.md) pour plus d’informations sur les fichiers journaux et obtenir des conseils de dépannage.
+Voir [Vérification des journaux et dépannage](logging.md) pour obtenir des informations sur les fichiers journaux et des conseils de dépannage.
 
 ## Détails du code journal
 
@@ -50,6 +50,6 @@ Voir [Vérification des journaux et dépannage](logging.md) pour plus d’inform
 
 >[!MORELIKETHIS]
 >
-> - [Consulter les journaux et résoudre les problèmes](logging.md)
-> - [Dépannage des scénarios](troubleshooting-scenarios.md)
-> - [Schéma de la table des flux](../reference/feed-table-reference.md)
+> - [Vérification des journaux et résolution des problèmes](logging.md)
+> - [Scénarios de dépannage](troubleshooting-scenarios.md)
+> - [Schéma de la table de flux](../reference/feed-table-reference.md)
