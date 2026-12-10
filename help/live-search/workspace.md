@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
+source-git-commit: a962370edc2bb3d4632f87098c4dcbd39254e111
 workflow-type: tm+mt
-source-wordcount: '2389'
+source-wordcount: '2400'
 ht-degree: 0%
 ---
 # Configuration de Live Search
@@ -47,11 +47,11 @@ Pour plus d’informations sur les événements requis à ajouter pour un storef
 
 ### Clients du secteur de la santé
 
-Si vous êtes un client du secteur de la santé et que vous avez installé l’[extension HIPAA des services de données](../data-connection/hipaa-readiness.md#installation), qui fait partie de l’extension [Connexion de données](../data-connection/overview.md), [!DNL Live Search] ne capture plus les données d’événement du storefront. En effet, les données d’événement de storefront sont générées côté client. Pour continuer à capturer et à envoyer des données d’événement de storefront, réactivez la collecte d’événements pour [!DNL Live Search]. Pour en savoir plus, voir la [configuration générale](https://experienceleague.adobe.com/fr/docs/commerce-admin/config/general/general#data-services).
+Si vous êtes un client du secteur de la santé et que vous avez installé l’[extension HIPAA des services de données](../data-connection/hipaa-readiness.md#installation), qui fait partie de l’extension [Connexion de données](../data-connection/overview.md), [!DNL Live Search] ne capture plus les données d’événement du storefront. En effet, les données d’événement de storefront sont générées côté client. Pour continuer à capturer et à envoyer des données d’événement de storefront, réactivez la collecte d’événements pour [!DNL Live Search]. Pour en savoir plus, voir la [configuration générale](https://experienceleague.adobe.com/en/docs/commerce-admin/config/general/general#data-services).
 
 ## Définir la portée
 
-Au départ, la [portée](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/setup/websites-stores-views#scope-settings) de tous les paramètres [!DNL Live Search] est définie sur `Default Store View`. Si votre installation [!DNL Commerce] comprend plusieurs vues de magasin, définissez **Portée** sur la [vue de magasin](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/setup/websites-stores-views) où s’appliquent vos paramètres de facettes.
+Au départ, la [portée](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/websites-stores-views#scope-settings) de tous les paramètres [!DNL Live Search] est définie sur `Default Store View`. Si votre installation [!DNL Commerce] comprend plusieurs vues de magasin, définissez **Portée** sur la [vue de magasin](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/websites-stores-views) où s’appliquent vos paramètres de facettes.
 
 ## Options de menu
 
@@ -67,7 +67,7 @@ Au départ, la [portée](https://experienceleague.adobe.com/fr/docs/commerce-adm
 
 ## Définir les attributs comme pouvant faire l’objet d’une recherche
 
-Pour produire des résultats hautement ciblés, passez en revue l&#39;ensemble des attributs de produits [indexables](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/product-attributes/product-attributes) (`searchable=true`). Pour garantir la pertinence, assurez-vous que les attributs ne peuvent être recherchés que s’ils contiennent du contenu ayant une signification claire et concise. Évitez d’utiliser des attributs contenant du texte moins précis et plus long, comme `description`, qui bien que la recherche soit activée par défaut, peut réduire la précision des résultats de recherche. Par exemple, si une personne recherche un « short » et qu’il existe des chemises dont la description inclut le terme « manches courtes », les chemises apparaissent dans les résultats de la recherche.
+Pour produire des résultats hautement ciblés, passez en revue l&#39;ensemble des attributs de produits [indexables](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/product-attributes) (`searchable=true`). Pour garantir la pertinence, assurez-vous que les attributs ne peuvent être recherchés que s’ils contiennent du contenu ayant une signification claire et concise. Évitez d’utiliser des attributs contenant du texte moins précis et plus long, comme `description`, qui bien que la recherche soit activée par défaut, peut réduire la précision des résultats de recherche. Par exemple, si une personne recherche un « short » et qu’il existe des chemises dont la description inclut le terme « manches courtes », les chemises apparaissent dans les résultats de la recherche.
 
 Pour que les attributs puissent faire l’objet de recherches, procédez comme suit :
 
@@ -75,7 +75,7 @@ Pour que les attributs puissent faire l’objet de recherches, procédez comme s
 1. Select l’attribut que vous souhaitez pouvoir rechercher, par exemple `color`.
 1. Select **Propriétés du storefront** et définir **Utiliser dans la recherche** sur `yes`.
 
-[!DNL Live Search] respecte également le [poids](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/catalog/search/search-results#weighted-search) d’un attribut de produit, tel que défini dans Adobe Commerce. Les attributs ayant un poids plus élevé apparaissent plus haut dans les résultats de la recherche.
+[!DNL Live Search] respecte également le [poids](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/catalog/search/search-results#weighted-search) d’un attribut de produit, tel que défini dans Adobe Commerce. Les attributs ayant un poids plus élevé apparaissent plus haut dans les résultats de la recherche.
 
 Les attributs suivants peuvent toujours faire l’objet de recherches :
 
@@ -134,9 +134,9 @@ Ces nouvelles conditions améliorent le mécanisme de filtrage des requêtes de 
 
 #### Mise en œuvre
 
-1. Pour pouvoir rechercher un attribut de produit, accédez à l’Administration et [définissez un attribut de produit](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/product-attributes/product-attributes-add#step-5-describe-the-storefront-properties).
+1. Pour pouvoir rechercher un attribut de produit, accédez à l’Administration et [définissez un attribut de produit](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/product-attributes-add#step-5-describe-the-storefront-properties).
 
-   Voir la liste des [attributs](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/product-attributes/attributes-input-types) pouvant faire l’objet d’une recherche.
+   Voir la liste des [attributs](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/attributes-input-types) pouvant faire l’objet d’une recherche.
 
 1. Spécifiez la fonctionnalité de recherche pour cet attribut, par exemple **Contient** (par défaut) ou **Commence par**. Vous pouvez spécifier six attributs maximum à activer pour **Contient** et six attributs à activer pour **Commence par**. De plus, pour l’indexation **Contient**, la longueur de la chaîne est limitée à 50 caractères ou moins.
 
@@ -196,7 +196,7 @@ La section suivante décrit les paramètres de configuration Commerce pris et no
 | Magasins > Configuration > Catalogue > Catalogue > Recherche catalogue > Longueur de requête minimale | Nombre minimum de caractères autorisés dans une recherche catalogue. | Oui | Oui |
 | Magasins > Configuration > Catalogue > Catalogue > Recherche catalogue > Produits par page sur la grille Valeurs autorisées | Détermine le nombre de produits affichés dans la vue Grille. | Oui | Oui |
 | Magasins > Configuration > Catalogue > Catalogue > Recherche catalogue > Produits par page sur la valeur par défaut de la grille | Détermine le nombre de produits affichés par défaut par page dans la vue Grille. | Oui. 100 produits max. | Oui. 100 produits max. |
-| Magasins > Configuration > Catalogue > Inventaire > Afficher les produits en rupture de stock | Affiche les produits en rupture de stock. | Oui | Oui |
+| Magasins > Configuration > Catalogue > Inventaire > Afficher les produits en rupture de stock | Affiche les produits en rupture de stock. Non disponible dans l&#39;administrateur [!DNL Adobe Commerce as a Cloud Service]. Voir [Gérer les produits en rupture de stock](manage-out-of-stock-products.md#api-filter). | Oui | Oui |
 | Magasins > Configuration > Devise > Devise d’affichage par défaut | Devise principale utilisée pour afficher les prix. | Oui | Oui |
 | Magasins > Configuration > Général > Configuration de la devise > Options de devise > Devise de base | Devise principale utilisée pour tous les paiements en ligne. | Oui | Oui |
 
@@ -209,11 +209,11 @@ Les prix dans la page de liste de produits du widget et la fenêtre contextuelle
 | Magasins > Configuration > Catalogue > Storefront > Mode Liste | Détermine le format de la liste des résultats de recherche. | Effectue correctement le rendu, mais les événements ne sont pas envoyés pour certaines interactions de page |
 | Magasins > Configuration > Catalogue > Catalogue > Recherche catalogue > Longueur maximale de la requête | Nombre maximal de caractères autorisés dans une recherche catalogue. | Non implémenté ; les services de recherche acceptent jusqu’à 255 caractères |
 | Configuration > Ventes > Taxe > Paramètres D’Affichage Des Prix > Afficher Les Prix Des Produits Dans Le Catalogue | Détermine si les prix des produits publiés dans le catalogue incluent ou excluent la taxe, ou affichent deux versions du prix ; l&#39;une avec et l&#39;autre sans taxe |  |
-| Magasins > Configuration > Catalogue > Storefront > Liste des produits Trier par | Détermine l’ordre de tri de la liste des résultats de recherche. | Ne s’applique pas au widget de page de liste de produits [!DNL Live Search] [&#128279;](plp-styling.md) |
+| Magasins > Configuration > Catalogue > Storefront > Liste des produits Trier par | Détermine l’ordre de tri de la liste des résultats de recherche. | Ne s’applique pas au widget de page de liste de produits [!DNL Live Search] [](plp-styling.md) |
 
 ## Valeurs d’attribut par défaut
 
-Les attributs de produit suivants ont des [propriétés storefront](https://experienceleague.adobe.com/fr/docs/commerce-admin/catalog/product-attributes/product-attributes) que [!DNL Live Search] utilise et active par défaut.
+Les attributs de produit suivants ont des [propriétés storefront](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/product-attributes) que [!DNL Live Search] utilise et active par défaut.
 
 | Propriété | Storefront, propriété | Attribut |
 |---|---|---|

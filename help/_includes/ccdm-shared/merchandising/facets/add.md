@@ -1,12 +1,12 @@
 ---
-source-git-commit: 4032a0871d0a9b129ad870c93f62a2a7596ea8b7
+source-git-commit: 06042742e80262e45d6f0ccd11036d48a861f267
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.fr-FR/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -28,7 +28,7 @@ Tout attribut de produit filtrable peut être utilisé comme facette. Les facett
    - Dans la liste *Attributs de facettes*, sélectionnez l’attribut de produit à utiliser comme facette et cliquez sur **Ajouter**.
    - Pour trouver un attribut de produit spécifique, saisissez les premiers caractères du nom de l&#39;attribut dans la zone *Rechercher*. Cliquez ensuite sur **Ajouter**.
 
-   La facette est ajoutée en bas de la liste *Facettes dynamiques* et le bouton *Publier les modifications* devient disponible.
+   La facette est ajoutée en bas de la liste *Facettes dynamiques*.
 
 1. Si la facette à ajouter est introuvable, utilisez l’[API de métadonnées](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"} pour définir le paramètre `filterable` :
 
@@ -71,12 +71,8 @@ L’épingle change de couleur lorsque vous cliquez dessus et est utilisée pour
 1. Recherchez la facette dans la liste et cliquez sur le sélecteur (![Plus](/help/assets/ccdm-shared/recommendations/btn-more.png)) Plus .
 1. Cliquez sur **Supprimer**.
 1. Lorsque vous êtes invité à confirmer, cliquez sur **Supprimer la facette**.
-La facette est supprimée du storefront une fois les modifications publiées.
 
-## Publier les modifications
-
-1. Pour mettre à jour le storefront avec vos modifications, cliquez sur **[!UICONTROL Publish]**.
-1. Patientez environ 15 minutes pour que les mises à jour apparaissent dans votre boutique.
+   La facette supprimée disparaît immédiatement des requêtes storefront non mises en cache. Les requêtes mises en cache peuvent continuer à l’afficher pendant 15 minutes maximum.
 
 ## Informations supplémentaires
 

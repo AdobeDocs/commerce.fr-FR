@@ -1,6 +1,6 @@
 ---
 title: Ajout de facettes
-description: Découvrez comment ajouter des attributs de produit filtrables en tant que facettes de [!DNL Live Search].
+description: Découvrez comment ajouter des attributs de produit filtrables sous la forme de [!DNL Live Search] facettes.
 exl-id: 80559107-2b2d-411f-8c32-99ff024e7a09
 TQID: https://experienceleague.adobe.com/6mX3QWuZRFuDb1eDnUlPj1yvXZ2qGIdQ4oScxfHjNWY
 product_v2:
@@ -15,34 +15,35 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: a652b6d5659dd6d5aede27d771736222b72b9c5e
+source-git-commit: fe34f3ea31f9901fb0710012bf2034f624ad1b28
 workflow-type: tm+mt
-source-wordcount: '622'
+source-wordcount: '620'
 ht-degree: 3%
 ---
 # Ajout de facettes
 
-Tout attribut de produit filtrable peut être utilisé comme facette, à l’exception de l’état des stocks (`quantity_and_stock_status`). Le panneau *[!UICONTROL Add facets]* répertorie les facettes actives et facilite l’affectation d’attributs de produit supplémentaires en tant que facettes. Au cours de ce processus en trois étapes, un attribut est choisi pour être utilisé comme facette, les propriétés sont modifiées si nécessaire et les modifications sont publiées sur le storefront.
+Tout attribut de produit filtrable peut être utilisé comme facette, à l&#39;exception du statut de stock (`quantity_and_stock_status`). Le panneau *[!UICONTROL Add facets]* répertorie les facettes actuelles et facilite l’affectation d’attributs de produit supplémentaires en tant que facettes. Au cours de ce processus en trois étapes, un attribut est choisi pour être utilisé comme facette, les propriétés sont modifiées si nécessaire et les modifications sont publiées sur le storefront.
 
-![Ajouter des facettes](assets/facets-add.png)
+![Ajouter Des Facettes](assets/facets-add.png)
 
 >[!NOTE]
 >
->Pour plus d’informations sur la gestion de l’affichage des produits par statut de stock, voir [Gérer les produits en rupture de stock](manage-out-of-stock-products.md).
+>Pour plus d&#39;informations sur la gestion de l&#39;affichage des produits par statut de stock, voir [Gérer les produits en rupture de stock](manage-out-of-stock-products.md).
 
 ## Étape 1 : ajouter une facette
 
-1. Dans Admin, accédez à **Marketing** > SEO et recherche > **[!DNL Live Search]**.
-1. Dans l&#39;onglet *Facettisation*, cliquez sur **Ajouter des facettes**.
-1. Dans la liste *Ajouter des facettes*, chaque attribut disponible comporte un bouton ![Ajouter](assets/btn-add.png) distinct. Effectuez l’une des opérations suivantes :
+1. Dans l’administration, accédez à **Marketing** > SEO et recherche > **[!DNL Live Search]**.
+1. Sur l’onglet *Facettes*, cliquez sur **Ajouter des facettes**.
+1. Dans la liste *Ajouter des facettes*, chaque attribut disponible comporte un ![bouton Ajouter](assets/btn-add.png) distinct. Effectuez l’une des opérations suivantes :
 
    * Dans la liste *Attributs de facettes*, sélectionnez l’attribut de produit à utiliser comme facette et cliquez sur **Ajouter**.
-   * Pour rechercher un attribut de produit spécifique, saisissez les premiers caractères du nom de l’attribut dans la zone *Rechercher*. Cliquez ensuite sur **Ajouter**.
+   * Pour trouver un attribut de produit spécifique, saisissez les premiers caractères du nom de l&#39;attribut dans la zone *Rechercher*. Cliquez ensuite sur **Ajouter**.
 
-     Pour configurer les intervalles et les regroupements de facettes de prix, reportez-vous à [Paramètres](settings.md). Pour en savoir plus, accédez à [&#x200B; Types de facettes &#x200B;](facets-type.md).
-     La facette est ajoutée à la liste *Facettes dynamiques* dans l’ordre croissant et le bouton *Publier les modifications* devient disponible.
+     Pour configurer les intervalles et les regroupements de facettes de prix, reportez-vous à [Paramètres](settings.md). Pour en savoir plus, accédez à [Types de facettes](facets-type.md).
 
-1. Si la facette à ajouter est introuvable, accédez à **Magasins** > Attributs > **Produit** et vérifiez que l’attribut possède les [propriétés requises](facets.md) à utiliser comme facette. Si nécessaire, mettez à jour les propriétés storefront suivantes de l’attribut :
+La facette est ajoutée à la liste *Facettes dynamiques*, qui est triée par ordre alphabétique et respecte la casse.
+
+1. Si la facette que vous souhaitez ajouter est introuvable, accédez à **Magasins** > Attributs > **Produit** et vérifiez que l’attribut possède les [propriétés requises](facets.md) pour être utilisé comme facette. Si nécessaire, mettez à jour les propriétés storefront suivantes de l’attribut :
 
    * **[!UICONTROL Use in Search]** -  `Yes`
    * **[!UICONTROL Use in Layered Navigation]** -  `Filterable (with results)`
@@ -50,22 +51,22 @@ Tout attribut de produit filtrable peut être utilisé comme facette, à l’exc
 
 1. Lorsque vous y êtes invité, actualisez le cache.
 
-   La facette sera disponible dans le storefront la prochaine fois que le catalogue sera synchronisé avec [!DNL Live Search]. Si la facette n’est pas disponible au bout de deux heures, reportez-vous à la section [Synchronisation des données de catalogue](install.md#sync).
+   La facette sera disponible dans le storefront lors de la prochaine synchronisation du catalogue avec [!DNL Live Search]. Si la facette n’est pas disponible après deux heures, consultez la section [Synchroniser les données du catalogue](install.md#sync).
 
 ## Étape 2 : modification des propriétés de facette (facultatif)
 
-1. Pour modifier les propriétés de la facette, cliquez sur **Plus** (![Plus de sélecteur](assets/btn-more.png)) dans la colonne de droite.
+1. Pour modifier les propriétés de la facette, cliquez sur les options **Plus** (![Plus de sélecteur](assets/btn-more.png)) dans la colonne d’extrême droite.
 1. Dans le menu, cliquez sur **Modifier**. Modifiez ensuite les propriétés suivantes selon vos besoins.
 
-   * Libellé : ([découplé](facets-type.md) uniquement) saisissez le libellé de facette à utiliser.
+   * Libellé - ([Headless](facets-type.md) uniquement) Saisissez le libellé de facette à utiliser.
    * Type de tri : les facettes sont triées par ordre alphabétique pour tous les storefronts [!DNL Commerce]. Pour les implémentations découplées, les facettes peuvent être triées par ordre alphabétique ou par nombre. Options : Alphabétique, Nombre (découplé uniquement)
    * Valeur max - Saisissez le nombre maximal de valeurs de facette affichées dans le storefront. Entrées valides : 0 - 100 ; valeur par défaut : 8
 
 1. Une fois l’opération terminée, cliquez sur **Enregistrer**.
 
-   ![Modification des facettes](assets/facet-edit.png)
+   ![Modifier Les Facettes](assets/facet-edit.png)
 
-1. Pour épingler la facette en haut de la liste *Filtres*, cliquez sur l’épingle grise (![Sélecteur d’épingle](assets/btn-pin-gray.png)).
+1. Pour épingler la facette en haut de la liste *Filtres*, cliquez sur l&#39;épingle grise (![Sélecteur d&#39;épingle](assets/btn-pin-gray.png)).
 1. Pour modifier l’ordre de la facette épinglée, cliquez sur l’icône **Déplacer** (![Déplacer le sélecteur](assets/btn-move.png)) et faites glisser la ligne vers un nouvel emplacement dans la section *Facettes épinglées*.
 
 ## Étape 3 : Publier les modifications
@@ -80,13 +81,13 @@ Tout attribut de produit filtrable peut être utilisé comme facette, à l’exc
 | Champ | Description |
 |--- |--- |
 | Libellé | ([Headless](facets-type.md) uniquement) Le [libellé de facette](facets-type.md) visible dans le storefront peut être modifié par souci de cohérence avec votre marque. |
-| Type de tri | Méthode utilisée pour [trier](facets-type.md) les facettes. Tous les storefronts [!DNL Commerce] trient les facettes par ordre alphabétique uniquement. Les implémentations découplées peuvent également trier les `Count`. Options:<br />Alphabétique - Trie les facettes par ordre alphabétique.<br />Count - (Headless uniquement) Trie les facettes en fonction du nombre de correspondances trouvées. |
+| Type de tri | Méthode utilisée pour [trier](facets-type.md) les facettes. Tous les storefronts [!DNL Commerce] trient les facettes par ordre alphabétique uniquement. Les implémentations découplées peuvent également trier par `Count`. Options :<br />Alphabétique - Trie les facettes par ordre alphabétique.<br />Count - (Découplé uniquement) Trie les facettes en fonction du nombre de correspondances trouvées. |
 | Valeur max | Nombre maximal de valeurs pouvant être affichées dans le storefront pour chaque facette. Les facettes qui représentent une plage de valeurs sont également réparties. Entrées valides : 0 - 100 ; valeur par défaut : 8 |
 
 ### Contrôles
 
 | Contrôle | Description |
 |--- |--- |
-| ![Sélecteur d’épingle](assets/btn-pin-blue.png) | Épingle ou détache une facette en haut de la liste *Filtres*. |
-| ![Plus de sélecteur](assets/btn-more.png) | Affiche un menu d&#39;actions supplémentaires pouvant être appliquées à la facette sélectionnée. Options : Modifier, Supprimer |
-| ![&#x200B; Déplacer le sélecteur &#x200B;](assets/btn-move.png) | Utilisez l’icône *Déplacer* pour faire glisser une facette épinglée vers un autre emplacement de la section *Facettes épinglées*. |
+| ![Sélecteur d’épingles](assets/btn-pin-blue.png) | Épingle ou détache une facette en haut de la liste *Filtres*. |
+| ![Sélecteur supplémentaire](assets/btn-more.png) | Affiche un menu d&#39;actions supplémentaires pouvant être appliquées à la facette sélectionnée. Options : Modifier, Supprimer |
+| ![Déplacer le sélecteur](assets/btn-move.png) | Utilisez l’icône *Déplacer* pour faire glisser une facette épinglée vers un autre emplacement de la section *Facettes épinglées*. |
