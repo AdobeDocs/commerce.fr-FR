@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
+source-git-commit: 24e62676bf78c0e825c70e1b03fcf0d9f640c8b5
 workflow-type: tm+mt
-source-wordcount: '1471'
+source-wordcount: '1284'
 ht-degree: 0%
 ---
 # Limites et limites
@@ -125,10 +125,4 @@ En ce qui concerne la recherche de site, Adobe Commerce vous propose des options
 
 ## Dépannage
 
-Pour obtenir de l’aide sur la résolution des problèmes courants dans [!DNL Live Search], consultez les articles de la base de connaissances suivants :
-
-- [[!DNL Live Search] catalogue non synchronisé](https://experienceleague.adobe.com/fr/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-catalog-data-sync) - Fournit des solutions pour les cas où les données de catalogue de produits ne se synchronisent pas correctement entre votre boutique Adobe Commerce et le service Live Search. Cet article explique comment vérifier le statut de la synchronisation, identifier les erreurs de synchronisation et résoudre les problèmes de synchronisation des données.
-- [[!DNL Live Search] Le tableau de bord et le classement des résultats de recherche sont incorrects](https://experienceleague.adobe.com/fr/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-dashboard-ranking-incorrect) - Résout les problèmes où les résultats de recherche ou les mesures de performances affichés dans le tableau de bord de la recherche en direct ne s’affichent pas comme prévu. Cet article explique comment résoudre les incohérences de classement et les incohérences des données du tableau de bord.
-- [[!DNL Live Search] les facettes ne sont pas triées par ordre alphabétique](https://experienceleague.adobe.com/fr/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-facets-not-sorted) - Résout le problème où les valeurs des facettes apparaissent dans un ordre inattendu plutôt que par ordre alphabétique. Cet article décrit les étapes à suivre pour configurer et corriger le comportement de tri à facettes sur votre storefront.
-
-Si vous avez besoin d&#39;aide supplémentaire, contactez [l&#39;assistance](https://experienceleague.adobe.com/fr/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide).
+Pour obtenir des solutions aux problèmes courants [!DNL Live Search], consultez [Dépannage [!DNL Live Search]](playbook.md).
