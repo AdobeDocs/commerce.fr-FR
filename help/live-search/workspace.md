@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
+source-git-commit: a962370edc2bb3d4632f87098c4dcbd39254e111
 workflow-type: tm+mt
-source-wordcount: '2389'
+source-wordcount: '2400'
 ht-degree: 0%
 ---
 # Configuration de Live Search
@@ -196,7 +196,7 @@ La section suivante décrit les paramètres de configuration Commerce pris et no
 | Magasins > Configuration > Catalogue > Catalogue > Recherche catalogue > Longueur de requête minimale | Nombre minimum de caractères autorisés dans une recherche catalogue. | Oui | Oui |
 | Magasins > Configuration > Catalogue > Catalogue > Recherche catalogue > Produits par page sur la grille Valeurs autorisées | Détermine le nombre de produits affichés dans la vue Grille. | Oui | Oui |
 | Magasins > Configuration > Catalogue > Catalogue > Recherche catalogue > Produits par page sur la valeur par défaut de la grille | Détermine le nombre de produits affichés par défaut par page dans la vue Grille. | Oui. 100 produits max. | Oui. 100 produits max. |
-| Magasins > Configuration > Catalogue > Inventaire > Afficher les produits en rupture de stock | Affiche les produits en rupture de stock. | Oui | Oui |
+| Magasins > Configuration > Catalogue > Inventaire > Afficher les produits en rupture de stock | Affiche les produits en rupture de stock. Non disponible dans l&#39;administrateur [!DNL Adobe Commerce as a Cloud Service]. Voir [Gérer les produits en rupture de stock](manage-out-of-stock-products.md#api-filter). | Oui | Oui |
 | Magasins > Configuration > Devise > Devise d’affichage par défaut | Devise principale utilisée pour afficher les prix. | Oui | Oui |
 | Magasins > Configuration > Général > Configuration de la devise > Options de devise > Devise de base | Devise principale utilisée pour tous les paiements en ligne. | Oui | Oui |
 

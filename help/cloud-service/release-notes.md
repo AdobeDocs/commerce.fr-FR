@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
+source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
 workflow-type: tm+mt
-source-wordcount: '11715'
+source-wordcount: '11742'
 ht-degree: 0%
 ---
 # Notes de mise à jour
@@ -107,7 +107,7 @@ L&#39;annulation des articles sélectionnés n&#39;annule pas les paiements ou n
 
 ### Identification des articles du panier non enregistrés dans les Webhooks
 
-Les webhooks de collecte des totaux en cours de traitement et de collecte des impôts utilisent désormais les clés de ligne de panier ajoutées dans [Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes), afin que les applications puissent travailler avec les articles du panier avant de les enregistrer :
+Le collecteur de [totaux](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/totals-collector-development-considerations#identify-cart-items) et les [webhooks de perception d’impôts](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/tax-use-cases#identify-cart-items) en cours de traitement utilisent désormais les clés de ligne de panier ajoutées dans [Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes), de sorte que les applications puissent travailler avec les articles du panier avant de les enregistrer :
 
 * Les totaux des payloads de webhook de collecteur (remises, frais personnalisés et prix des articles) incluent les `line_key` et `parent_line_key` de chaque article du panier.
 * Les lignes de produit dans `oopQuote.items` de la payload webhook de collecte de taxes incluent le `line_key` de l’élément de panier correspondant. <!-- CEXT-7102, ACCS-2275 -->

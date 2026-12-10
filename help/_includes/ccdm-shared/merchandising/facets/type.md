@@ -1,7 +1,7 @@
 ---
-source-git-commit: 4032a0871d0a9b129ad870c93f62a2a7596ea8b7
+source-git-commit: 09c4e7afffa9cc12bcd7b61bd0678815093d43e6
 workflow-type: tm+mt
-source-wordcount: '209'
+source-wordcount: '235'
 ht-degree: 0%
 ---
 <!--
@@ -20,7 +20,7 @@ Les facettes sont de différents types et apparaissent dans la liste *Filtres* u
 
 - Facettes épinglées : les facettes les plus couramment utilisées peuvent être épinglées en haut de la liste. Les facettes restantes sont répertoriées dans l’ordre *Type de tri* après les facettes épinglées.
 - Facettes dynamiques : attributs de produit que [Adobe AI](https://business.adobe.com/fr/ai.html) trouve les plus pertinents pour un ensemble de produits et une requête. Le calcul prend en compte les métadonnées d’attribut de l’ensemble du catalogue et détermine au moment de la requête les facettes les plus pertinentes pour la requête.
-- Facettes de prix : renvoie les produits par gamme de prix. Vous pouvez spécifier le nombre de sélections et l’intervalle entre les périodes de prix dans l’espace de travail [*Paramètres*](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/settings).
+- Facettes de prix : renvoie les produits par gamme de prix. Dans l’espace de travail [*Paramètres*](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/settings), spécifiez le nombre de sélections et la valeur d’intervalle pour chaque plage de prix. Les valeurs par défaut sont 8 sélections avec une valeur d’intervalle de 5. Il faut environ 15 minutes pour que les paramètres mis à jour apparaissent sur le storefront.
 
 ## Libellés de facettes
 

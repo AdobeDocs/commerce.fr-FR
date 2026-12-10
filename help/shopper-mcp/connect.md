@@ -4,9 +4,9 @@ description: Connectez un client MCP à Shopper MCP Server en identifiant votre 
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
 workflow-type: tm+mt
-source-wordcount: '687'
+source-wordcount: '710'
 ht-degree: 1%
 ---
 
@@ -28,7 +28,7 @@ Recherchez l’identifiant de l’instance et de l’environnement Commerce auxq
 | Déploiement | Identifiant | Où le trouver |
 | --- | --- | --- |
 | [!DNL Adobe Commerce] sur l’infrastructure cloud ou sur site | ID d’environnement ou ID d’espace de données SaaS (UUID) | Dans l’administration Commerce, accédez à **[!UICONTROL System]** > **[!UICONTROL Services]** > **[!UICONTROL Commerce Services Connector]**, puis sélectionnez l’espace de données de production ou hors production. |
-| [!DNL Adobe Commerce as a Cloud Service] | ID de client ou ID d’instance (valeur courte, non UUID) | Dans [!DNL Commerce Cloud Manager], ou dans le segment client du point d’entrée GraphQL storefront ou `config.json`. |
+| [!DNL Adobe Commerce as a Cloud Service] | ID de client ou ID d’instance (valeur courte, non UUID) et ID de cellule | Dans [!DNL Commerce Cloud Manager], ou dans le segment client du point d’entrée GraphQL storefront ou `config.json`. L’ID de cellule est votre région. Par exemple, en Amérique du Nord, elle est de `na1` et en Europe de `eu1`. |
 | [!DNL Adobe Commerce Optimizer] | Identifiant du client ou de l&#39;instance attribué et identifiant de la vue (`X-View-Id`) | Confirmez les deux valeurs avec votre représentant [!DNL Adobe Commerce]. |
 
 ## Étape 2 : obtenir le point d’entrée {#get-endpoint}
@@ -39,7 +39,7 @@ Utilisez le point d’entrée affecté à votre client et à votre environnement
 | --- | --- |
 | [!DNL Adobe Commerce] sur l’infrastructure cloud ou sur site (production) | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce] sur l’infrastructure cloud ou sur site (sandbox) | `https://commerce-storefront-sandbox.adobe.io/mcp` |
-| [!DNL Adobe Commerce as a Cloud Service] | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
+| [!DNL Adobe Commerce as a Cloud Service] (`<cell-id>` est votre région, par exemple `na1`) | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer] (production) | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer] (sandbox) | `https://commerce-storefront-sandbox.adobe.io/mcp` |
 
