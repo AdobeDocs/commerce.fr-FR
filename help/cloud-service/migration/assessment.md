@@ -79,7 +79,7 @@ Pour demander un rapport d’évaluation de la migration, remplissez le formulai
 
 **Trouver l’ID de votre projet cloud**
 
-Les clients [!DNL Adobe Commerce on Cloud Infrastructure] doivent fournir leur [ID de projet cloud](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/overview#project-overview). [!DNL Adobe Commerce on-premises] clients peuvent entrer `N/A`.
+Les clients [!DNL Adobe Commerce on Cloud Infrastructure] doivent fournir leur [ID de projet cloud](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/project/overview#project-overview). [!DNL Adobe Commerce on-premises] clients peuvent entrer `N/A`.
 
 1. Connectez-vous à [[!DNL Cloud Console]](https://console.adobecommerce.com).
 1. Select votre projet depuis la liste **[!UICONTROL All projects]**.
@@ -95,7 +95,7 @@ L’identifiant d’organisation IMS est facultatif, mais il permet à Adobe d�
 1. Appuyez sur **Ctrl+i** pour ouvrir la boîte de dialogue modale Outils de profil utilisateur.
 1. Dans l’onglet **[!UICONTROL User Information]**, copiez la valeur **[!UICONTROL Current Org ID]**.
 
-Les administrateurs peuvent également [trouver l’ID d’organisation](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#view-your-organization-id) dans l’URL [[!DNL Adobe Admin Console]](https://adminconsole.adobe.com).
+Les administrateurs peuvent également [trouver l’ID d’organisation](https://experienceleague.adobe.com/fr/docs/core-services/interface/administration/organizations#view-your-organization-id) dans l’URL [[!DNL Adobe Admin Console]](https://adminconsole.adobe.com).
 
 ## Accès à l’évaluation de la migration
 
@@ -376,7 +376,7 @@ Manages custom shipping rate calculations based on customer account tier and ord
     - [Compétences et invites](https://developer.adobe.com/commerce/extensibility/developer-agent/skills-and-prompts)
     - [Cas d’utilisation](https://developer.adobe.com/commerce/extensibility/developer-agent/use-cases)
   - [Présentation d’App Builder](https://developer.adobe.com/app-builder/docs/intro_and_overview/)
-  - [App Builder pour Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/extensibility/adobe-developer-app-builder/introduction-to-app-builder)
+  - [App Builder pour Adobe Commerce](https://experienceleague.adobe.com/fr/docs/commerce-learn/tutorials/extensibility/adobe-developer-app-builder/introduction-to-app-builder)
   - Kits de démarrage
     - [Kit de démarrage de l’intégration du serveur principal](https://developer.adobe.com/commerce/extensibility/starter-kit/integration/)
     - [Kit de démarrage pour passage en caisse](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/)
