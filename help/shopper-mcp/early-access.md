@@ -4,9 +4,9 @@ description: Découvrez les fonctionnalités du serveur MCP Shopper en accès an
 role: Admin, Developer, Leader
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 3b5861fd4ff44655e8ecf53de50bbe61aaa146ec
 workflow-type: tm+mt
-source-wordcount: '233'
+source-wordcount: '298'
 ht-degree: 0%
 ---
 
@@ -20,6 +20,12 @@ La découverte de produits et la gestion des paniers sont généralement disponi
 | --- | --- | --- |
 | [Passage en caisse et paiement](tools-reference.md#checkout) | Outils de passage en caisse pour les invités, notamment la sélection des modes d’expédition, de facturation et de paiement, le placement des commandes et la recherche des commandes des invités. Voir [Configurer [!DNL Google Pay]](payments-integration.md) pour [!DNL Google Pay]. | [!DNL Adobe Commerce] sur l’infrastructure cloud ou sur site, [!DNL Adobe Commerce as a Cloud Service] |
 | [Outils personnalisés](custom-tools/create-server.md) | Vos propres outils, basés sur [!DNL Adobe App Builder] et enregistrés sur le serveur MCP Shopper. Utilisez des outils personnalisés pour ajouter des fonctionnalités spécifiques à votre entreprise ou pour importer des API d’autres fournisseurs, tels qu’un service de recherche tiers. | [!DNL Adobe Commerce] sur l’infrastructure cloud ou sur site, [!DNL Adobe Commerce as a Cloud Service]. La prise en charge des outils personnalisés pour [!DNL Adobe Commerce Optimizer] est prévue. |
+
+## Disponibilité régionale {#regions}
+
+Les outils de paiement et de paiement sont disponibles pour un accès anticipé uniquement en Amérique du Nord (NA), dans l&#39;Union européenne (UE), au Royaume-Uni (UK), à Singapour (SG) et en Australie (AU). Ils ne sont pas encore disponibles en Inde (IN) et au Japon (JP), y compris pour un accès anticipé.
+
+Des outils personnalisés sont disponibles pour un accès anticipé dans chaque région où Shopper MCP Server est disponible, pour les [déploiements pris en charge](#capabilities). Voir [Disponibilité régionale](overview.md#regions).
 
 ## Demander un accès anticipé {#request}
 

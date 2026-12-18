@@ -4,9 +4,9 @@ description: Connectez un client MCP à Shopper MCP Server en identifiant votre 
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '710'
+source-wordcount: '823'
 ht-degree: 1%
 ---
 
@@ -42,6 +42,31 @@ Utilisez le point d’entrée affecté à votre client et à votre environnement
 | [!DNL Adobe Commerce as a Cloud Service] (`<cell-id>` est votre région, par exemple `na1`) | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer] (production) | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer] (sandbox) | `https://commerce-storefront-sandbox.adobe.io/mcp` |
+
+### Points d’entrée par région et environnement {#endpoints}
+
+[!DNL Adobe Commerce as a Cloud Service] et [!DNL Adobe Commerce Optimizer] utilisent les points d’entrée suivants du registre MCP et du serveur d’authentification MCP pour l’authentification de l’acheteur. Pour le point d’entrée du serveur MCP Shopper, consultez le tableau de cette étape.
+
+| Service | Production | Sandbox |
+| --- | --- | --- |
+| API GraphQL du registre MCP | `https://<region>1.api.commerce.adobe.com/mcp-registry/api/graphql`, où `<region>` est le code à deux lettres de votre région. Voir [Points d&#39;entrée du registre MCP par région](#registry-endpoints). | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Rappel du serveur d’authentification MCP | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+
+Les environnements Sandbox sont disponibles uniquement en Amérique du Nord. Par conséquent, chaque région utilise les points d’entrée Sandbox d’Amérique du Nord.
+
+#### Points d’entrée du registre MCP par région {#registry-endpoints}
+
+Utilisez le point d’entrée de production pour la région de votre client :
+
+| Région | API GraphQL du registre MCP de production |
+| --- | --- |
+| Amérique du Nord | `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Union européenne (UE) | `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Royaume-Uni (UK) | `https://uk1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Singapour (SG) | `https://sg1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Australie (AU) | `https://au1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Inde (IN) | `https://in1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Japon (JP) | `https://jp1.api.commerce.adobe.com/mcp-registry/api/graphql` |
 
 ## Étape 3 : collecter les valeurs d’en-tête {#headers}
 

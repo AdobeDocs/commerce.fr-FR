@@ -4,9 +4,9 @@ description: Autoriser les acheteurs à se connecter à leur compte [!DNL Adobe 
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1591'
 ht-degree: 3%
 ---
 
@@ -177,7 +177,7 @@ Pour appliquer des mises à jour après avoir ajouté ou modifié les affichages
 
 Pour désactiver le MCP acheteur, cliquez sur **[!UICONTROL Deactivate]**.  La désactivation ne supprime pas votre boutique du registre.
 
-L’environnement Commerce Services Connector détermine le registre : les clés de production sont publiées en production et les clés de sandbox sont publiées dans sandbox.
+L’environnement Commerce Services Connector détermine le registre : les clés de production sont publiées en production et les clés de sandbox sont publiées dans sandbox. Pour les points d’entrée du Registre, consultez [Points d’entrée par région et environnement](connect.md#endpoints).
 
 ## Étape 5 : vérification de la configuration {#verify}
 

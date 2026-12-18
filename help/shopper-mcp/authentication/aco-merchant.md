@@ -4,9 +4,9 @@ description: Enregistrez votre serveur d’autorisation OAuth 2.0 et votre clien
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 22fcfefc59f343a04e289023495023c6b877f90f
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '2542'
+source-wordcount: '2548'
 ht-degree: 0%
 ---
 
@@ -59,7 +59,7 @@ Les appels ultérieurs avec le même ID de session réutilisent le jeton. Lorsqu
 
 | Informations | Description | Exemple |
 | --- | --- | --- |
-| ID de client | Identifiant d&#39;instance de votre instance [!DNL Adobe Commerce Optimizer], que les agents envoient `X-Environment-Id`. Utiliser la même valeur dans chaque enregistrement. | `89136eae-ac79-40d7-984c-39baa7dd4e9f` |
+| Identifiant du locataire | Identifiant d&#39;instance de votre instance [!DNL Adobe Commerce Optimizer], que les agents envoient `X-Environment-Id`. Utiliser la même valeur dans chaque enregistrement. | `89136eae-ac79-40d7-984c-39baa7dd4e9f` |
 | Afficher l’ID | Identifiant de la vue [!DNL Adobe Commerce Optimizer] (`X-View-Id`). | `<your-view-id>` |
 | URL de Storefront | URL HTTPS publique du storefront (`websiteUrl`). | `https://www.example.com` |
 | Point d’entrée d’autorisation | URL HTTPS où les acheteurs se connectent. | `https://login.example.com/oauth2/authorize` |
@@ -72,11 +72,7 @@ Les appels ultérieurs avec le même ID de session réutilisent le jeton. Lorsqu
 
 ### Points d’entrée par environnement {#endpoints}
 
-| Service | Production | Sandbox |
-| --- | --- | --- |
-| Serveur MCP Shopper (agents) | `https://commerce-storefront.adobe.io/mcp` | `https://commerce-storefront-sandbox.adobe.io/mcp` |
-| API GraphQL du registre MCP | UE : `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql`<br>NA : `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
-| Rappel du serveur d’authentification MCP | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+Pour les points d’entrée du serveur MCP Shopper, du registre MCP et du serveur d’authentification MCP pour chaque région et environnement, consultez [Points d’entrée par région et environnement](../connect.md#endpoints).
 
 >[!TIP]
 >

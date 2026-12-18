@@ -5,8 +5,6 @@ role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
 product_v2:
-  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
-    internal-label: Commerce on Prem
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
   - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
@@ -24,12 +22,12 @@ role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
 topic_v2:
-  - id: b5ce8718-c3af-4fdb-a1e9-fca32f83a87c
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 62592cc7a81ed0c52f9b675f069a1401e60645d6
+source-git-commit: 4276cb1d8d27362c2e0f8b932cfb6b3c34785ddd
 workflow-type: tm+mt
-source-wordcount: '660'
-ht-degree: 1%
+source-wordcount: '725'
+ht-degree: 0%
 ---
 
 # Présentation du serveur MCP Shopper
@@ -77,9 +75,11 @@ La disponibilité des outils dépend également de l’activation des fonctionna
 
 | Déploiement | Régions prises en charge | Autres régions |
 | --- | --- | --- |
-| [!DNL Adobe Commerce as a Cloud Service] | Amérique du Nord (NA) et Union européenne (UE) | Prochainement |
-| [!DNL Adobe Commerce Optimizer] | Amérique du Nord (NA) et Union européenne (UE) | Prochainement |
+| [!DNL Adobe Commerce as a Cloud Service] | Amérique du Nord (NA), Union européenne (UE), Australie (AU), Royaume-Uni (UK), Singapour (SG), Inde (IN) et Japon (JP) | Prochainement |
+| [!DNL Adobe Commerce Optimizer] | Amérique du Nord (NA), Union européenne (UE), Australie (AU), Royaume-Uni (UK), Singapour (SG), Inde (IN) et Japon (JP) | Prochainement |
 | [!DNL Adobe Commerce] sur l’infrastructure cloud ou sur site | Amérique du Nord | Toutes les régions se rendent en Amérique du Nord |
+
+Les outils de paiement et de paiement sont disponibles pour un accès anticipé uniquement en Amérique du Nord (NA), dans l&#39;Union européenne (UE), au Royaume-Uni (UK), à Singapour (SG) et en Australie (AU). Ils ne sont pas encore disponibles en Inde (IN) et au Japon (JP), y compris pour un accès anticipé. Voir [Accès anticipé](early-access.md#regions).
 
 ## Prise en main {#get-started}
 
