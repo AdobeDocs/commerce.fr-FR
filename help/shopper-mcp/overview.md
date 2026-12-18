@@ -60,7 +60,7 @@ Pour connaître les outils et les dépendances sous-jacents à chaque scénario,
 
 La vidéo suivante présente un assistant de démonstration d’achat qui utilise le serveur Shopper MCP pour regrouper la découverte de produits, la gestion de panier et le passage en caisse dans une seule conversation.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492285)
+>[!VIDEO](https://video.tv.adobe.com/v/3492316?captions=fre_fr)
 
 ## Disponibilité par déploiement {#availability}
 
