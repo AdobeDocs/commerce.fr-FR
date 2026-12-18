@@ -4,9 +4,9 @@ description: Examinez les outils de découverte de produits, de gestion des pani
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f67470cdd954f660eb4cb0b6e591aff2a88206dc
+source-git-commit: afadc9ce864a922e23ec7931137ee6442e2d87e5
 workflow-type: tm+mt
-source-wordcount: '966'
+source-wordcount: '997'
 ht-degree: 0%
 ---
 
@@ -48,7 +48,7 @@ Pour les clients disposant d’un client OAuth 2.0 dans le registre MCP, envoyez
 
 ## Passage en caisse et paiement {#checkout}
 
-Les outils de paiement et de paiement sont en [accès anticipé](early-access.md).
+Les outils de paiement et de paiement sont disponibles pour un [accès anticipé](early-access.md) uniquement en Amérique du Nord (NA), dans l&#39;Union européenne (UE), au Royaume-Uni (UK), à Singapour (SG) et en Australie (AU). Ils ne sont pas encore disponibles en Inde (IN) et au Japon (JP). Voir [Disponibilité régionale](early-access.md#regions).
 
 | Outil | Objectif | Dépendance ou note |
 | --- | --- | --- |

@@ -4,9 +4,9 @@ description: Intégrez votre agent AI au registre MCP, envoyez les informations 
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1091'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ Pour connaître le fonctionnement du flux et ce que le commerçant configure, co
 - Vous disposez d’un emplacement pour stocker un secret (la clé API de l’agent), tel qu’un gestionnaire de secrets.
 - Du commerçant, vous disposez de l’identifiant client (`X-Environment-Id`) et de l’identifiant de vue (`X-View-Id`).
 
-Voir [Points d’entrée par environnement](aco-merchant.md#endpoints) pour les URL du serveur MCP Shopper et du registre MCP.
+Pour les URL du serveur MCP Shopper et du registre MCP, voir [Obtenir le point d’entrée](../connect.md#get-endpoint) et [par région et par environnement](../connect.md#endpoints).
 
 ## Étape 1 : enregistrer votre agent {#register-agent}
 
