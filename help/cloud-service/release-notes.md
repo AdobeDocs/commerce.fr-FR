@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
+source-git-commit: b0a506bd392994328eb77988beb49add93df482c
 workflow-type: tm+mt
-source-wordcount: '11742'
+source-wordcount: '12686'
 ht-degree: 0%
 ---
 # Notes de mise à jour
@@ -82,7 +82,145 @@ Chaque expérience d’administration possède sa propre URL. Les liens d’inst
 
 En savoir plus sur [Commerce Admin dans l’expérience unifiée Adobe](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/admin/admin-unified-experience).
 
-## Décembre 2026 - #2 de mise à jour {#latest}
+## Janvier 2027 - #1 de publication {#latest}
+
+[!BADGE Sandbox]{type=Caution tooltip="Les éléments répertoriés ne sont actuellement disponibles que dans les environnements Sandbox. Adobe commence par rendre les nouvelles versions disponibles dans les environnements Sandbox afin de donner le temps de tester les modifications à venir avant que la version ne soit disponible dans les environnements de production."}
+
+<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+
+Les éléments suivants ont été publiés dans les environnements Sandbox le 5 janvier 2027.
+
+>[!BEGINSHADEBOX]
+
+
+### Ajouter vos propres clés publiques pour les vues de catalogue privé
+
+La nouvelle page **[!UICONTROL Public Access Keys]** vous permet d’ajouter votre propre clé publique et de l’affecter à une vue de catalogue. Vous pouvez ainsi utiliser une paire de clés RSA que vous générez et gérez en dehors de Commerce pour accéder à [des vues de catalogue privées](https://experienceleague.adobe.com/fr/docs/commerce/optimizer/setup/restricted-access-keys). <!-- COMOPT-2946 -->
+
+### Autoriser les produits en rupture de stock dans les listes de souhaits
+
+Le nouveau paramètre **[!UICONTROL Allow Out-of-Stock Products in Wish Lists]** permet aux acheteurs d’enregistrer les produits en rupture de stock dans leurs listes de souhaits sans afficher les produits en rupture de stock ailleurs dans le storefront. <!-- ACCS-2409 -->
+
+Pour activer ce paramètre, accédez à [!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Wish List] > [!UICONTROL General Options] et définissez **[!UICONTROL Allow Out-of-Stock Products in Wish Lists]** sur **Oui**.
+
+### Annuler les articles de commande sélectionnés dans le storefront
+
+La nouvelle mutation GraphQL `cancelOrderItems` permet aux clients connectés d&#39;annuler les articles sélectionnés sur leurs propres commandes : <!-- ACCS-2447 -->
+
+Cette mutation nécessite que vous activiez [l&#39;annulation de la commande](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/shopper-tools/cancel-allow) pour le magasin.
+
+### Créer des factures impayées et enregistrer les paiements externes
+
+Vous pouvez désormais créer une facture avec le statut **En attente** sans capturer le paiement, puis enregistrer le paiement après l’avoir collecté en dehors de Commerce. <!-- ACCS-2227 -->
+
+* Pour créer une facture impayée, définissez `deferred_payment` sur `true` dans une demande de `POST /V1/order/:orderId/invoice`. Ce paramètre remplace `capture: true`.
+
+  ```json
+  {
+    "capture": true,
+    "arguments": {
+      "extension_attributes": {
+        "deferred_payment": true
+      }
+    }
+  }
+  ```
+
+* Après avoir collecté le paiement, envoyez une demande `POST /V1/invoices/:invoiceId/capture` sans montant. Commerce enregistre le paiement pour le montant total de la facture et met à jour les totaux de la facture, de la commande et du paiement sans contacter un fournisseur de paiement.
+
+### Identifier l’utilisateur administrateur dans les événements de commande
+
+Les abonnements aux événements peuvent désormais inclure le nom d’utilisateur et l’adresse e-mail de l’utilisateur administrateur qui a effectué une modification. Utilisez `context_admin_user.get_username` et `context_admin_user.get_email` comme [sources de champ contextuel](https://developer.adobe.com/commerce/extensibility/events/context-fields), par exemple dans les abonnements `observer.sales_order_save_after` et `observer.sales_order_status_history_save_after`. <!-- ACCS-1889 -->
+
+### Récupération des chaînes de modification d’ordre via GraphQL
+
+La requête GraphQL `customer.order_chains` renvoie les chaînes de modification de commande d’un client. Une chaîne est un ordre d’origine et chaque ordre modifié à partir de celui-ci. <!-- ACCS-2226 -->
+
+`OrderChain` contient les éléments suivants :
+
+* `anchor_number`, `order_count` et `order_numbers` identifient la commande d’origine et répertorient les commandes de la chaîne.
+* `items` regroupe les lignes de chaque commande de la chaîne, avec les quantités commandées, facturées, expédiées et remboursées. <!-- ACCS-2248 -->
+* `current_order_number` et `current_order` renvoient l’ordre le plus récent de la chaîne, `original_order` renvoie l’ordre d’origine et `orders` renvoie chaque ordre de la chaîne, le plus ancien en premier. <!-- ACCS-2318 -->
+* `totals` renvoie les totaux des ventes agrégés pour chaque commande de la chaîne. <!-- ACCS-2226 -->
+
+Pour les utilisateurs de la société B2B, `order_chains` et `chain_totals` suivent les mêmes règles de visibilité de commande de la société que la requête `customer.orders`. <!-- ACCS-2318, ACCS-2362 -->
+
+>[!IMPORTANT]
+>
+>Cette fonctionnalité est désactivée par défaut. Pour l’activer, contactez votre responsable du succès client Adobe Commerce ou créez un ticket d’assistance.
+
+### Enregistrez le motif Autre retour via REST
+
+Les points d’entrée REST `POST /V1/returns` et `PUT /V1/returns/:id` acceptent et renvoient désormais `reason_other` sur les éléments renvoyés. Ce champ stocke le texte qui explique le retour lorsque le motif de l&#39;élément est **Autre**. <!-- ACCS-2348 -->
+
+### Envoyer les acheteurs vers la page de connexion appropriée à partir des agents d’IA
+
+[!DNL Commerce Shopper MCP Server] reçoit désormais l’URL de connexion de chaque vue de magasin. Les agents AI envoient donc les acheteurs à la page de connexion du site web où se trouve leur compte. Voir [Configurer les paramètres du storefront](/help/shopper-mcp/authentication.md#storefront-settings). <!-- AGENTCOM-2780 -->
+
+### Définir des quantités définies par l’utilisateur pour les options de case à cocher et de lot à sélection multiple
+
+Dans le [!DNL Commerce Admin], vous pouvez désormais sélectionner **[!UICONTROL User Defined]** pour les sélections dans les options de lot **[!UICONTROL Checkbox]** et **[!UICONTROL Multiple Select]**. Les acheteurs peuvent ensuite définir la quantité de chaque produit sélectionné lorsqu’ils ajoutent le lot au panier avec la mutation GraphQL `addProductsToCart`. <!-- ACCS-2500 -->
+
+>[!IMPORTANT]
+>
+>Cette fonctionnalité est désactivée par défaut. Pour l’activer, contactez votre responsable du succès client Adobe Commerce ou créez un ticket d’assistance.
+
+### Afficher les attributs personnalisés de l&#39;avoir dans les grilles d&#39;administration
+
+Les applications [!DNL Admin UI SDK] peuvent désormais utiliser les [colonnes de la grille d&#39;attributs personnalisés de l&#39;avoir](https://developer.adobe.com/commerce/extensibility/admin-ui-sdk/extension-points/v2/credit-memo/custom-attribute-grid-columns) pour afficher les attributs personnalisés de l&#39;avoir dans la grille d&#39;avoir. <!-- ACCS-2157 -->
+
+Le filtrage de ces colonnes nécessite le filtrage des attributs personnalisés des avoirs, qui est désactivé par défaut. Pour l’activer, contactez votre responsable du succès client Adobe Commerce ou créez un ticket d’assistance.
+
+### Abonnement à des événements d’abonnement à une newsletter
+
+Vous pouvez désormais vous abonner à l’événement `observer.newsletter_subscriber_save_after` pour recevoir les modifications des abonnés à la newsletter. La payload de l’événement comprend `subscriber_id`, `store_id`, `customer_id`, `subscriber_email`, `subscriber_status` et `change_status_at`. <!-- ACCS-2186 -->
+
+Les valeurs sensibles dans les payloads d’événement, telles que les mots de passe et les jetons, sont [masquées](https://developer.adobe.com/commerce/extensibility/events/module-development#mask-sensitive-data-in-event-payloads) de la même manière que sur [!DNL Adobe Commerce] dans l’infrastructure cloud et sur site.
+
+### Changer la devise du panier pour les commandes de l’administrateur
+
+Le nouveau point d’entrée REST d’administration `PUT /V1/carts/:cartId/currency` bascule un panier vers une autre devise autorisée pour sa boutique, comme le sélecteur de devise sur la page Admin **[!UICONTROL Create New Order]**. <!-- ACCS-2316 -->
+
+```json
+{
+  "currencyCode": "EUR"
+}
+```
+
+### Mettre à jour les attributs personnalisés de l&#39;article de commande
+
+Le nouveau point d’entrée REST `POST /V1/orders/items/:itemId/customAttributes` ajoute, met à jour ou supprime des attributs personnalisés sur un élément de commande existant. <!-- ACCS-2304 -->
+
+* Envoyez les attributs dans un tableau `customAttributes`. Les attributs sont mis en correspondance par `attribute_code` et les attributs qui ne figurent pas dans la requête sont conservés.
+* Envoyez une valeur vide pour supprimer un attribut.
+
+### Améliorations et correctifs
+
+Les améliorations, optimisations et correctifs suivants sont inclus dans cette version :
+
+* Le type GraphQL `ProductReview` comprend désormais `product_sku`, `product_name` et `product_url_key`. <!-- ACCS-2291 -->
+
+* Les mutations GraphQL `subscribeProductAlertStock` et `subscribeProductAlertPrice` renvoient désormais une erreur lorsque les alertes de retour en stock ou de prix sont désactivées pour la boutique. <!-- ACCS-2450 -->
+
+* Amélioration des performances des requêtes de commande GraphQL, telles que `customer.orders` et `guestOrder`, qui renvoient de nombreuses commandes ou de nombreux éléments. <!-- ACCS-2531 -->
+
+* Correction d’un problème lié à l’enregistrement des noms d’affichage de site web, de magasin et de magasin contenant des caractères spéciaux. <!-- ACCS-2558 -->
+
+* L’ajout d’un produit à un panier par le biais de l’API REST échoue désormais lorsque le produit n’est affecté à aucun site web.
+
+* Correction d’un problème en raison duquel la modification de la catégorie racine d’un magasin renvoyait une erreur. <!-- PR #2196 (no ticket) -->
+
+* Correction d’un problème en raison duquel l’enregistrement d’un lot avec de nombreuses options et sélections échouait. <!-- ACCS-2553 -->
+
+* Correction d’un problème en raison duquel la suppression d’un produit configurable pouvait laisser des paniers avec des articles masqués et des quantités et des totaux incorrects, ce qui bloquait le passage en caisse. <!-- ACCS-2585, AC-20513 -->
+
+* Amélioration de la suppression d’un produit entre guillemets négociables. <!-- ACCS-2585, AC-20514 -->
+
+{{accs-release}}
+
+>[!ENDSHADEBOX]
+
+## Décembre 2026 - #2 de mise à jour
 
 <!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
